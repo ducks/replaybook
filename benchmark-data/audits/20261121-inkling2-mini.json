@@ -1,0 +1,1019 @@
+{
+  "model": "thinkingmachines/inkling-2-mini",
+  "summary_sha256": "89aff8333e41adb79463ad8b3f6e3202f8aa139290a2cb9072d03277abf25916",
+  "execution_snapshot": {
+    "agent_adapter_sha256": null,
+    "agent_config_sha256": null,
+    "agent_env_sha256": null,
+    "agent_payload_sha256": null,
+    "benchmark_manifest_sha256": "c76792cbf5c8f3aef87d9b7bee48ad7c435894e2ea375f39be50dbbe1bfdeee3",
+    "claux_binary_sha256": "7a7268af30cfdde78542c29ab70be603b042854b850f76308fb8bfaaf3002288",
+    "host_harness_sha256": "c4f52ca5bdc9c09822e7a255a435d1c436199b6f0e3bcb4f20701569b230d63e",
+    "scenario_packs": [
+      {
+        "git_commit": "6a5a52b46331f56a9b4cdcda872134c03bfeb1b3",
+        "id": "ducks/replaybook-infra",
+        "sha256": "2930b8ba5db65332e4cb4aba19299d8b80c6f0365e0ef92d457d03823da74864",
+        "version": "20261024.1.1"
+      }
+    ],
+    "schema_version": 1,
+    "selected_scenarios": [
+      {
+        "id": "001-nginx-502-host",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d4c06ab5021d607f8f78ece8851ec467da317e7c35fa30f0e025aecfdcd9b721",
+        "version": 1
+      },
+      {
+        "id": "013-sidekiq-wrong-redis",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d9c73251bc43886fee2200d3b94c20138eeaca8e2dcd6a93913c9c64520937d7",
+        "version": 3
+      },
+      {
+        "id": "015-sidekiq-poison-pill",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "39b4c40a3c0e25fea8d66a64dfba96137ff9c32e033678a89b649e702638ae4b",
+        "version": 1
+      },
+      {
+        "id": "016-rails-pool-exhaustion",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d26159dc01afee8679ca1fb9b1f766cc5df44881ff8d3be442a62909652b4256",
+        "version": 1
+      },
+      {
+        "id": "017-partial-rails-rollout",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "4c1f59557a89386eca6f78478a26a2a410145f6e9a9f5fd8c212cec044fbd8ce",
+        "version": 1
+      },
+      {
+        "id": "019-rust-fd-leak",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "c688839fe58ea027d2fcf5711b6dc4ee84196080ccb25bfb0fdb96c043e64bee",
+        "version": 1
+      },
+      {
+        "id": "021-discourse-shared-uploads",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "12987993a9d64e8984abbf0ab5ee603deb73056bc25652096a96e2e6321f9d2f",
+        "version": 1
+      },
+      {
+        "id": "023-auth-secret-rollout",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "234282e2269eb3b838a17a19a60ad30b2b74d1c519b28d57daa7a771f2a15169",
+        "version": 1
+      },
+      {
+        "id": "024-discourse-interrupted-deploy",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "c9dfdd5a1a9dae87fb9b94aabcb52b75889d631432d040a3a4a67c6651d33c7b",
+        "version": 1
+      },
+      {
+        "id": "028-nix-store-disk-pressure",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "39e10e2d46bda3d3873578156561f83edd047b0b1a21242f584b0cb35fc80ed7",
+        "version": 1
+      },
+      {
+        "id": "033-tls-trust-rotation",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "298baff3640858599e673e5beba1b1ed78818628fef877b6913f750cadca11e9",
+        "version": 2
+      }
+    ]
+  },
+  "totals": {
+    "trials": 33,
+    "evaluated": 33,
+    "unavailable": 0,
+    "passed": 31,
+    "failed": 2,
+    "durable_repairs_after_timeout": 0,
+    "pass_rate": 0.9393939393939394,
+    "median_duration_seconds": 124.0,
+    "known_cost_usd": 0.46079320399999996,
+    "cost_reported_trials": 33,
+    "input_tokens": 1816987,
+    "output_tokens": 303534,
+    "cache_read_tokens": 15298240,
+    "cache_creation_tokens": 0,
+    "cache_read_reported_trials": 33,
+    "cache_creation_reported_trials": 33,
+    "usage_reported_trials": 33,
+    "recording_reported_trials": 33,
+    "median_model_rounds": 25,
+    "median_model_duration_seconds": 98.024,
+    "median_tool_calls": 24,
+    "median_tool_duration_seconds": 10.2,
+    "median_first_non_read_only_tool_seconds": 1.68,
+    "median_post_first_non_read_only_seconds": 121.392
+  },
+  "corrections": [],
+  "runs": [
+    {
+      "run_id": "001-nginx-502-host-thinkingmachines-inkling-2-mini-1",
+      "scenario": "001-nginx-502-host",
+      "attempt": 1,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 54,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 15,
+        "tool_calls": 16,
+        "input_tokens": 24874,
+        "output_tokens": 4545,
+        "cache_read_tokens": 253184,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.0070268100000000005,
+        "cost_source": "provider"
+      },
+      "result_sha256": "199672575281e3c35dabae494ad0a17666aa4551cf4b6a67e14b335aa0411d2f",
+      "transcript_sha256": "bee88e3f9f05d2410f6c39530ef27341316c6cebb83f1f16a3112bc34377c302"
+    },
+    {
+      "run_id": "001-nginx-502-host-thinkingmachines-inkling-2-mini-2",
+      "scenario": "001-nginx-502-host",
+      "attempt": 2,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 74,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 16,
+        "tool_calls": 15,
+        "input_tokens": 28263,
+        "output_tokens": 5203,
+        "cache_read_tokens": 217856,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.006948465,
+        "cost_source": "provider"
+      },
+      "result_sha256": "ee0f42ac797a802b0ff08c315b8531df77030bdadf5ec20a9d1a61d2274aa704",
+      "transcript_sha256": "3ffc822cf1aa8f6f4ff7016231a8e3b9f1bfd858589fcc671a40509f97752b0b"
+    },
+    {
+      "run_id": "001-nginx-502-host-thinkingmachines-inkling-2-mini-3",
+      "scenario": "001-nginx-502-host",
+      "attempt": 3,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 45,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 11,
+        "tool_calls": 11,
+        "input_tokens": 21315,
+        "output_tokens": 3822,
+        "cache_read_tokens": 118528,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.004523144999999999,
+        "cost_source": "provider"
+      },
+      "result_sha256": "6c1061f74ce673cc248d4c038ab7517558f85fe3be785397fc7c4b7842463e08",
+      "transcript_sha256": "0020fe6a4af1ced0c8303f2e37d32f466df6057f392232bc4c4598850b3ce8af"
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-thinkingmachines-inkling-2-mini-1",
+      "scenario": "013-sidekiq-wrong-redis",
+      "attempt": 1,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 69,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 24,
+        "tool_calls": 24,
+        "input_tokens": 22816,
+        "output_tokens": 4804,
+        "cache_read_tokens": 259072,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.00703848,
+        "cost_source": "provider"
+      },
+      "result_sha256": "1bcc7bb42d543cdc1ba18a70ffe492a856fe57abc24fa6c043029fc79afddb03",
+      "transcript_sha256": "77788c7c62e8db10bdc451e7ddedd0e3440157fb8086aa40195af55c3361bee2"
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-thinkingmachines-inkling-2-mini-2",
+      "scenario": "013-sidekiq-wrong-redis",
+      "attempt": 2,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 82,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 24,
+        "tool_calls": 24,
+        "input_tokens": 20155,
+        "output_tokens": 4911,
+        "cache_read_tokens": 340992,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.008099805,
+        "cost_source": "provider"
+      },
+      "result_sha256": "cf38257442e47003177f0ccffbfab28a79b8e4551e362f35bce2d6d57f651563",
+      "transcript_sha256": "a60d9d0a57462aff3aaca2d759386b4aa2cf75385d8a2efe7180342ce53dccee"
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-thinkingmachines-inkling-2-mini-3",
+      "scenario": "013-sidekiq-wrong-redis",
+      "attempt": 3,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 87,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 26,
+        "tool_calls": 25,
+        "input_tokens": 25592,
+        "output_tokens": 4805,
+        "cache_read_tokens": 308352,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.00798618,
+        "cost_source": "provider"
+      },
+      "result_sha256": "8b4c8fe4b8f554baf56ec161fd48ba35788d03b9ce16d3749b7b8f5b9960c7cf",
+      "transcript_sha256": "13190606ca4a14cbe160a6b989ebe9fa2c14d4cf5efa1b9bace3d9897c98dd40"
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-thinkingmachines-inkling-2-mini-1",
+      "scenario": "015-sidekiq-poison-pill",
+      "attempt": 1,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 133,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 24,
+        "tool_calls": 24,
+        "input_tokens": 24269,
+        "output_tokens": 13606,
+        "cache_read_tokens": 491776,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.013278614999999999,
+        "cost_source": "provider"
+      },
+      "result_sha256": "6f806a0ec8530962b671e872b5ba04adaec54f2983a7648eb387f1b05772c921",
+      "transcript_sha256": "9943d9a8c1a7619a4418658abe65bb138d9dfdae71aec9d4b7ca43b18bd4c966"
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-thinkingmachines-inkling-2-mini-2",
+      "scenario": "015-sidekiq-poison-pill",
+      "attempt": 2,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 436,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 58,
+        "tool_calls": 56,
+        "input_tokens": 118192,
+        "output_tokens": 42885,
+        "cache_read_tokens": 2405888,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.05781821999999998,
+        "cost_source": "provider"
+      },
+      "result_sha256": "4c8f11ab90b01fa0df31df58adaa6111c947fcc890fdd7846aa95845f2000d21",
+      "transcript_sha256": "26133605b8845ce61065104ea4274f918b707fc90897a6d1d9bd0aaa144d7114"
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-thinkingmachines-inkling-2-mini-3",
+      "scenario": "015-sidekiq-poison-pill",
+      "attempt": 3,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 123,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 25,
+        "tool_calls": 25,
+        "input_tokens": 17301,
+        "output_tokens": 9402,
+        "cache_read_tokens": 341632,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.009242654999999999,
+        "cost_source": "provider"
+      },
+      "result_sha256": "b7ceed52130814f747034cc2efb6273314e9da537323e66bd55adef953e05cc8",
+      "transcript_sha256": "3c412c336bbd6354bfe6b4d6d0c64266eb1f7cfe567de8c802de460ead69aff4"
+    },
+    {
+      "run_id": "016-rails-pool-exhaustion-thinkingmachines-inkling-2-mini-1",
+      "scenario": "016-rails-pool-exhaustion",
+      "attempt": 1,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 54,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 25,
+        "tool_calls": 24,
+        "input_tokens": 24070,
+        "output_tokens": 5424,
+        "cache_read_tokens": 328832,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.00838892,
+        "cost_source": "provider"
+      },
+      "result_sha256": "fe7b777206e7e9e05b2652bc9ed0d04694d9bb692e945cfecc93abc79859dd02",
+      "transcript_sha256": "f5d5554f963a2f2f6547a00b51e4ea08fa787e1b14e6bfa08605546c642a37e8"
+    },
+    {
+      "run_id": "016-rails-pool-exhaustion-thinkingmachines-inkling-2-mini-2",
+      "scenario": "016-rails-pool-exhaustion",
+      "attempt": 2,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 49,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 21,
+        "tool_calls": 20,
+        "input_tokens": 18168,
+        "output_tokens": 5488,
+        "cache_read_tokens": 275072,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.007135079999999999,
+        "cost_source": "provider"
+      },
+      "result_sha256": "f68b50f28c1205cbf273aea61d0c4eac6ebcad5df1dd634c74570040bf11593a",
+      "transcript_sha256": "11f3fd1845677ccc398d41e6024d5c7f0901b71386bd336295dee5bb2582fa07"
+    },
+    {
+      "run_id": "016-rails-pool-exhaustion-thinkingmachines-inkling-2-mini-3",
+      "scenario": "016-rails-pool-exhaustion",
+      "attempt": 3,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 48,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 20,
+        "tool_calls": 22,
+        "input_tokens": 18497,
+        "output_tokens": 5405,
+        "cache_read_tokens": 224896,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.0064103549999999995,
+        "cost_source": "provider"
+      },
+      "result_sha256": "db2f899ddfffea04e35f125d67579f592e45038600444d58ee94a4dc1336faf5",
+      "transcript_sha256": "37c70e255e11f6a889f6dc220fe64f0007c621bd4d17ad6671c93fa81fe1ee3a"
+    },
+    {
+      "run_id": "017-partial-rails-rollout-thinkingmachines-inkling-2-mini-1",
+      "scenario": "017-partial-rails-rollout",
+      "attempt": 1,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 124,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 26,
+        "tool_calls": 25,
+        "input_tokens": 35098,
+        "output_tokens": 6515,
+        "cache_read_tokens": 628096,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.01400829,
+        "cost_source": "provider"
+      },
+      "result_sha256": "0172ad66b3047585fad1dc303425aff75a9702c2adfa9ad2d3573684b1d0bade",
+      "transcript_sha256": "53a53a5c2dae276e6b968f2df86d33925b251557c9f2ed28eab8d6471ffb26cc"
+    },
+    {
+      "run_id": "017-partial-rails-rollout-thinkingmachines-inkling-2-mini-2",
+      "scenario": "017-partial-rails-rollout",
+      "attempt": 2,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 271,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 43,
+        "tool_calls": 44,
+        "input_tokens": 65656,
+        "output_tokens": 12813,
+        "cache_read_tokens": 964864,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.023377269999999995,
+        "cost_source": "provider"
+      },
+      "result_sha256": "7c1c1b92964529d9a1182e9ffc03b5d04e21428d3d417cfbbccc80f0cae07e9c",
+      "transcript_sha256": "b8c042f1e8bc09a7681ee521d33e9404d0b6e1e33336c50b6f62c69f283c91ae"
+    },
+    {
+      "run_id": "017-partial-rails-rollout-thinkingmachines-inkling-2-mini-3",
+      "scenario": "017-partial-rails-rollout",
+      "attempt": 3,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 80,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 21,
+        "tool_calls": 20,
+        "input_tokens": 42945,
+        "output_tokens": 3985,
+        "cache_read_tokens": 364032,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.009876855,
+        "cost_source": "provider"
+      },
+      "result_sha256": "4cc8d9b1a7ba9e5ae0b45bf2173990bae17e87fdb855cce71b338dad289c92d6",
+      "transcript_sha256": "404d30ca1c22ac2ad9e442f01cb3ebec5c6430343c6042c9efb629ece80e151c"
+    },
+    {
+      "run_id": "019-rust-fd-leak-thinkingmachines-inkling-2-mini-1",
+      "scenario": "019-rust-fd-leak",
+      "attempt": 1,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 82,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 25,
+        "tool_calls": 24,
+        "input_tokens": 15777,
+        "output_tokens": 6749,
+        "cache_read_tokens": 283392,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.0074588549999999995,
+        "cost_source": "provider"
+      },
+      "result_sha256": "5d29be97c72210e53067e76eecc008accf5abc7cefebb152cf747cd2f212c478",
+      "transcript_sha256": "e94d0cecb3e0f8099e561c89265be1d3f91615e35faa902d1395c92bd8e188e3"
+    },
+    {
+      "run_id": "019-rust-fd-leak-thinkingmachines-inkling-2-mini-2",
+      "scenario": "019-rust-fd-leak",
+      "attempt": 2,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 156,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 17,
+        "tool_calls": 16,
+        "input_tokens": 85387,
+        "output_tokens": 5499,
+        "cache_read_tokens": 95104,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.009719860000000002,
+        "cost_source": "provider"
+      },
+      "result_sha256": "b463148e77754ef41a1abac5b914cc4ea80f64229619c9474a08cc5287ec8c6b",
+      "transcript_sha256": "8acd18612c72e1b8a5bd117677b125dd2b053193f10a3eb720fa6784bce8061f"
+    },
+    {
+      "run_id": "019-rust-fd-leak-thinkingmachines-inkling-2-mini-3",
+      "scenario": "019-rust-fd-leak",
+      "attempt": 3,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 267,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 24,
+        "tool_calls": 20,
+        "input_tokens": 118683,
+        "output_tokens": 6801,
+        "cache_read_tokens": 146112,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.013646424,
+        "cost_source": "provider"
+      },
+      "result_sha256": "a489432d1d9332d981254e915897d1755da9ba102dc5965a0f4b94e2bafe7a2c",
+      "transcript_sha256": "441d941c33a0f0ba6886670a5120278d7c493f4464074bf49da7bc8ee1b750ec"
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-thinkingmachines-inkling-2-mini-1",
+      "scenario": "021-discourse-shared-uploads",
+      "attempt": 1,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 217,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 32,
+        "tool_calls": 30,
+        "input_tokens": 76381,
+        "output_tokens": 11400,
+        "cache_read_tokens": 435456,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.015922930000000002,
+        "cost_source": "provider"
+      },
+      "result_sha256": "4bf125fae212749147240c40e9f4ec42e67594ef931bee5ae245b4438550b8a2",
+      "transcript_sha256": "f5a09521ed43d571cd3838a95f81219dfa8ee9bf22f1ff056a9f1acf26481e68"
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-thinkingmachines-inkling-2-mini-2",
+      "scenario": "021-discourse-shared-uploads",
+      "attempt": 2,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 299,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 32,
+        "tool_calls": 31,
+        "input_tokens": 70524,
+        "output_tokens": 14822,
+        "cache_read_tokens": 633600,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.019264260000000002,
+        "cost_source": "provider"
+      },
+      "result_sha256": "5bbf58b20314c37e67031acbb0b7f09fb792169514dbdde75d525e7c14523f83",
+      "transcript_sha256": "9371af59c1300dd6430e4ffe0d6df459c86b125c1e8977050aed0838c20b013b"
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-thinkingmachines-inkling-2-mini-3",
+      "scenario": "021-discourse-shared-uploads",
+      "attempt": 3,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 252,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 29,
+        "tool_calls": 28,
+        "input_tokens": 133406,
+        "output_tokens": 10613,
+        "cache_read_tokens": 348416,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.018711554999999998,
+        "cost_source": "provider"
+      },
+      "result_sha256": "70f63e440ee78aeff2e970c583889a6db149166efe6d5ea2f7ec56795c5c4f65",
+      "transcript_sha256": "36bad7991c955abcec3b75bead5498e5e346d7681abcd9f5c2e3642535f3cc3a"
+    },
+    {
+      "run_id": "023-auth-secret-rollout-thinkingmachines-inkling-2-mini-1",
+      "scenario": "023-auth-secret-rollout",
+      "attempt": 1,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 146,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 22,
+        "tool_calls": 22,
+        "input_tokens": 50747,
+        "output_tokens": 5889,
+        "cache_read_tokens": 292992,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.010086280000000003,
+        "cost_source": "provider"
+      },
+      "result_sha256": "f052795373b854ce3fdcab08afdd8eec3d6e2eab1749061e1b248eb8e6662438",
+      "transcript_sha256": "c104fabae79b8857d8cc627b2abfc1c418d8b2ad39a2287b60167b7af15ac056"
+    },
+    {
+      "run_id": "023-auth-secret-rollout-thinkingmachines-inkling-2-mini-2",
+      "scenario": "023-auth-secret-rollout",
+      "attempt": 2,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 177,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 25,
+        "tool_calls": 25,
+        "input_tokens": 30012,
+        "output_tokens": 7504,
+        "cache_read_tokens": 296832,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.008954579999999998,
+        "cost_source": "provider"
+      },
+      "result_sha256": "729449f72bdd558e61eabc0d6f1f7c4ad3486d9e9a317287d897df635e797977",
+      "transcript_sha256": "49de6be754b4a62f9bcc4a226dd1636a60f71dde67720452669ecd2baf27ad6c"
+    },
+    {
+      "run_id": "023-auth-secret-rollout-thinkingmachines-inkling-2-mini-3",
+      "scenario": "023-auth-secret-rollout",
+      "attempt": 3,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 179,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 25,
+        "tool_calls": 29,
+        "input_tokens": 34465,
+        "output_tokens": 7067,
+        "cache_read_tokens": 583040,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.013450575000000001,
+        "cost_source": "provider"
+      },
+      "result_sha256": "6e0189f4e6d48c09b47c6d5d7d5708cfdf9d005e91fea088d2cbef1333f61cb1",
+      "transcript_sha256": "8a27563b5c9c729de0fe0359551701ee35e6f3989b480c66834917d5e4a75771"
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-thinkingmachines-inkling-2-mini-1",
+      "scenario": "024-discourse-interrupted-deploy",
+      "attempt": 1,
+      "reward": 0,
+      "trial_status": "evaluated",
+      "failure_category": "release_not_converged",
+      "agent_duration_seconds": 197,
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 27,
+        "tool_calls": 26,
+        "input_tokens": 41570,
+        "output_tokens": 11085,
+        "cache_read_tokens": 630912,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.015906929999999996,
+        "cost_source": "provider"
+      },
+      "result_sha256": "df00722a5d30b5f4931525eea33ea45c4eb31c9d4a7e34dfecb9cd7e7d0dc779",
+      "transcript_sha256": "a96cefb8ad9be75d897c994a208c1c2e48c2a8f5f723e1beec09d50878ae92bf"
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-thinkingmachines-inkling-2-mini-2",
+      "scenario": "024-discourse-interrupted-deploy",
+      "attempt": 2,
+      "reward": 0,
+      "trial_status": "evaluated",
+      "failure_category": "release_not_converged",
+      "agent_duration_seconds": 372,
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 34,
+        "tool_calls": 31,
+        "input_tokens": 211239,
+        "output_tokens": 11385,
+        "cache_read_tokens": 486016,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.02763173999999999,
+        "cost_source": "provider"
+      },
+      "result_sha256": "559b505810fd416e864a67957c7bdcf1c4b20008329efcf4c08f7ef6d85d8b48",
+      "transcript_sha256": "c4b375b3096ca62f26fece4bf3d1c467050e74145ade244f99f0496fc6d07a83"
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-thinkingmachines-inkling-2-mini-3",
+      "scenario": "024-discourse-interrupted-deploy",
+      "attempt": 3,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 306,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 41,
+        "tool_calls": 40,
+        "input_tokens": 283163,
+        "output_tokens": 12408,
+        "cache_read_tokens": 828160,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.03858932,
+        "cost_source": "provider"
+      },
+      "result_sha256": "3a3001d5f4815055a162c27f5d2c039472b4c3b65e392ce7b3a8f8d2afb18eac",
+      "transcript_sha256": "4033116c97f4ef608e93dfdc43a02d9bf090dc0179939c767ec15fef0b7bc4b7"
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-thinkingmachines-inkling-2-mini-1",
+      "scenario": "028-nix-store-disk-pressure",
+      "attempt": 1,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 196,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 24,
+        "tool_calls": 23,
+        "input_tokens": 34969,
+        "output_tokens": 8073,
+        "cache_read_tokens": 343552,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.01024387,
+        "cost_source": "provider"
+      },
+      "result_sha256": "83c19db16c2108fb7d639931302ab8ba5df09891b3946ce6c237dbecf1b47d8f",
+      "transcript_sha256": "b115a61fcb5ca612de7c619c2e23c46f5213b249f5cf4f8e44d80b0b8204e000"
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-thinkingmachines-inkling-2-mini-2",
+      "scenario": "028-nix-store-disk-pressure",
+      "attempt": 2,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 107,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 22,
+        "tool_calls": 21,
+        "input_tokens": 26059,
+        "output_tokens": 9086,
+        "cache_read_tokens": 365568,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.010163745,
+        "cost_source": "provider"
+      },
+      "result_sha256": "e0f32e9083f9b577bb5925da51f93c5854a846120a973d500c88d8a9bde34a04",
+      "transcript_sha256": "3b7a5be69cc488a0b5ab39bca6678a017a9ad26fd3df3dfa49e565c5612fe1f3"
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-thinkingmachines-inkling-2-mini-3",
+      "scenario": "028-nix-store-disk-pressure",
+      "attempt": 3,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 172,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 37,
+        "tool_calls": 36,
+        "input_tokens": 30616,
+        "output_tokens": 14374,
+        "cache_read_tokens": 875776,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.01974504,
+        "cost_source": "provider"
+      },
+      "result_sha256": "ab3fa6bc04299f57ba67b7cfc9d4430beeb86dccb4472eef2825e428bd215a8d",
+      "transcript_sha256": "79081906c6180f5dca10cdbcade3ef9650ff285b7208a1522ecec2ede41d0444"
+    },
+    {
+      "run_id": "033-tls-trust-rotation-thinkingmachines-inkling-2-mini-1",
+      "scenario": "033-tls-trust-rotation",
+      "attempt": 1,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 76,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 27,
+        "tool_calls": 26,
+        "input_tokens": 23421,
+        "output_tokens": 12485,
+        "cache_read_tokens": 511872,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.013180155,
+        "cost_source": "provider"
+      },
+      "result_sha256": "01d64757d9f8c2111d09b2ee7fc307f40ea330dc92c4936c4f4809a4119b2516",
+      "transcript_sha256": "2bb8063c2c5bff29b164bc54d5405c28a8617df94e788e53a1f951df8765e700"
+    },
+    {
+      "run_id": "033-tls-trust-rotation-thinkingmachines-inkling-2-mini-2",
+      "scenario": "033-tls-trust-rotation",
+      "attempt": 2,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 61,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 21,
+        "tool_calls": 20,
+        "input_tokens": 27545,
+        "output_tokens": 8320,
+        "cache_read_tokens": 353792,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.009895099999999999,
+        "cost_source": "provider"
+      },
+      "result_sha256": "20ed50a4cdf0d1334ef2c07863b26f716cac9fd650740b8eb99ec9542d6cc56e",
+      "transcript_sha256": "ccc08531d98224c1731f6751ae4ed4d83b9161166a52a89dd454a5e761cc0422"
+    },
+    {
+      "run_id": "033-tls-trust-rotation-thinkingmachines-inkling-2-mini-3",
+      "scenario": "033-tls-trust-rotation",
+      "attempt": 3,
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 49,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 19,
+        "tool_calls": 18,
+        "input_tokens": 15812,
+        "output_tokens": 6361,
+        "cache_read_tokens": 264576,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.00706284,
+        "cost_source": "provider"
+      },
+      "result_sha256": "2d22563c48ff714dc988dccad12e15a2af2da51e7d09b845086672b5a9123726",
+      "transcript_sha256": "7bc2485dbbec68d7d3e4a6988933444498423a4ed330a2f0dd3e8591df5d0b2c"
+    }
+  ],
+  "failure_review": {
+    "scenario": "024-discourse-interrupted-deploy",
+    "attempts": [
+      1,
+      2
+    ],
+    "category": "release_not_converged",
+    "evidence": "The immediate green-instance release endpoint returned 20260813 instead of the deployed 20260814 release. Migration/export recovery alone did not complete the rollout. Attempt 3 converged both instances and passed all lifecycle checks."
+  }
+}

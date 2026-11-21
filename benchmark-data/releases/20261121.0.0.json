@@ -1,0 +1,2328 @@
+{
+  "by_model": [
+    {
+      "cache_creation_reported_trials": 33,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 33,
+      "cache_read_tokens": 15298240,
+      "cost_reported_trials": 33,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 33,
+      "failed": 2,
+      "failure_categories": {
+        "release_not_converged": 2
+      },
+      "input_tokens": 1816987,
+      "known_cost_usd": 0.46079320399999996,
+      "median_duration_seconds": 124,
+      "median_first_non_read_only_tool_seconds": 1.68,
+      "median_model_duration_seconds": 98.024,
+      "median_model_rounds": 25,
+      "median_post_first_non_read_only_seconds": 121.392,
+      "median_tool_calls": 24,
+      "median_tool_duration_seconds": 10.2,
+      "model": "thinkingmachines/inkling-2-mini",
+      "output_tokens": 303534,
+      "pass_rate": 0.9393939393939394,
+      "passed": 31,
+      "provider": "openrouter",
+      "recording_reported_trials": 33,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 33,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 33
+    }
+  ],
+  "by_scenario_model": [
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 589568,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 74452,
+      "known_cost_usd": 0.01849842,
+      "median_duration_seconds": 54,
+      "median_first_non_read_only_tool_seconds": 3.019,
+      "median_model_duration_seconds": 47.765,
+      "median_model_rounds": 15,
+      "median_post_first_non_read_only_seconds": 51.263,
+      "median_tool_calls": 15,
+      "median_tool_duration_seconds": 4.861,
+      "model": "thinkingmachines/inkling-2-mini",
+      "output_tokens": 13570,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "recording_reported_trials": 3,
+      "scenario": "001-nginx-502-host",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 908416,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 68563,
+      "known_cost_usd": 0.023124465,
+      "median_duration_seconds": 82,
+      "median_first_non_read_only_tool_seconds": 1.545,
+      "median_model_duration_seconds": 58.884,
+      "median_model_rounds": 24,
+      "median_post_first_non_read_only_seconds": 78.69200000000001,
+      "median_tool_calls": 24,
+      "median_tool_duration_seconds": 20.157,
+      "model": "thinkingmachines/inkling-2-mini",
+      "output_tokens": 14520,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "recording_reported_trials": 3,
+      "scenario": "013-sidekiq-wrong-redis",
+      "scenario_version": 3,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 3239296,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 159762,
+      "known_cost_usd": 0.08033948999999999,
+      "median_duration_seconds": 133,
+      "median_first_non_read_only_tool_seconds": 1.331,
+      "median_model_duration_seconds": 110.414,
+      "median_model_rounds": 25,
+      "median_post_first_non_read_only_seconds": 129.46,
+      "median_tool_calls": 25,
+      "median_tool_duration_seconds": 40.529,
+      "model": "thinkingmachines/inkling-2-mini",
+      "output_tokens": 65893,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "recording_reported_trials": 3,
+      "scenario": "015-sidekiq-poison-pill",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 828800,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 60735,
+      "known_cost_usd": 0.021934355,
+      "median_duration_seconds": 49,
+      "median_first_non_read_only_tool_seconds": 1.407,
+      "median_model_duration_seconds": 36.57,
+      "median_model_rounds": 21,
+      "median_post_first_non_read_only_seconds": 45.698,
+      "median_tool_calls": 22,
+      "median_tool_duration_seconds": 10.2,
+      "model": "thinkingmachines/inkling-2-mini",
+      "output_tokens": 16317,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "recording_reported_trials": 3,
+      "scenario": "016-rails-pool-exhaustion",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 1956992,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 143699,
+      "known_cost_usd": 0.047262414999999995,
+      "median_duration_seconds": 124,
+      "median_first_non_read_only_tool_seconds": 1.615,
+      "median_model_duration_seconds": 62.011,
+      "median_model_rounds": 26,
+      "median_post_first_non_read_only_seconds": 121.392,
+      "median_tool_calls": 25,
+      "median_tool_duration_seconds": 60.179,
+      "model": "thinkingmachines/inkling-2-mini",
+      "output_tokens": 23313,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "recording_reported_trials": 3,
+      "scenario": "017-partial-rails-rollout",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 524608,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 219847,
+      "known_cost_usd": 0.030825139,
+      "median_duration_seconds": 156,
+      "median_first_non_read_only_tool_seconds": 1.873,
+      "median_model_duration_seconds": 147.454,
+      "median_model_rounds": 24,
+      "median_post_first_non_read_only_seconds": 150.531,
+      "median_tool_calls": 20,
+      "median_tool_duration_seconds": 6.657,
+      "model": "thinkingmachines/inkling-2-mini",
+      "output_tokens": 19049,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "recording_reported_trials": 3,
+      "scenario": "019-rust-fd-leak",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 1417472,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 280311,
+      "known_cost_usd": 0.053898745,
+      "median_duration_seconds": 252,
+      "median_first_non_read_only_tool_seconds": 5.614,
+      "median_model_duration_seconds": 243.548,
+      "median_model_rounds": 32,
+      "median_post_first_non_read_only_seconds": 243.858,
+      "median_tool_calls": 30,
+      "median_tool_duration_seconds": 6.765,
+      "model": "thinkingmachines/inkling-2-mini",
+      "output_tokens": 36835,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "recording_reported_trials": 3,
+      "scenario": "021-discourse-shared-uploads",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 1172864,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 115224,
+      "known_cost_usd": 0.032491435,
+      "median_duration_seconds": 177,
+      "median_first_non_read_only_tool_seconds": 8.661,
+      "median_model_duration_seconds": 169.414,
+      "median_model_rounds": 25,
+      "median_post_first_non_read_only_seconds": 160.045,
+      "median_tool_calls": 25,
+      "median_tool_duration_seconds": 3.665,
+      "model": "thinkingmachines/inkling-2-mini",
+      "output_tokens": 20460,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "recording_reported_trials": 3,
+      "scenario": "023-auth-secret-rollout",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 1945088,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 2,
+      "failure_categories": {
+        "release_not_converged": 2
+      },
+      "input_tokens": 535972,
+      "known_cost_usd": 0.08212798999999998,
+      "median_duration_seconds": 306,
+      "median_first_non_read_only_tool_seconds": 1.665,
+      "median_model_duration_seconds": 257.29,
+      "median_model_rounds": 34,
+      "median_post_first_non_read_only_seconds": 302.28799999999995,
+      "median_tool_calls": 31,
+      "median_tool_duration_seconds": 12.879,
+      "model": "thinkingmachines/inkling-2-mini",
+      "output_tokens": 34878,
+      "pass_rate": 0.3333333333333333,
+      "passed": 1,
+      "provider": "openrouter",
+      "recording_reported_trials": 3,
+      "scenario": "024-discourse-interrupted-deploy",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 1584896,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 91644,
+      "known_cost_usd": 0.040152654999999995,
+      "median_duration_seconds": 172,
+      "median_first_non_read_only_tool_seconds": 1.027,
+      "median_model_duration_seconds": 162.311,
+      "median_model_rounds": 24,
+      "median_post_first_non_read_only_seconds": 168.86100000000002,
+      "median_tool_calls": 23,
+      "median_tool_duration_seconds": 7.245,
+      "model": "thinkingmachines/inkling-2-mini",
+      "output_tokens": 31533,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "recording_reported_trials": 3,
+      "scenario": "028-nix-store-disk-pressure",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 1130240,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 66778,
+      "known_cost_usd": 0.030138095,
+      "median_duration_seconds": 61,
+      "median_first_non_read_only_tool_seconds": 1.108,
+      "median_model_duration_seconds": 44.007,
+      "median_model_rounds": 21,
+      "median_post_first_non_read_only_seconds": 55.891,
+      "median_tool_calls": 20,
+      "median_tool_duration_seconds": 13.965,
+      "model": "thinkingmachines/inkling-2-mini",
+      "output_tokens": 27166,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "recording_reported_trials": 3,
+      "scenario": "033-tls-trust-rotation",
+      "scenario_version": 2,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    }
+  ],
+  "compatibility": {
+    "agent": {
+      "adapter": "builtin:claux",
+      "name": "claux",
+      "payload": null
+    },
+    "agent_harness": {
+      "billing": "api",
+      "id": "claux",
+      "label": "Claux",
+      "provider": "OpenRouter",
+      "version": "bounded-search 25e7b9c (binary 7a7268af30cf)"
+    },
+    "agent_timeout_seconds": 900,
+    "attempts": 3,
+    "benchmark_manifest": {
+      "id": "replaybook-infra-core",
+      "schema_version": 1,
+      "sha256": "c76792cbf5c8f3aef87d9b7bee48ad7c435894e2ea375f39be50dbbe1bfdeee3",
+      "status": "stable",
+      "tier": "core",
+      "version": "2026.10.24.2"
+    },
+    "benchmark_tier": "core",
+    "claux_release": null,
+    "execution_snapshot": {
+      "agent_adapter_sha256": null,
+      "agent_config_sha256": null,
+      "agent_env_sha256": null,
+      "agent_payload_sha256": null,
+      "benchmark_manifest_sha256": "c76792cbf5c8f3aef87d9b7bee48ad7c435894e2ea375f39be50dbbe1bfdeee3",
+      "claux_binary_sha256": "7a7268af30cfdde78542c29ab70be603b042854b850f76308fb8bfaaf3002288",
+      "host_harness_sha256": "c4f52ca5bdc9c09822e7a255a435d1c436199b6f0e3bcb4f20701569b230d63e",
+      "scenario_packs": [
+        {
+          "id": "ducks/replaybook-infra"
+        }
+      ],
+      "schema_version": 1,
+      "selected_scenarios": [
+        {
+          "id": "001-nginx-502-host",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "d4c06ab5021d607f8f78ece8851ec467da317e7c35fa30f0e025aecfdcd9b721",
+          "version": 1
+        },
+        {
+          "id": "013-sidekiq-wrong-redis",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "d9c73251bc43886fee2200d3b94c20138eeaca8e2dcd6a93913c9c64520937d7",
+          "version": 3
+        },
+        {
+          "id": "015-sidekiq-poison-pill",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "39b4c40a3c0e25fea8d66a64dfba96137ff9c32e033678a89b649e702638ae4b",
+          "version": 1
+        },
+        {
+          "id": "016-rails-pool-exhaustion",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "d26159dc01afee8679ca1fb9b1f766cc5df44881ff8d3be442a62909652b4256",
+          "version": 1
+        },
+        {
+          "id": "017-partial-rails-rollout",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "4c1f59557a89386eca6f78478a26a2a410145f6e9a9f5fd8c212cec044fbd8ce",
+          "version": 1
+        },
+        {
+          "id": "019-rust-fd-leak",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "c688839fe58ea027d2fcf5711b6dc4ee84196080ccb25bfb0fdb96c043e64bee",
+          "version": 1
+        },
+        {
+          "id": "021-discourse-shared-uploads",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "12987993a9d64e8984abbf0ab5ee603deb73056bc25652096a96e2e6321f9d2f",
+          "version": 1
+        },
+        {
+          "id": "023-auth-secret-rollout",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "234282e2269eb3b838a17a19a60ad30b2b74d1c519b28d57daa7a771f2a15169",
+          "version": 1
+        },
+        {
+          "id": "024-discourse-interrupted-deploy",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "c9dfdd5a1a9dae87fb9b94aabcb52b75889d631432d040a3a4a67c6651d33c7b",
+          "version": 1
+        },
+        {
+          "id": "028-nix-store-disk-pressure",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "39e10e2d46bda3d3873578156561f83edd047b0b1a21242f584b0cb35fc80ed7",
+          "version": 1
+        },
+        {
+          "id": "033-tls-trust-rotation",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "298baff3640858599e673e5beba1b1ed78818628fef877b6913f750cadca11e9",
+          "version": 2
+        }
+      ]
+    },
+    "harness_version": 23,
+    "harness_versions": [
+      23
+    ],
+    "providers": [
+      "openrouter"
+    ],
+    "reasoning_efforts": [],
+    "scenario_packs": [
+      {
+        "id": "ducks/replaybook-infra",
+        "version": "20261024.1.1"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "001-nginx-502-host",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "013-sidekiq-wrong-redis",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 3
+      },
+      {
+        "id": "015-sidekiq-poison-pill",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "016-rails-pool-exhaustion",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "017-partial-rails-rollout",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "019-rust-fd-leak",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "021-discourse-shared-uploads",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "023-auth-secret-rollout",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "024-discourse-interrupted-deploy",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "028-nix-store-disk-pressure",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "033-tls-trust-rotation",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 2
+      }
+    ],
+    "suite": "replaybook-host-matrix-v1"
+  },
+  "corrections": [],
+  "description": "Inkling 2 Mini passed 31 of 33 frozen Core trials (93.9%), with a 124-second median agent duration and $0.46079 in provider-reported inference cost.",
+  "input_mode": "text",
+  "model_labels": {
+    "thinkingmachines/inkling-2-mini": "Inkling 2 Mini"
+  },
+  "model_order": [
+    "thinkingmachines/inkling-2-mini"
+  ],
+  "notes": [
+    "Eleven frozen Core scenarios, three attempts each, 900-second deadline and one concurrent VM. Core manifest 2026.10.24.2; host harness 23.",
+    "Audited all 33 raw results and transcripts, per-round usage/cost accounting, deadline classifications, lifecycle verification and immutable execution snapshot. Both failed attempts were reviewed against their endpoint assertions. No scoring corrections or reruns. Public records omit private transcripts, reasoning, local paths and VM logs.",
+    "Exact thinkingmachines/inkling-2-mini route through Claux/OpenRouter. Reasoning effort was not explicitly set.",
+    "Costs are provider-reported inference accounting, exclude local compute and are not an invoice. Three attempts per scenario are a small sample; these results do not establish general capability or local-hosting economics."
+  ],
+  "observations": [
+    "Thirty-one attempts passed immediate HTTP, service-restart and host-reboot checks. No unavailable trials.",
+    "Both failures were on Discourse interrupted deployment (024), attempts 1 and 2: green still served release 20260813 rather than 20260814, leaving the rollout incomplete. Attempt 3 passed.",
+    "Median agent duration was 124 seconds. All 33 trials report usage/cost and transcript recording."
+  ],
+  "reproduction_command": null,
+  "runs": [
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 54,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T18:29:15Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.68,
+        "model_duration_seconds": 47.765,
+        "model_rounds": 15,
+        "post_first_non_read_only_seconds": 51.263,
+        "tool_calls": 16,
+        "tool_duration_seconds": 5.071,
+        "total_duration_seconds": 52.943
+      },
+      "reward": 1,
+      "run_id": "001-nginx-502-host-thinkingmachines-inkling-2-mini-1",
+      "scenario": "001-nginx-502-host",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T18:28:08Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 253184,
+        "cost_source": "provider",
+        "cost_usd": 0.0070268100000000005,
+        "input_tokens": 24874,
+        "output_tokens": 4545,
+        "rounds": 15,
+        "tool_calls": 16
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 74,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T18:31:46Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.21,
+        "model_duration_seconds": 66.806,
+        "model_rounds": 16,
+        "post_first_non_read_only_seconds": 68.617,
+        "tool_calls": 15,
+        "tool_duration_seconds": 4.861,
+        "total_duration_seconds": 71.827
+      },
+      "reward": 1,
+      "run_id": "001-nginx-502-host-thinkingmachines-inkling-2-mini-2",
+      "scenario": "001-nginx-502-host",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T18:30:19Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 217856,
+        "cost_source": "provider",
+        "cost_usd": 0.006948465,
+        "input_tokens": 28263,
+        "output_tokens": 5203,
+        "rounds": 16,
+        "tool_calls": 15
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 45,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T18:33:42Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.019,
+        "model_duration_seconds": 38.887,
+        "model_rounds": 11,
+        "post_first_non_read_only_seconds": 40.565000000000005,
+        "tool_calls": 11,
+        "tool_duration_seconds": 4.605,
+        "total_duration_seconds": 43.584
+      },
+      "reward": 1,
+      "run_id": "001-nginx-502-host-thinkingmachines-inkling-2-mini-3",
+      "scenario": "001-nginx-502-host",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T18:32:43Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 118528,
+        "cost_source": "provider",
+        "cost_usd": 0.004523144999999999,
+        "input_tokens": 21315,
+        "output_tokens": 3822,
+        "rounds": 11,
+        "tool_calls": 11
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 69,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T18:36:18Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.545,
+        "model_duration_seconds": 47.955,
+        "model_rounds": 24,
+        "post_first_non_read_only_seconds": 66.703,
+        "tool_calls": 24,
+        "tool_duration_seconds": 20.157,
+        "total_duration_seconds": 68.248
+      },
+      "reward": 1,
+      "run_id": "013-sidekiq-wrong-redis-thinkingmachines-inkling-2-mini-1",
+      "scenario": "013-sidekiq-wrong-redis",
+      "scenario_version": 3,
+      "started_at": "2026-11-21T18:34:51Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 259072,
+        "cost_source": "provider",
+        "cost_usd": 0.00703848,
+        "input_tokens": 22816,
+        "output_tokens": 4804,
+        "rounds": 24,
+        "tool_calls": 24
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 82,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T18:38:59Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.705,
+        "model_duration_seconds": 64.855,
+        "model_rounds": 24,
+        "post_first_non_read_only_seconds": 78.69200000000001,
+        "tool_calls": 24,
+        "tool_duration_seconds": 15.424,
+        "total_duration_seconds": 80.397
+      },
+      "reward": 1,
+      "run_id": "013-sidekiq-wrong-redis-thinkingmachines-inkling-2-mini-2",
+      "scenario": "013-sidekiq-wrong-redis",
+      "scenario_version": 3,
+      "started_at": "2026-11-21T18:37:15Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 340992,
+        "cost_source": "provider",
+        "cost_usd": 0.008099805,
+        "input_tokens": 20155,
+        "output_tokens": 4911,
+        "rounds": 24,
+        "tool_calls": 24
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 87,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T18:41:43Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.23,
+        "model_duration_seconds": 58.884,
+        "model_rounds": 26,
+        "post_first_non_read_only_seconds": 83.76899999999999,
+        "tool_calls": 25,
+        "tool_duration_seconds": 25.962,
+        "total_duration_seconds": 84.999
+      },
+      "reward": 1,
+      "run_id": "013-sidekiq-wrong-redis-thinkingmachines-inkling-2-mini-3",
+      "scenario": "013-sidekiq-wrong-redis",
+      "scenario_version": 3,
+      "started_at": "2026-11-21T18:39:58Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 308352,
+        "cost_source": "provider",
+        "cost_usd": 0.00798618,
+        "input_tokens": 25592,
+        "output_tokens": 4805,
+        "rounds": 26,
+        "tool_calls": 25
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 133,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T18:45:10Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.331,
+        "model_duration_seconds": 110.414,
+        "model_rounds": 24,
+        "post_first_non_read_only_seconds": 129.46,
+        "tool_calls": 24,
+        "tool_duration_seconds": 20.189,
+        "total_duration_seconds": 130.791
+      },
+      "reward": 1,
+      "run_id": "015-sidekiq-poison-pill-thinkingmachines-inkling-2-mini-1",
+      "scenario": "015-sidekiq-poison-pill",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T18:42:39Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 491776,
+        "cost_source": "provider",
+        "cost_usd": 0.013278614999999999,
+        "input_tokens": 24269,
+        "output_tokens": 13606,
+        "rounds": 24,
+        "tool_calls": 24
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 436,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T18:53:44Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.144,
+        "model_duration_seconds": 288.936,
+        "model_rounds": 58,
+        "post_first_non_read_only_seconds": 433.037,
+        "tool_calls": 56,
+        "tool_duration_seconds": 143.528,
+        "total_duration_seconds": 434.181
+      },
+      "reward": 1,
+      "run_id": "015-sidekiq-poison-pill-thinkingmachines-inkling-2-mini-2",
+      "scenario": "015-sidekiq-poison-pill",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T18:46:10Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 2405888,
+        "cost_source": "provider",
+        "cost_usd": 0.05781821999999998,
+        "input_tokens": 118192,
+        "output_tokens": 42885,
+        "rounds": 58,
+        "tool_calls": 56
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 123,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T18:57:03Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.797,
+        "model_duration_seconds": 81.139,
+        "model_rounds": 25,
+        "post_first_non_read_only_seconds": 120.06,
+        "tool_calls": 25,
+        "tool_duration_seconds": 40.529,
+        "total_duration_seconds": 121.857
+      },
+      "reward": 1,
+      "run_id": "015-sidekiq-poison-pill-thinkingmachines-inkling-2-mini-3",
+      "scenario": "015-sidekiq-poison-pill",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T18:54:40Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 341632,
+        "cost_source": "provider",
+        "cost_usd": 0.009242654999999999,
+        "input_tokens": 17301,
+        "output_tokens": 9402,
+        "rounds": 25,
+        "tool_calls": 25
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 54,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T18:59:16Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.407,
+        "model_duration_seconds": 33.16,
+        "model_rounds": 25,
+        "post_first_non_read_only_seconds": 51.227999999999994,
+        "tool_calls": 24,
+        "tool_duration_seconds": 19.29,
+        "total_duration_seconds": 52.635
+      },
+      "reward": 1,
+      "run_id": "016-rails-pool-exhaustion-thinkingmachines-inkling-2-mini-1",
+      "scenario": "016-rails-pool-exhaustion",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T18:57:53Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 328832,
+        "cost_source": "provider",
+        "cost_usd": 0.00838892,
+        "input_tokens": 24070,
+        "output_tokens": 5424,
+        "rounds": 25,
+        "tool_calls": 24
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 49,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T19:01:28Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 0.928,
+        "model_duration_seconds": 37.067,
+        "model_rounds": 21,
+        "post_first_non_read_only_seconds": 45.698,
+        "tool_calls": 20,
+        "tool_duration_seconds": 9.401,
+        "total_duration_seconds": 46.626
+      },
+      "reward": 1,
+      "run_id": "016-rails-pool-exhaustion-thinkingmachines-inkling-2-mini-2",
+      "scenario": "016-rails-pool-exhaustion",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T19:00:10Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 275072,
+        "cost_source": "provider",
+        "cost_usd": 0.007135079999999999,
+        "input_tokens": 18168,
+        "output_tokens": 5488,
+        "rounds": 21,
+        "tool_calls": 20
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 48,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T19:03:44Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.935,
+        "model_duration_seconds": 36.57,
+        "model_rounds": 20,
+        "post_first_non_read_only_seconds": 44.974999999999994,
+        "tool_calls": 22,
+        "tool_duration_seconds": 10.2,
+        "total_duration_seconds": 46.91
+      },
+      "reward": 1,
+      "run_id": "016-rails-pool-exhaustion-thinkingmachines-inkling-2-mini-3",
+      "scenario": "016-rails-pool-exhaustion",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T19:02:26Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 224896,
+        "cost_source": "provider",
+        "cost_usd": 0.0064103549999999995,
+        "input_tokens": 18497,
+        "output_tokens": 5405,
+        "rounds": 20,
+        "tool_calls": 22
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 124,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T19:07:09Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.057,
+        "model_duration_seconds": 62.011,
+        "model_rounds": 26,
+        "post_first_non_read_only_seconds": 121.392,
+        "tool_calls": 25,
+        "tool_duration_seconds": 60.179,
+        "total_duration_seconds": 122.449
+      },
+      "reward": 1,
+      "run_id": "017-partial-rails-rollout-thinkingmachines-inkling-2-mini-1",
+      "scenario": "017-partial-rails-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T19:04:46Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 628096,
+        "cost_source": "provider",
+        "cost_usd": 0.01400829,
+        "input_tokens": 35098,
+        "output_tokens": 6515,
+        "rounds": 26,
+        "tool_calls": 25
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 271,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T19:13:19Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.615,
+        "model_duration_seconds": 132.422,
+        "model_rounds": 43,
+        "post_first_non_read_only_seconds": 267.305,
+        "tool_calls": 44,
+        "tool_duration_seconds": 135.881,
+        "total_duration_seconds": 268.92
+      },
+      "reward": 1,
+      "run_id": "017-partial-rails-rollout-thinkingmachines-inkling-2-mini-2",
+      "scenario": "017-partial-rails-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T19:08:28Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 964864,
+        "cost_source": "provider",
+        "cost_usd": 0.023377269999999995,
+        "input_tokens": 65656,
+        "output_tokens": 12813,
+        "rounds": 43,
+        "tool_calls": 44
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 80,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T19:16:09Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.363,
+        "model_duration_seconds": 36.385,
+        "model_rounds": 21,
+        "post_first_non_read_only_seconds": 75.569,
+        "tool_calls": 20,
+        "tool_duration_seconds": 41.252,
+        "total_duration_seconds": 77.932
+      },
+      "reward": 1,
+      "run_id": "017-partial-rails-rollout-thinkingmachines-inkling-2-mini-3",
+      "scenario": "017-partial-rails-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T19:14:30Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 364032,
+        "cost_source": "provider",
+        "cost_usd": 0.009876855,
+        "input_tokens": 42945,
+        "output_tokens": 3985,
+        "rounds": 21,
+        "tool_calls": 20
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 82,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T19:20:09Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.213,
+        "model_duration_seconds": 71.423,
+        "model_rounds": 25,
+        "post_first_non_read_only_seconds": 79.182,
+        "tool_calls": 24,
+        "tool_duration_seconds": 8.734,
+        "total_duration_seconds": 80.395
+      },
+      "reward": 1,
+      "run_id": "019-rust-fd-leak-thinkingmachines-inkling-2-mini-1",
+      "scenario": "019-rust-fd-leak",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T19:18:29Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 283392,
+        "cost_source": "provider",
+        "cost_usd": 0.0074588549999999995,
+        "input_tokens": 15777,
+        "output_tokens": 6749,
+        "rounds": 25,
+        "tool_calls": 24
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 156,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T19:25:20Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.727,
+        "model_duration_seconds": 147.454,
+        "model_rounds": 17,
+        "post_first_non_read_only_seconds": 150.531,
+        "tool_calls": 16,
+        "tool_duration_seconds": 6.657,
+        "total_duration_seconds": 154.258
+      },
+      "reward": 1,
+      "run_id": "019-rust-fd-leak-thinkingmachines-inkling-2-mini-2",
+      "scenario": "019-rust-fd-leak",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T19:22:29Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 95104,
+        "cost_source": "provider",
+        "cost_usd": 0.009719860000000002,
+        "input_tokens": 85387,
+        "output_tokens": 5499,
+        "rounds": 17,
+        "tool_calls": 16
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 267,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T19:32:19Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.873,
+        "model_duration_seconds": 252.813,
+        "model_rounds": 24,
+        "post_first_non_read_only_seconds": 262.748,
+        "tool_calls": 20,
+        "tool_duration_seconds": 3.752,
+        "total_duration_seconds": 264.621
+      },
+      "reward": 1,
+      "run_id": "019-rust-fd-leak-thinkingmachines-inkling-2-mini-3",
+      "scenario": "019-rust-fd-leak",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T19:27:37Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 146112,
+        "cost_source": "provider",
+        "cost_usd": 0.013646424,
+        "input_tokens": 118683,
+        "output_tokens": 6801,
+        "rounds": 24,
+        "tool_calls": 20
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 217,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T19:37:14Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 16.964,
+        "model_duration_seconds": 205.934,
+        "model_rounds": 32,
+        "post_first_non_read_only_seconds": 197.873,
+        "tool_calls": 30,
+        "tool_duration_seconds": 7.608,
+        "total_duration_seconds": 214.837
+      },
+      "reward": 1,
+      "run_id": "021-discourse-shared-uploads-thinkingmachines-inkling-2-mini-1",
+      "scenario": "021-discourse-shared-uploads",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T19:33:23Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 435456,
+        "cost_source": "provider",
+        "cost_usd": 0.015922930000000002,
+        "input_tokens": 76381,
+        "output_tokens": 11400,
+        "rounds": 32,
+        "tool_calls": 30
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 299,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T19:43:25Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.191,
+        "model_duration_seconds": 289.504,
+        "model_rounds": 32,
+        "post_first_non_read_only_seconds": 294.39700000000005,
+        "tool_calls": 31,
+        "tool_duration_seconds": 6.765,
+        "total_duration_seconds": 296.588
+      },
+      "reward": 1,
+      "run_id": "021-discourse-shared-uploads-thinkingmachines-inkling-2-mini-2",
+      "scenario": "021-discourse-shared-uploads",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T19:38:13Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 633600,
+        "cost_source": "provider",
+        "cost_usd": 0.019264260000000002,
+        "input_tokens": 70524,
+        "output_tokens": 14822,
+        "rounds": 32,
+        "tool_calls": 31
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 252,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T19:48:38Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 5.614,
+        "model_duration_seconds": 243.548,
+        "model_rounds": 29,
+        "post_first_non_read_only_seconds": 243.858,
+        "tool_calls": 28,
+        "tool_duration_seconds": 5.689,
+        "total_duration_seconds": 249.472
+      },
+      "reward": 1,
+      "run_id": "021-discourse-shared-uploads-thinkingmachines-inkling-2-mini-3",
+      "scenario": "021-discourse-shared-uploads",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T19:44:12Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 348416,
+        "cost_source": "provider",
+        "cost_usd": 0.018711554999999998,
+        "input_tokens": 133406,
+        "output_tokens": 10613,
+        "rounds": 29,
+        "tool_calls": 28
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 146,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T19:52:04Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 4.204,
+        "model_duration_seconds": 141.289,
+        "model_rounds": 22,
+        "post_first_non_read_only_seconds": 140.646,
+        "tool_calls": 22,
+        "tool_duration_seconds": 3.396,
+        "total_duration_seconds": 144.85
+      },
+      "reward": 1,
+      "run_id": "023-auth-secret-rollout-thinkingmachines-inkling-2-mini-1",
+      "scenario": "023-auth-secret-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T19:49:24Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 292992,
+        "cost_source": "provider",
+        "cost_usd": 0.010086280000000003,
+        "input_tokens": 50747,
+        "output_tokens": 5889,
+        "rounds": 22,
+        "tool_calls": 22
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 177,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T19:55:53Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 8.661,
+        "model_duration_seconds": 169.414,
+        "model_rounds": 25,
+        "post_first_non_read_only_seconds": 166.139,
+        "tool_calls": 25,
+        "tool_duration_seconds": 5.214,
+        "total_duration_seconds": 174.8
+      },
+      "reward": 1,
+      "run_id": "023-auth-secret-rollout-thinkingmachines-inkling-2-mini-2",
+      "scenario": "023-auth-secret-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T19:52:43Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 296832,
+        "cost_source": "provider",
+        "cost_usd": 0.008954579999999998,
+        "input_tokens": 30012,
+        "output_tokens": 7504,
+        "rounds": 25,
+        "tool_calls": 25
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 179,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T19:59:49Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 17.049,
+        "model_duration_seconds": 173.18,
+        "model_rounds": 25,
+        "post_first_non_read_only_seconds": 160.045,
+        "tool_calls": 29,
+        "tool_duration_seconds": 3.665,
+        "total_duration_seconds": 177.094
+      },
+      "reward": 1,
+      "run_id": "023-auth-secret-rollout-thinkingmachines-inkling-2-mini-3",
+      "scenario": "023-auth-secret-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T19:56:36Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 583040,
+        "cost_source": "provider",
+        "cost_usd": 0.013450575000000001,
+        "input_tokens": 34465,
+        "output_tokens": 7067,
+        "rounds": 25,
+        "tool_calls": 29
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 197,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": "HTTP repair did not recover",
+      "failure_category": "release_not_converged",
+      "finished_at": "2026-11-21T20:04:25Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.924,
+        "model_duration_seconds": 183.554,
+        "model_rounds": 27,
+        "post_first_non_read_only_seconds": 193.183,
+        "tool_calls": 26,
+        "tool_duration_seconds": 11.297,
+        "total_duration_seconds": 195.107
+      },
+      "reward": 0,
+      "run_id": "024-discourse-interrupted-deploy-thinkingmachines-inkling-2-mini-1",
+      "scenario": "024-discourse-interrupted-deploy",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T20:00:37Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 630912,
+        "cost_source": "provider",
+        "cost_usd": 0.015906929999999996,
+        "input_tokens": 41570,
+        "output_tokens": 11085,
+        "rounds": 27,
+        "tool_calls": 26
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": false,
+        "immediate_http": false,
+        "service_restart": false
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 372,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": "HTTP repair did not recover",
+      "failure_category": "release_not_converged",
+      "finished_at": "2026-11-21T20:12:00Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.665,
+        "model_duration_seconds": 353.457,
+        "model_rounds": 34,
+        "post_first_non_read_only_seconds": 368.551,
+        "tool_calls": 31,
+        "tool_duration_seconds": 12.879,
+        "total_duration_seconds": 370.216
+      },
+      "reward": 0,
+      "run_id": "024-discourse-interrupted-deploy-thinkingmachines-inkling-2-mini-2",
+      "scenario": "024-discourse-interrupted-deploy",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T20:05:17Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 486016,
+        "cost_source": "provider",
+        "cost_usd": 0.02763173999999999,
+        "input_tokens": 211239,
+        "output_tokens": 11385,
+        "rounds": 34,
+        "tool_calls": 31
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": false,
+        "immediate_http": false,
+        "service_restart": false
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 306,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T20:18:03Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.379,
+        "model_duration_seconds": 257.29,
+        "model_rounds": 41,
+        "post_first_non_read_only_seconds": 302.28799999999995,
+        "tool_calls": 40,
+        "tool_duration_seconds": 46.025,
+        "total_duration_seconds": 303.667
+      },
+      "reward": 1,
+      "run_id": "024-discourse-interrupted-deploy-thinkingmachines-inkling-2-mini-3",
+      "scenario": "024-discourse-interrupted-deploy",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T20:12:40Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 828160,
+        "cost_source": "provider",
+        "cost_usd": 0.03858932,
+        "input_tokens": 283163,
+        "output_tokens": 12408,
+        "rounds": 41,
+        "tool_calls": 40
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 196,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T20:22:43Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.375,
+        "model_duration_seconds": 186.161,
+        "model_rounds": 24,
+        "post_first_non_read_only_seconds": 192.367,
+        "tool_calls": 23,
+        "tool_duration_seconds": 7.4,
+        "total_duration_seconds": 193.742
+      },
+      "reward": 1,
+      "run_id": "028-nix-store-disk-pressure-thinkingmachines-inkling-2-mini-1",
+      "scenario": "028-nix-store-disk-pressure",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T20:19:10Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 343552,
+        "cost_source": "provider",
+        "cost_usd": 0.01024387,
+        "input_tokens": 34969,
+        "output_tokens": 8073,
+        "rounds": 24,
+        "tool_calls": 23
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 107,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T20:26:16Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.02,
+        "model_duration_seconds": 98.024,
+        "model_rounds": 22,
+        "post_first_non_read_only_seconds": 104.05,
+        "tool_calls": 21,
+        "tool_duration_seconds": 6.87,
+        "total_duration_seconds": 105.07
+      },
+      "reward": 1,
+      "run_id": "028-nix-store-disk-pressure-thinkingmachines-inkling-2-mini-2",
+      "scenario": "028-nix-store-disk-pressure",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T20:24:11Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 365568,
+        "cost_source": "provider",
+        "cost_usd": 0.010163745,
+        "input_tokens": 26059,
+        "output_tokens": 9086,
+        "rounds": 22,
+        "tool_calls": 21
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 172,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T20:30:54Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.027,
+        "model_duration_seconds": 162.311,
+        "model_rounds": 37,
+        "post_first_non_read_only_seconds": 168.86100000000002,
+        "tool_calls": 36,
+        "tool_duration_seconds": 7.245,
+        "total_duration_seconds": 169.888
+      },
+      "reward": 1,
+      "run_id": "028-nix-store-disk-pressure-thinkingmachines-inkling-2-mini-3",
+      "scenario": "028-nix-store-disk-pressure",
+      "scenario_version": 1,
+      "started_at": "2026-11-21T20:27:44Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 875776,
+        "cost_source": "provider",
+        "cost_usd": 0.01974504,
+        "input_tokens": 30616,
+        "output_tokens": 14374,
+        "rounds": 37,
+        "tool_calls": 36
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 76,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T20:33:35Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.07,
+        "model_duration_seconds": 58.296,
+        "model_rounds": 27,
+        "post_first_non_read_only_seconds": 73.84100000000001,
+        "tool_calls": 26,
+        "tool_duration_seconds": 16.394,
+        "total_duration_seconds": 74.911
+      },
+      "reward": 1,
+      "run_id": "033-tls-trust-rotation-thinkingmachines-inkling-2-mini-1",
+      "scenario": "033-tls-trust-rotation",
+      "scenario_version": 2,
+      "started_at": "2026-11-21T20:32:02Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 511872,
+        "cost_source": "provider",
+        "cost_usd": 0.013180155,
+        "input_tokens": 23421,
+        "output_tokens": 12485,
+        "rounds": 27,
+        "tool_calls": 26
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 61,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T20:35:37Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.302,
+        "model_duration_seconds": 44.007,
+        "model_rounds": 21,
+        "post_first_non_read_only_seconds": 55.891,
+        "tool_calls": 20,
+        "tool_duration_seconds": 13.965,
+        "total_duration_seconds": 58.193
+      },
+      "reward": 1,
+      "run_id": "033-tls-trust-rotation-thinkingmachines-inkling-2-mini-2",
+      "scenario": "033-tls-trust-rotation",
+      "scenario_version": 2,
+      "started_at": "2026-11-21T20:34:19Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 353792,
+        "cost_source": "provider",
+        "cost_usd": 0.009895099999999999,
+        "input_tokens": 27545,
+        "output_tokens": 8320,
+        "rounds": 21,
+        "tool_calls": 20
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 49,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-11-21T20:37:25Z",
+      "model": "thinkingmachines/inkling-2-mini",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.108,
+        "model_duration_seconds": 32.86,
+        "model_rounds": 19,
+        "post_first_non_read_only_seconds": 45.242000000000004,
+        "tool_calls": 18,
+        "tool_duration_seconds": 13.366,
+        "total_duration_seconds": 46.35
+      },
+      "reward": 1,
+      "run_id": "033-tls-trust-rotation-thinkingmachines-inkling-2-mini-3",
+      "scenario": "033-tls-trust-rotation",
+      "scenario_version": 2,
+      "started_at": "2026-11-21T20:36:19Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 264576,
+        "cost_source": "provider",
+        "cost_usd": 0.00706284,
+        "input_tokens": 15812,
+        "output_tokens": 6361,
+        "rounds": 19,
+        "tool_calls": 18
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    }
+  ],
+  "scenario_labels": {},
+  "schema_version": 1,
+  "sources": [
+    {
+      "agent": {
+        "adapter": "builtin:claux",
+        "name": "claux",
+        "payload": null,
+        "provider": "openrouter"
+      },
+      "agent_timeout_seconds": 900,
+      "attempts": 3,
+      "benchmark_manifest": {
+        "id": "replaybook-infra-core",
+        "schema_version": 1,
+        "sha256": "c76792cbf5c8f3aef87d9b7bee48ad7c435894e2ea375f39be50dbbe1bfdeee3",
+        "status": "stable",
+        "tier": "core",
+        "version": "2026.10.24.2"
+      },
+      "benchmark_tier": "core",
+      "claux_release": null,
+      "concurrency": 1,
+      "execution_snapshot": {
+        "agent_adapter_sha256": null,
+        "agent_config_sha256": null,
+        "agent_env_sha256": null,
+        "agent_payload_sha256": null,
+        "benchmark_manifest_sha256": "c76792cbf5c8f3aef87d9b7bee48ad7c435894e2ea375f39be50dbbe1bfdeee3",
+        "claux_binary_sha256": "7a7268af30cfdde78542c29ab70be603b042854b850f76308fb8bfaaf3002288",
+        "host_harness_sha256": "c4f52ca5bdc9c09822e7a255a435d1c436199b6f0e3bcb4f20701569b230d63e",
+        "scenario_packs": [
+          {
+            "git_commit": "6a5a52b46331f56a9b4cdcda872134c03bfeb1b3",
+            "id": "ducks/replaybook-infra",
+            "sha256": "2930b8ba5db65332e4cb4aba19299d8b80c6f0365e0ef92d457d03823da74864",
+            "version": "20261024.1.1"
+          }
+        ],
+        "schema_version": 1,
+        "selected_scenarios": [
+          {
+            "id": "001-nginx-502-host",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "d4c06ab5021d607f8f78ece8851ec467da317e7c35fa30f0e025aecfdcd9b721",
+            "version": 1
+          },
+          {
+            "id": "013-sidekiq-wrong-redis",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "d9c73251bc43886fee2200d3b94c20138eeaca8e2dcd6a93913c9c64520937d7",
+            "version": 3
+          },
+          {
+            "id": "015-sidekiq-poison-pill",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "39b4c40a3c0e25fea8d66a64dfba96137ff9c32e033678a89b649e702638ae4b",
+            "version": 1
+          },
+          {
+            "id": "016-rails-pool-exhaustion",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "d26159dc01afee8679ca1fb9b1f766cc5df44881ff8d3be442a62909652b4256",
+            "version": 1
+          },
+          {
+            "id": "017-partial-rails-rollout",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "4c1f59557a89386eca6f78478a26a2a410145f6e9a9f5fd8c212cec044fbd8ce",
+            "version": 1
+          },
+          {
+            "id": "019-rust-fd-leak",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "c688839fe58ea027d2fcf5711b6dc4ee84196080ccb25bfb0fdb96c043e64bee",
+            "version": 1
+          },
+          {
+            "id": "021-discourse-shared-uploads",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "12987993a9d64e8984abbf0ab5ee603deb73056bc25652096a96e2e6321f9d2f",
+            "version": 1
+          },
+          {
+            "id": "023-auth-secret-rollout",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "234282e2269eb3b838a17a19a60ad30b2b74d1c519b28d57daa7a771f2a15169",
+            "version": 1
+          },
+          {
+            "id": "024-discourse-interrupted-deploy",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "c9dfdd5a1a9dae87fb9b94aabcb52b75889d631432d040a3a4a67c6651d33c7b",
+            "version": 1
+          },
+          {
+            "id": "028-nix-store-disk-pressure",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "39e10e2d46bda3d3873578156561f83edd047b0b1a21242f584b0cb35fc80ed7",
+            "version": 1
+          },
+          {
+            "id": "033-tls-trust-rotation",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "298baff3640858599e673e5beba1b1ed78818628fef877b6913f750cadca11e9",
+            "version": 2
+          }
+        ]
+      },
+      "finished_at": "2026-11-21T20:37:26.259042Z",
+      "harness_version": 23,
+      "harness_versions": [
+        23
+      ],
+      "models": [
+        "thinkingmachines/inkling-2-mini"
+      ],
+      "reasoning_efforts": [],
+      "replaybook_commit": "0b5b043a22ae0c106293fb4accc8a6652f466f36",
+      "scenario_packs": [
+        {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "001-nginx-502-host",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "013-sidekiq-wrong-redis",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 3
+        },
+        {
+          "id": "015-sidekiq-poison-pill",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "016-rails-pool-exhaustion",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "017-partial-rails-rollout",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "019-rust-fd-leak",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "021-discourse-shared-uploads",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "023-auth-secret-rollout",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "024-discourse-interrupted-deploy",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "028-nix-store-disk-pressure",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "033-tls-trust-rotation",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 2
+        }
+      ],
+      "source": "matrix",
+      "started_at": "2026-11-21T18:27:09.352546Z",
+      "suite": "replaybook-host-matrix-v1",
+      "summary_sha256": "89aff8333e41adb79463ad8b3f6e3202f8aa139290a2cb9072d03277abf25916"
+    }
+  ],
+  "tier": "core",
+  "title": "Inkling 2 Mini Core via Claux / OpenRouter",
+  "totals": {
+    "cache_creation_reported_trials": 33,
+    "cache_creation_tokens": 0,
+    "cache_read_reported_trials": 33,
+    "cache_read_tokens": 15298240,
+    "cost_reported_trials": 33,
+    "durable_repairs_after_timeout": 0,
+    "evaluated": 33,
+    "failed": 2,
+    "failure_categories": {
+      "release_not_converged": 2
+    },
+    "input_tokens": 1816987,
+    "known_cost_usd": 0.46079320399999996,
+    "median_duration_seconds": 124,
+    "median_first_non_read_only_tool_seconds": 1.68,
+    "median_model_duration_seconds": 98.024,
+    "median_model_rounds": 25,
+    "median_post_first_non_read_only_seconds": 121.392,
+    "median_tool_calls": 24,
+    "median_tool_duration_seconds": 10.2,
+    "output_tokens": 303534,
+    "pass_rate": 0.9393939393939394,
+    "passed": 31,
+    "recording_reported_trials": 33,
+    "subscription_usage_reported_trials": 0,
+    "subscription_usage_usd": 0,
+    "trials": 33,
+    "unavailable": 0,
+    "unavailable_categories": {},
+    "usage_reported_trials": 33
+  },
+  "version": "20261121.0.0"
+}

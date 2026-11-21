@@ -1,0 +1,29 @@
+{
+  "title": "Inkling 2 Mini Core via Claux / OpenRouter",
+  "description": "Inkling 2 Mini passed 31 of 33 frozen Core trials (93.9%), with a 124-second median agent duration and $0.46079 in provider-reported inference cost.",
+  "input_mode": "text",
+  "model_order": [
+    "thinkingmachines/inkling-2-mini"
+  ],
+  "model_labels": {
+    "thinkingmachines/inkling-2-mini": "Inkling 2 Mini"
+  },
+  "agent_harness": {
+    "id": "claux",
+    "label": "Claux",
+    "version": "bounded-search 25e7b9c (binary 7a7268af30cf)",
+    "provider": "OpenRouter",
+    "billing": "api"
+  },
+  "notes": [
+    "Eleven frozen Core scenarios, three attempts each, 900-second deadline and one concurrent VM. Core manifest 2026.10.24.2; host harness 23.",
+    "Audited all 33 raw results and transcripts, per-round usage/cost accounting, deadline classifications, lifecycle verification and immutable execution snapshot. Both failed attempts were reviewed against their endpoint assertions. No scoring corrections or reruns. Public records omit private transcripts, reasoning, local paths and VM logs.",
+    "Exact thinkingmachines/inkling-2-mini route through Claux/OpenRouter. Reasoning effort was not explicitly set.",
+    "Costs are provider-reported inference accounting, exclude local compute and are not an invoice. Three attempts per scenario are a small sample; these results do not establish general capability or local-hosting economics."
+  ],
+  "observations": [
+    "Thirty-one attempts passed immediate HTTP, service-restart and host-reboot checks. No unavailable trials.",
+    "Both failures were on Discourse interrupted deployment (024), attempts 1 and 2: green still served release 20260813 rather than 20260814, leaving the rollout incomplete. Attempt 3 passed.",
+    "Median agent duration was 124 seconds. All 33 trials report usage/cost and transcript recording."
+  ]
+}
