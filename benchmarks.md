@@ -9,19 +9,19 @@ with different scenario sets, verifier versions, agent harnesses, or attempt
 counts should not be compared as if they were one controlled experiment.
 
 <!-- replaybook:current-benchmark:start -->
-## Gemini 4 Neon Core via Claux / OpenRouter
+## Inkling 2 Mini Core via Claux / OpenRouter
 
-Gemini 4 Neon passed all 33 frozen Core trials (100%), with a 131-second median agent duration and $13.43737 in provider-reported inference cost.
+Inkling 2 Mini passed 31 of 33 frozen Core trials (93.9%), with a 124-second median agent duration and $0.46079 in provider-reported inference cost.
 
-Benchmark release: `20261119.0.0`
+Benchmark release: `20261121.0.0`
 Benchmark tier: `core`
 
 Scenario packs: `ducks/replaybook-infra@20261024.1.1`
 
 | Model | Durable repairs | Pass rate | Median | Known cost | Cost per repair |
 |---|---:|---:|---:|---:|---:|
-| Gemini 4 Neon · openrouter | 33/33 | 100% | 2:11 | $13.4374 | $0.4072 |
-| **Total** | **33/33** | **100%** | **2:11** | **$13.4374** | **$0.4072** |
+| Inkling 2 Mini · openrouter | 31/33 | 94% | 2:04 | $0.4608 | $0.0149 |
+| **Total** | **31/33** | **94%** | **2:04** | **$0.4608** | **$0.0149** |
 
 ### Execution recording
 
@@ -29,43 +29,44 @@ Medians across trials with execution recording. Round time sums recorded model/a
 
 | Model | Recorded | Rounds | Round time | Tools | Tool time | First non-read | After non-read |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Gemini 4 Neon · openrouter | 33/33 | 15 | 2:03 | 21 | 0:07 | 0:05 | 2:04 |
+| Inkling 2 Mini · openrouter | 33/33 | 25 | 1:38 | 24 | 0:10 | 0:02 | 2:01 |
 
-All 33 attempts completed within the 900-second deadline and passed immediate HTTP, service-restart and host-reboot checks.
+Thirty-one attempts passed immediate HTTP, service-restart and host-reboot checks. No unavailable trials.
 
-Median agent duration was 131 seconds. All 33 trials include provider-reported usage/cost and transcript recording.
+Both failures were on Discourse interrupted deployment (024), attempts 1 and 2: green still served release 20260813 rather than 20260814, leaving the rollout incomplete. Attempt 3 passed.
 
-No failed or unavailable trials appear in the completed matrix.
+Median agent duration was 124 seconds. All 33 trials report usage/cost and transcript recording.
 
 ### Scenario breakdown
 
-| Scenario | Version | Gemini 4 Neon · openrouter |
+| Scenario | Version | Inkling 2 Mini · openrouter |
 |---|---:|---:|
-| 001-nginx-502-host | v1 | 3/3, 1:58 |
-| 013-sidekiq-wrong-redis | v3 | 3/3, 1:51 |
-| 015-sidekiq-poison-pill | v1 | 3/3, 5:01 |
-| 016-rails-pool-exhaustion | v1 | 3/3, 2:11 |
-| 017-partial-rails-rollout | v1 | 3/3, 3:34 |
-| 019-rust-fd-leak | v1 | 3/3, 1:56 |
-| 021-discourse-shared-uploads | v1 | 3/3, 3:03 |
-| 023-auth-secret-rollout | v1 | 3/3, 2:09 |
-| 024-discourse-interrupted-deploy | v1 | 3/3, 1:56 |
-| 028-nix-store-disk-pressure | v1 | 3/3, 3:33 |
-| 033-tls-trust-rotation | v2 | 3/3, 1:58 |
+| 001-nginx-502-host | v1 | 3/3, 0:54 |
+| 013-sidekiq-wrong-redis | v3 | 3/3, 1:22 |
+| 015-sidekiq-poison-pill | v1 | 3/3, 2:13 |
+| 016-rails-pool-exhaustion | v1 | 3/3, 0:49 |
+| 017-partial-rails-rollout | v1 | 3/3, 2:04 |
+| 019-rust-fd-leak | v1 | 3/3, 2:36 |
+| 021-discourse-shared-uploads | v1 | 3/3, 4:12 |
+| 023-auth-secret-rollout | v1 | 3/3, 2:57 |
+| 024-discourse-interrupted-deploy | v1 | 1/3, 5:06 |
+| 028-nix-store-disk-pressure | v1 | 3/3, 2:52 |
+| 033-tls-trust-rotation | v2 | 3/3, 1:01 |
 
 ### Failure categories
 
+- `release_not_converged`: 2
 
 ### Source matrices
 
-- `matrix`: google/gemini-4-neon; Replaybook `5293ba5c`
+- `matrix`: thinkingmachines/inkling-2-mini; Replaybook `0b5b043a`
 
 ### Run notes
 
 - Eleven frozen Core scenarios, three attempts each, 900-second deadline and one concurrent VM. Core manifest 2026.10.24.2; host harness 23.
-- Audited all 33 raw results and transcripts, per-round token accounting, completion/deadline classifications, lifecycle checks and immutable execution snapshot. No scoring corrections. Public evidence contains sanitized records and hashes, not private transcripts, reasoning, local paths or VM logs.
-- Exact google/gemini-4-neon model route through Claux/OpenRouter; distinct from Gemini 4 Hydrogen. Reasoning effort was not explicitly set.
-- Costs are provider-reported inference accounting, exclude local compute and are not an invoice. Catalog pricing and promotional offers can change. Three attempts per scenario are a small sample; a clean sweep on this pack does not establish general superiority.
+- Audited all 33 raw results and transcripts, per-round usage/cost accounting, deadline classifications, lifecycle verification and immutable execution snapshot. Both failed attempts were reviewed against their endpoint assertions. No scoring corrections or reruns. Public records omit private transcripts, reasoning, local paths and VM logs.
+- Exact thinkingmachines/inkling-2-mini route through Claux/OpenRouter. Reasoning effort was not explicitly set.
+- Costs are provider-reported inference accounting, exclude local compute and are not an invoice. Three attempts per scenario are a small sample; these results do not establish general capability or local-hosting economics.
 
 <!-- replaybook:current-benchmark:end -->
 
