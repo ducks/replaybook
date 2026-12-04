@@ -1,0 +1,29 @@
+{
+  "title": "MiniMax M4 Core via Claux / OpenRouter",
+  "description": "MiniMax M4 passed 32 of 33 frozen Core trials (97.0%), with a 115-second median agent duration and $2.08718 in provider-reported inference cost.",
+  "input_mode": "text",
+  "model_order": [
+    "minimax/minimax-m4"
+  ],
+  "model_labels": {
+    "minimax/minimax-m4": "MiniMax M4"
+  },
+  "agent_harness": {
+    "id": "claux",
+    "label": "Claux",
+    "version": "Frozen binary b959ef677ff7",
+    "provider": "OpenRouter",
+    "billing": "api"
+  },
+  "notes": [
+    "Eleven frozen Core scenarios, three attempts each, 900-second deadline and one concurrent VM. Core manifest 2026.10.24.2; host harness 23.",
+    "Audited all 33 raw results against transcripts, per-round provider costs, deadline classifications, lifecycle verifier logs and immutable execution snapshot hashes. The failed reboot was also reviewed against its retained console log and tool trace. No scoring corrections or reruns. Smoke trials are excluded.",
+    "Exact minimax/minimax-m4 route through Claux/OpenRouter with high reasoning. The frozen agent binary and host harness match the published GLM 5.4 and Amazon Ergo runs.",
+    "Public audit records contain normalized metrics and evidence hashes, without private transcripts, local paths or VM logs. Costs exclude local compute and are not an invoice; three attempts per scenario are a small sample."
+  ],
+  "observations": [
+    "Thirty-two attempts passed immediate HTTP, service-restart and host-reboot checks. All 33 trials report usage and cost; no unavailable trials.",
+    "Discourse shared-uploads attempt 2 passed immediate and service-restart checks, but the controller could not reconnect after reboot. The original host_reboot_failed result remains an evaluated failure. Attempts 1 and 3 passed.",
+    "During the failed attempt, the agent replaced the systemd unit-directory symlink with a directory of links and added a service drop-in. Final is-enabled checks returned linked for the application, proxy and provisioning units. The reboot console reached Multi-User System without the known missing Nix-store device infrastructure signature. The retained evidence does not prove an exact causal mechanism."
+  ]
+}
