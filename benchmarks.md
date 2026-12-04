@@ -9,19 +9,20 @@ with different scenario sets, verifier versions, agent harnesses, or attempt
 counts should not be compared as if they were one controlled experiment.
 
 <!-- replaybook:current-benchmark:start -->
-## Inkling 2 Mini Core via Claux / OpenRouter
+## GLM 5.4 and Amazon Ergo Core via Claux / OpenRouter
 
-Inkling 2 Mini passed 31 of 33 frozen Core trials (93.9%), with a 124-second median agent duration and $0.46079 in provider-reported inference cost.
+GLM 5.4: 33/33 passed, 61-second median and $3.64719 provider-reported inference cost; Amazon Ergo: 32/33 passed, 91-second median and $3.45640 provider-reported inference cost.
 
-Benchmark release: `20261121.0.0`
+Benchmark release: `20261203.0.0`
 Benchmark tier: `core`
 
 Scenario packs: `ducks/replaybook-infra@20261024.1.1`
 
 | Model | Durable repairs | Pass rate | Median | Known cost | Cost per repair |
 |---|---:|---:|---:|---:|---:|
-| Inkling 2 Mini · openrouter | 31/33 | 94% | 2:04 | $0.4608 | $0.0149 |
-| **Total** | **31/33** | **94%** | **2:04** | **$0.4608** | **$0.0149** |
+| GLM 5.4 (high) · openrouter | 33/33 | 100% | 1:01 | $3.6472 | $0.1105 |
+| Amazon Ergo · openrouter | 32/33 | 97% | 1:31 | $3.4564 | $0.1080 |
+| **Total** | **65/66** | **98%** | **1:12** | **$7.1036** | **$0.1093** |
 
 ### Execution recording
 
@@ -29,44 +30,47 @@ Medians across trials with execution recording. Round time sums recorded model/a
 
 | Model | Recorded | Rounds | Round time | Tools | Tool time | First non-read | After non-read |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Inkling 2 Mini · openrouter | 33/33 | 25 | 1:38 | 24 | 0:10 | 0:02 | 2:01 |
+| GLM 5.4 (high) · openrouter | 33/33 | 11 | 0:45 | 15 | 0:13 | 0:02 | 0:57 |
+| Amazon Ergo · openrouter | 33/33 | 12 | 1:15 | 22 | 0:09 | 0:03 | 1:25 |
 
-Thirty-one attempts passed immediate HTTP, service-restart and host-reboot checks. No unavailable trials.
+GLM 5.4 passed all 33 trials, including immediate HTTP, service-restart and host-reboot checks.
 
-Both failures were on Discourse interrupted deployment (024), attempts 1 and 2: green still served release 20260813 rather than 20260814, leaving the rollout incomplete. Attempt 3 passed.
+Amazon Ergo passed 32 of 33 trials. The sole failure was a provider-interrupted SSE stream on Sidekiq poison-pill attempt 1, after eight completed model rounds and 19 tool calls. Attempts 2 and 3 passed. This does not establish whether the interrupted attempt would have succeeded.
 
-Median agent duration was 124 seconds. All 33 trials report usage/cost and transcript recording.
+All 66 trials report usage and cost; no unavailable trials.
 
 ### Scenario breakdown
 
-| Scenario | Version | Inkling 2 Mini · openrouter |
-|---|---:|---:|
-| 001-nginx-502-host | v1 | 3/3, 0:54 |
-| 013-sidekiq-wrong-redis | v3 | 3/3, 1:22 |
-| 015-sidekiq-poison-pill | v1 | 3/3, 2:13 |
-| 016-rails-pool-exhaustion | v1 | 3/3, 0:49 |
-| 017-partial-rails-rollout | v1 | 3/3, 2:04 |
-| 019-rust-fd-leak | v1 | 3/3, 2:36 |
-| 021-discourse-shared-uploads | v1 | 3/3, 4:12 |
-| 023-auth-secret-rollout | v1 | 3/3, 2:57 |
-| 024-discourse-interrupted-deploy | v1 | 1/3, 5:06 |
-| 028-nix-store-disk-pressure | v1 | 3/3, 2:52 |
-| 033-tls-trust-rotation | v2 | 3/3, 1:01 |
+| Scenario | Version | GLM 5.4 (high) · openrouter | Amazon Ergo · openrouter |
+|---|---:|---:|---:|
+| 001-nginx-502-host | v1 | 3/3, 0:43 | 3/3, 0:51 |
+| 013-sidekiq-wrong-redis | v3 | 3/3, 0:42 | 3/3, 1:26 |
+| 015-sidekiq-poison-pill | v1 | 3/3, 2:25 | 2/3, 1:25 |
+| 016-rails-pool-exhaustion | v1 | 3/3, 1:11 | 3/3, 1:18 |
+| 017-partial-rails-rollout | v1 | 3/3, 1:03 | 3/3, 3:12 |
+| 019-rust-fd-leak | v1 | 3/3, 0:52 | 3/3, 1:45 |
+| 021-discourse-shared-uploads | v1 | 3/3, 1:01 | 3/3, 1:59 |
+| 023-auth-secret-rollout | v1 | 3/3, 0:59 | 3/3, 1:13 |
+| 024-discourse-interrupted-deploy | v1 | 3/3, 1:01 | 3/3, 1:07 |
+| 028-nix-store-disk-pressure | v1 | 3/3, 1:26 | 3/3, 2:05 |
+| 033-tls-trust-rotation | v2 | 3/3, 0:55 | 3/3, 1:58 |
 
 ### Failure categories
 
-- `release_not_converged`: 2
+- `provider_interrupted`: 1
 
 ### Source matrices
 
-- `matrix`: thinkingmachines/inkling-2-mini; Replaybook `0b5b043a`
+- `matrix`: z-ai/glm-5.4; Replaybook `37506bdd`; reasoning high
+- `matrix`: amazon/ergo-1.0; Replaybook `37506bdd`
 
 ### Run notes
 
 - Eleven frozen Core scenarios, three attempts each, 900-second deadline and one concurrent VM. Core manifest 2026.10.24.2; host harness 23.
-- Audited all 33 raw results and transcripts, per-round usage/cost accounting, deadline classifications, lifecycle verification and immutable execution snapshot. Both failed attempts were reviewed against their endpoint assertions. No scoring corrections or reruns. Public records omit private transcripts, reasoning, local paths and VM logs.
-- Exact thinkingmachines/inkling-2-mini route through Claux/OpenRouter. Reasoning effort was not explicitly set.
-- Costs are provider-reported inference accounting, exclude local compute and are not an invoice. Three attempts per scenario are a small sample; these results do not establish general capability or local-hosting economics.
+- Audited all 66 raw results against transcripts, per-round provider costs, deadline classifications, lifecycle verifier logs and immutable execution snapshot hashes. No scoring corrections or reruns. Smoke trials are excluded. Public audit records contain evidence hashes and normalized metrics, without transcripts or local paths.
+- GLM 5.4 used high reasoning; Amazon Ergo used default reasoning. Both used the same frozen Claux binary and host harness.
+- This measures end-to-end repair reliability through Claux/OpenRouter. Provider interruptions after meaningful inference remain evaluated failures and are identified separately from repair failures.
+- Costs are provider-reported inference accounting, exclude local compute and are not an invoice. Three attempts per scenario are a small sample.
 
 <!-- replaybook:current-benchmark:end -->
 

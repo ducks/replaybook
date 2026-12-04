@@ -1,0 +1,32 @@
+{
+  "title": "GLM 5.4 and Amazon Ergo Core via Claux / OpenRouter",
+  "description": "GLM 5.4: 33/33 passed, 61-second median and $3.64719 provider-reported inference cost; Amazon Ergo: 32/33 passed, 91-second median and $3.45640 provider-reported inference cost.",
+  "input_mode": "text",
+  "model_order": [
+    "z-ai/glm-5.4",
+    "amazon/ergo-1.0"
+  ],
+  "model_labels": {
+    "z-ai/glm-5.4": "GLM 5.4",
+    "amazon/ergo-1.0": "Amazon Ergo"
+  },
+  "agent_harness": {
+    "id": "claux",
+    "label": "Claux",
+    "version": "Frozen binary b959ef677ff7",
+    "provider": "OpenRouter",
+    "billing": "api"
+  },
+  "notes": [
+    "Eleven frozen Core scenarios, three attempts each, 900-second deadline and one concurrent VM. Core manifest 2026.10.24.2; host harness 23.",
+    "Audited all 66 raw results against transcripts, per-round provider costs, deadline classifications, lifecycle verifier logs and immutable execution snapshot hashes. No scoring corrections or reruns. Smoke trials are excluded. Public audit records contain evidence hashes and normalized metrics, without transcripts or local paths.",
+    "GLM 5.4 used high reasoning; Amazon Ergo used default reasoning. Both used the same frozen Claux binary and host harness.",
+    "This measures end-to-end repair reliability through Claux/OpenRouter. Provider interruptions after meaningful inference remain evaluated failures and are identified separately from repair failures.",
+    "Costs are provider-reported inference accounting, exclude local compute and are not an invoice. Three attempts per scenario are a small sample."
+  ],
+  "observations": [
+    "GLM 5.4 passed all 33 trials, including immediate HTTP, service-restart and host-reboot checks.",
+    "Amazon Ergo passed 32 of 33 trials. The sole failure was a provider-interrupted SSE stream on Sidekiq poison-pill attempt 1, after eight completed model rounds and 19 tool calls. Attempts 2 and 3 passed. This does not establish whether the interrupted attempt would have succeeded.",
+    "All 66 trials report usage and cost; no unavailable trials."
+  ]
+}

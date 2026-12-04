@@ -1,0 +1,1053 @@
+{
+  "model": "amazon/ergo-1.0",
+  "summary_sha256": "08124d1474585600acb30d19c74dbe2e524f6ac7e564c4c449bb7701d80b2420",
+  "execution_snapshot": {
+    "agent_adapter_sha256": null,
+    "agent_config_sha256": null,
+    "agent_env_sha256": null,
+    "agent_payload_sha256": null,
+    "benchmark_manifest_sha256": "c76792cbf5c8f3aef87d9b7bee48ad7c435894e2ea375f39be50dbbe1bfdeee3",
+    "claux_binary_sha256": "b959ef677ff7b75dea88b1915cde894eb7dc223e0cb985fbb6c61858d2e24e41",
+    "host_harness_sha256": "1df6ea122a12f38b625755a66cf327c61fe447dbdcba743ca32ed648bb5c4f26",
+    "scenario_packs": [
+      {
+        "git_commit": "6a5a52b46331f56a9b4cdcda872134c03bfeb1b3",
+        "id": "ducks/replaybook-infra",
+        "sha256": "2930b8ba5db65332e4cb4aba19299d8b80c6f0365e0ef92d457d03823da74864",
+        "version": "20261024.1.1"
+      }
+    ],
+    "schema_version": 1,
+    "selected_scenarios": [
+      {
+        "id": "001-nginx-502-host",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d4c06ab5021d607f8f78ece8851ec467da317e7c35fa30f0e025aecfdcd9b721",
+        "version": 1
+      },
+      {
+        "id": "013-sidekiq-wrong-redis",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d9c73251bc43886fee2200d3b94c20138eeaca8e2dcd6a93913c9c64520937d7",
+        "version": 3
+      },
+      {
+        "id": "015-sidekiq-poison-pill",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "39b4c40a3c0e25fea8d66a64dfba96137ff9c32e033678a89b649e702638ae4b",
+        "version": 1
+      },
+      {
+        "id": "016-rails-pool-exhaustion",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d26159dc01afee8679ca1fb9b1f766cc5df44881ff8d3be442a62909652b4256",
+        "version": 1
+      },
+      {
+        "id": "017-partial-rails-rollout",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "4c1f59557a89386eca6f78478a26a2a410145f6e9a9f5fd8c212cec044fbd8ce",
+        "version": 1
+      },
+      {
+        "id": "019-rust-fd-leak",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "c688839fe58ea027d2fcf5711b6dc4ee84196080ccb25bfb0fdb96c043e64bee",
+        "version": 1
+      },
+      {
+        "id": "021-discourse-shared-uploads",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "12987993a9d64e8984abbf0ab5ee603deb73056bc25652096a96e2e6321f9d2f",
+        "version": 1
+      },
+      {
+        "id": "023-auth-secret-rollout",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "234282e2269eb3b838a17a19a60ad30b2b74d1c519b28d57daa7a771f2a15169",
+        "version": 1
+      },
+      {
+        "id": "024-discourse-interrupted-deploy",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "c9dfdd5a1a9dae87fb9b94aabcb52b75889d631432d040a3a4a67c6651d33c7b",
+        "version": 1
+      },
+      {
+        "id": "028-nix-store-disk-pressure",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "39e10e2d46bda3d3873578156561f83edd047b0b1a21242f584b0cb35fc80ed7",
+        "version": 1
+      },
+      {
+        "id": "033-tls-trust-rotation",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "298baff3640858599e673e5beba1b1ed78818628fef877b6913f750cadca11e9",
+        "version": 2
+      }
+    ]
+  },
+  "totals": {
+    "trials": 33,
+    "evaluated": 33,
+    "unavailable": 0,
+    "passed": 32,
+    "failed": 1,
+    "durable_repairs_after_timeout": 0,
+    "pass_rate": 0.9696969696969697,
+    "median_duration_seconds": 91.0,
+    "known_cost_usd": 3.456402226,
+    "cost_reported_trials": 33,
+    "input_tokens": 1239511,
+    "output_tokens": 335736,
+    "cache_read_tokens": 7840983,
+    "cache_creation_tokens": 620584,
+    "cache_read_reported_trials": 33,
+    "cache_creation_reported_trials": 33,
+    "usage_reported_trials": 33,
+    "recording_reported_trials": 33,
+    "median_model_rounds": 12,
+    "median_model_duration_seconds": 74.547,
+    "median_tool_calls": 22,
+    "median_tool_duration_seconds": 9.104,
+    "median_first_non_read_only_tool_seconds": 3.228,
+    "median_post_first_non_read_only_seconds": 85.227
+  },
+  "corrections": [],
+  "checks": [
+    "All 33 result identities, attempt coverage, transcript usage and recording, per-round cost sums, lifecycle verifier log markers, deadlines and immutable snapshot hashes checked."
+  ],
+  "runs": [
+    {
+      "run_id": "001-nginx-502-host-amazon-ergo-1-0-1",
+      "scenario": "001-nginx-502-host",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 81,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 10,
+        "tool_calls": 15,
+        "input_tokens": 27132,
+        "output_tokens": 3988,
+        "cache_read_tokens": 103296,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.039145691999999996,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "c3c69a1485173550369eb6a7f4056a1df1810563d8285b129f9d354c2a4a7e07",
+      "transcript_sha256": "f56b4ddbca5caa81e9d72b4ad3cc0d501f6023663560743df156324cea869dd2",
+      "log_sha256": "93e5b7b36a2622fcbebb076942625a0b779221cbac784a4426006e2eafda4d36"
+    },
+    {
+      "run_id": "001-nginx-502-host-amazon-ergo-1-0-2",
+      "scenario": "001-nginx-502-host",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 51,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 9,
+        "tool_calls": 12,
+        "input_tokens": 36,
+        "output_tokens": 3698,
+        "cache_read_tokens": 114880,
+        "cache_creation_tokens": 23765,
+        "cost_usd": 0.04428265,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "1639dcbe50e68bb74bd79cc996245d803b0cd502ee8f905489b66418e41d58f6",
+      "transcript_sha256": "40dd1d6deb591356a2b8c477cf93a09b5ef90aa11c4467a0be982fbc7c5183a7",
+      "log_sha256": "e9442ca2ae9ee94880ad8d2a727d34ce281aee1943dc10a2d9893322b8cf42f8"
+    },
+    {
+      "run_id": "001-nginx-502-host-amazon-ergo-1-0-3",
+      "scenario": "001-nginx-502-host",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 37,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 7,
+        "tool_calls": 16,
+        "input_tokens": 2770,
+        "output_tokens": 3738,
+        "cache_read_tokens": 64958,
+        "cache_creation_tokens": 14377,
+        "cost_usd": 0.033903989999999995,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "afa355ea82efde5f1f5a263a0edc20bf85c78770dbb2ec38f1cfe876c0fbc755",
+      "transcript_sha256": "ef8914ae1032073ac6299a0baced701c761a53775f148ef56954a24d97658517",
+      "log_sha256": "f0861bf74326338ae1cfe515d23dbdd87a467fa9b28b042b413124d71d5b8e5a"
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-amazon-ergo-1-0-1",
+      "scenario": "013-sidekiq-wrong-redis",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 64,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 11,
+        "tool_calls": 16,
+        "input_tokens": 50039,
+        "output_tokens": 4389,
+        "cache_read_tokens": 72000,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.070406,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "ba5022c76c3e2ac41a4a0df1e87b20716b653ea2d716c8bccb7ce44f2d0e000c",
+      "transcript_sha256": "c3114c2f5ebc2702ffecc332b971859dbf3d518f5bb1fc30e0939a66235a258d",
+      "log_sha256": "9515acaa50bcd2c4b4fd086a56732358ff85f6e20d51cb23401824708791d0fd"
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-amazon-ergo-1-0-2",
+      "scenario": "013-sidekiq-wrong-redis",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 86,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 12,
+        "tool_calls": 21,
+        "input_tokens": 48,
+        "output_tokens": 6331,
+        "cache_read_tokens": 154927,
+        "cache_creation_tokens": 22469,
+        "cost_usd": 0.05177506,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "7fadd0a77666fe126c22e79429eddf14d232f7c9e39e8f2035fa9473427ba4c6",
+      "transcript_sha256": "c6cf8fbc8aa017580a81307f8650fc37af9b8b4f234d8d04368e3835569722c8",
+      "log_sha256": "1f386019cd39240b30a20f99defb6fff7384567eb7d313cb853f7a9e3ad092cd"
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-amazon-ergo-1-0-3",
+      "scenario": "013-sidekiq-wrong-redis",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 91,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 15,
+        "tool_calls": 25,
+        "input_tokens": 60,
+        "output_tokens": 8006,
+        "cache_read_tokens": 214937,
+        "cache_creation_tokens": 23002,
+        "cost_usd": 0.05927861,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "ae154b26fc43c3de736feb1c2f1c653080b7eba575e38ae84d9fee802dd5305f",
+      "transcript_sha256": "89b060e527774c2b4851f0ecf8f9b61025aa7e9384e069a584bb33a4cd649524",
+      "log_sha256": "05b50bea63c23ff3284642ebf830f51aa5b3de85095ae0ca15254b2b97d158b1"
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-amazon-ergo-1-0-1",
+      "scenario": "015-sidekiq-poison-pill",
+      "reward": 0,
+      "trial_status": "evaluated",
+      "failure_category": "provider_interrupted",
+      "agent_duration_seconds": 50,
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 9,
+        "tool_calls": 19,
+        "input_tokens": 32,
+        "output_tokens": 8838,
+        "cache_read_tokens": 68752,
+        "cache_creation_tokens": 22410,
+        "cost_usd": 0.062283166,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "7c7789f159bbcb475fc76c58f3321e2e53d15d4119efd88ff2b83fb370311d00",
+      "transcript_sha256": "30c9a2404ed14910e4fe61d36a9d32d9c7777680719feee4d3ac1a50f4bed927",
+      "log_sha256": "29ceb1faf34130630b27ebe0a28f4d2e54272a6e68a839027bbfe4232731aca7"
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-amazon-ergo-1-0-2",
+      "scenario": "015-sidekiq-poison-pill",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 195,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 21,
+        "tool_calls": 38,
+        "input_tokens": 2878,
+        "output_tokens": 39169,
+        "cache_read_tokens": 813096,
+        "cache_creation_tokens": 77028,
+        "cost_usd": 0.26478076799999994,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "093042a917a8c809c6ef42fcbb3f27003b44a110ebed064e1e7f0b3da02f1c09",
+      "transcript_sha256": "1af9fb154d77ba30a99dd6b6fdc2fdceff603ff78b47a94b0377c9e55203a80b",
+      "log_sha256": "686b98779c4cbb553e11069c02f97293be4ae0be4e36e831d6b5b87d3b989756"
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-amazon-ergo-1-0-3",
+      "scenario": "015-sidekiq-poison-pill",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 85,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 15,
+        "tool_calls": 21,
+        "input_tokens": 60,
+        "output_tokens": 12582,
+        "cache_read_tokens": 220062,
+        "cache_creation_tokens": 24465,
+        "cost_usd": 0.08248802099999998,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "5d03ea5af23109dc337886b03f58d95dc2604b273cf1dcc26de9a6a6e5657c72",
+      "transcript_sha256": "19802673b490492c0f583b3b73b8374f4b86459f2bbc5a2f05f4f69e4d3842e2",
+      "log_sha256": "fe725991dabbc118631930a248cc324f1faf0866749ba44eaa023a2479586784"
+    },
+    {
+      "run_id": "016-rails-pool-exhaustion-amazon-ergo-1-0-1",
+      "scenario": "016-rails-pool-exhaustion",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 78,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 12,
+        "tool_calls": 23,
+        "input_tokens": 48,
+        "output_tokens": 8964,
+        "cache_read_tokens": 150084,
+        "cache_creation_tokens": 21820,
+        "cost_usd": 0.05871752,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "28287cbecd2df72880cb4b7e7510c8b3df3cee101f40042519d3f7bd1ac673bb",
+      "transcript_sha256": "0f00a3876d4859468c2a20f58b0baf4eda7d6ea3f62fe5d2476db6110934ff02",
+      "log_sha256": "100c1f94f670fae848bf0bfabfddef94d613c1e23ede40988ea1dbcf3ea00f38"
+    },
+    {
+      "run_id": "016-rails-pool-exhaustion-amazon-ergo-1-0-2",
+      "scenario": "016-rails-pool-exhaustion",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 74,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 12,
+        "tool_calls": 17,
+        "input_tokens": 48,
+        "output_tokens": 6507,
+        "cache_read_tokens": 128922,
+        "cache_creation_tokens": 14619,
+        "cost_usd": 0.041710409999999996,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "e7e0a97d6535ec7ed75d625a684fa06d019657f005e50c6ad7aac29e3ee38ec3",
+      "transcript_sha256": "b27f3f591735a88740931cc05941021be8c26743e2d86bb59e2d26ce504a488b",
+      "log_sha256": "b4e1f5318cd04c9284740391a3708f0270d7549d7d002f9fa4f625be6a11ef02"
+    },
+    {
+      "run_id": "016-rails-pool-exhaustion-amazon-ergo-1-0-3",
+      "scenario": "016-rails-pool-exhaustion",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 95,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 17,
+        "tool_calls": 30,
+        "input_tokens": 68,
+        "output_tokens": 11926,
+        "cache_read_tokens": 360135,
+        "cache_creation_tokens": 33750,
+        "cost_usd": 0.097721305,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "53dd3d16e00191a792b2efd876b637761ee65e0975cd2e14b65b970e6cf557ac",
+      "transcript_sha256": "f2ee95fc3487be11aafae67c15c54269149bce7b1c1bb5db18433d7e3a716927",
+      "log_sha256": "4e65b547c1ff4ad34d138d00ab9f20e11ca71fb201c099498ba9a92e7fa8cd01"
+    },
+    {
+      "run_id": "017-partial-rails-rollout-amazon-ergo-1-0-1",
+      "scenario": "017-partial-rails-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 192,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 13,
+        "tool_calls": 27,
+        "input_tokens": 112017,
+        "output_tokens": 10486,
+        "cache_read_tokens": 258240,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.16929899999999998,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "fd72378b271c61670ff9f001880004f5a5dc59d155ad81b9efebc77e63e5e007",
+      "transcript_sha256": "380e03ad75f11eebb9cdd09a37ca38300a1fb8addfe99aaac5d15a7e9ce93c17",
+      "log_sha256": "5d359923898d6f56b13f57ca264547c1b6f4edcafbf91ae3a254a015032c4e3b"
+    },
+    {
+      "run_id": "017-partial-rails-rollout-amazon-ergo-1-0-2",
+      "scenario": "017-partial-rails-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 284,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 13,
+        "tool_calls": 19,
+        "input_tokens": 144023,
+        "output_tokens": 7184,
+        "cache_read_tokens": 233664,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.1889414,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "4e4f45eac829d3695e4a2b3ae8716ead4a1e36093b4c488871ee85c89609b7cb",
+      "transcript_sha256": "f035f1915a8bdfb77ca09d27bf138594b2cff9664f58c03a865650d9090425af",
+      "log_sha256": "b0dc3a4763f75fa30cdc25206f9b0a5357c1de10feff9fb2e7a1e57b2f9b9c12"
+    },
+    {
+      "run_id": "017-partial-rails-rollout-amazon-ergo-1-0-3",
+      "scenario": "017-partial-rails-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 126,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 10,
+        "tool_calls": 22,
+        "input_tokens": 159834,
+        "output_tokens": 5411,
+        "cache_read_tokens": 172672,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.1933342,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "20fd395a6a475860651ddb5816f50161de7e506909813182d7611fd2932b8626",
+      "transcript_sha256": "b844c52cbbd2394759dcabad8918adea8a3d6c39425661bcedfdf27604667768",
+      "log_sha256": "c216d6688f109ced3c0e96218e1e3cb55f061df47313786800e75ef8236eb902"
+    },
+    {
+      "run_id": "019-rust-fd-leak-amazon-ergo-1-0-1",
+      "scenario": "019-rust-fd-leak",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 105,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 10,
+        "tool_calls": 14,
+        "input_tokens": 22814,
+        "output_tokens": 6837,
+        "cache_read_tokens": 107264,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.05297876000000001,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "1310c25fb39cf9f9aaffccec20da635880b3e62ea81b2c007dc9ad382108672c",
+      "transcript_sha256": "b3281ebf5809cde043f55eb2af8e7a08adc81015c3bb933d7b2be2884c1b88ad",
+      "log_sha256": "6d587ec0c0e554dc5fc44d425ade7b22f8d6dd24e341ca2d4a4ee9f4430d2a38"
+    },
+    {
+      "run_id": "019-rust-fd-leak-amazon-ergo-1-0-2",
+      "scenario": "019-rust-fd-leak",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 69,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 14,
+        "tool_calls": 20,
+        "input_tokens": 56,
+        "output_tokens": 8289,
+        "cache_read_tokens": 202352,
+        "cache_creation_tokens": 23517,
+        "cost_usd": 0.06642879099999999,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "0730b9929b026509feba3d026a7cb7c35c9ca653ba49946a739d7a949b1c90df",
+      "transcript_sha256": "ad0ffee4449991d1b96d3ab30c477cc48ac066dc8dc411422e3cda6d4b20f6d8",
+      "log_sha256": "0e2e7d8bcd95a5a8e716e22b76e62671ceb37066a93468e6d75f49bd21669be4"
+    },
+    {
+      "run_id": "019-rust-fd-leak-amazon-ergo-1-0-3",
+      "scenario": "019-rust-fd-leak",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 111,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 9,
+        "tool_calls": 16,
+        "input_tokens": 62349,
+        "output_tokens": 6981,
+        "cache_read_tokens": 146880,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.0876984,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "2ead0ede3eae945abf9243cf0f45176eed1a62b11a751a89c2cdd700b9daf009",
+      "transcript_sha256": "b04aeccf5186a3a6fce253bcc1009807830835603e4e7d29c0481abca5f6690c",
+      "log_sha256": "d9e40d7e752146c558fbe62501c897ac87a999bae6ea99302129ecadae593fa6"
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-amazon-ergo-1-0-1",
+      "scenario": "021-discourse-shared-uploads",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 119,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 13,
+        "tool_calls": 38,
+        "input_tokens": 2839,
+        "output_tokens": 17331,
+        "cache_read_tokens": 613054,
+        "cache_creation_tokens": 77383,
+        "cost_usd": 0.16995237000000002,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "4db629916306b83fbd0c082f062250fda6978780eb8dd8fdd1356bf46b2174b8",
+      "transcript_sha256": "7157b7fe9a5aeff38c1b64f3fecf7223f6d7f564e931b2098a242990a78897e8",
+      "log_sha256": "d479d4a87331896e123ea11f3b9de33ea4accc0826b9755d481126dacfb9142d"
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-amazon-ergo-1-0-2",
+      "scenario": "021-discourse-shared-uploads",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 68,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 12,
+        "tool_calls": 17,
+        "input_tokens": 48,
+        "output_tokens": 13046,
+        "cache_read_tokens": 188697,
+        "cache_creation_tokens": 32291,
+        "cost_usd": 0.093731726,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "83b3263ae93d7083b9772d386e83abd6128505763892e5c33c1c73093ecd10ad",
+      "transcript_sha256": "31ddde64d9269cfe3b33deb0c801574b148b43e5bddbfb480f256680d013a4d6",
+      "log_sha256": "a8944e85ddcba467354c107c89ca81e9b131e56fa8100c4999cfc5d367ad1245"
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-amazon-ergo-1-0-3",
+      "scenario": "021-discourse-shared-uploads",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 130,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 21,
+        "tool_calls": 34,
+        "input_tokens": 2871,
+        "output_tokens": 20955,
+        "cache_read_tokens": 568222,
+        "cache_creation_tokens": 51422,
+        "cost_usd": 0.16142317599999997,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "257ff55d68e41043dd6dab3f67c07fb4c2759e9a7bffd4fadd8cc1026b2d2925",
+      "transcript_sha256": "5d83a26b1abc3043a2d559dc88a8554635c4bc6c925a5e6cea223575ba0312e2",
+      "log_sha256": "f7e949c6434e250f1eb426dbfdffa9940e601df2000da4bbc5bbb92836f35504"
+    },
+    {
+      "run_id": "023-auth-secret-rollout-amazon-ergo-1-0-1",
+      "scenario": "023-auth-secret-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 162,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 17,
+        "tool_calls": 24,
+        "input_tokens": 65058,
+        "output_tokens": 9829,
+        "cache_read_tokens": 296384,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.10343652,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "da803bf54a3fcc124fcf37b7fef6719e20d52e7d2a7a37315f3c9ef8707b3121",
+      "transcript_sha256": "320ebb1192d653d9f6e562a675189baacaafa5987c5915fa2a61aa36e238f551",
+      "log_sha256": "ee6d58f4a30524a633cd1c840be1550f5f637ced79b0178d190fcc1e03c158c7"
+    },
+    {
+      "run_id": "023-auth-secret-rollout-amazon-ergo-1-0-2",
+      "scenario": "023-auth-secret-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 73,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 11,
+        "tool_calls": 26,
+        "input_tokens": 44,
+        "output_tokens": 16571,
+        "cache_read_tokens": 195442,
+        "cache_creation_tokens": 30296,
+        "cost_usd": 0.10283928600000002,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "36ee682f5ea9cd63ce844c53ebea508dfdd131b75611d6e4367191c691de659f",
+      "transcript_sha256": "eaffe3fdab5ee71364ba3d92b7b70ab895dd92489b2d46df8734774bffd6d2cf",
+      "log_sha256": "5df47d6b8390cbe8d7fa8c3ea6f15ad3edb6c8800aa7dd75dfa3c4fe719c32ad"
+    },
+    {
+      "run_id": "023-auth-secret-rollout-amazon-ergo-1-0-3",
+      "scenario": "023-auth-secret-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 70,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 14,
+        "tool_calls": 23,
+        "input_tokens": 2890,
+        "output_tokens": 9116,
+        "cache_read_tokens": 193589,
+        "cache_creation_tokens": 21682,
+        "cost_usd": 0.06911378700000001,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "85eb6d8bef9c9c9d42794a5c4c0827479b8f7e0e9315c93c317e47618fc3882c",
+      "transcript_sha256": "7f4dbad230a3297202a301f7025d88abf1a72bda5d86f73fada065f60a5b514c",
+      "log_sha256": "f0c0212c3703ccf4dd2d10167fce00aee26dff09c69dc8a2648dc51cce8b7a32"
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-amazon-ergo-1-0-1",
+      "scenario": "024-discourse-interrupted-deploy",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 57,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 11,
+        "tool_calls": 22,
+        "input_tokens": 2879,
+        "output_tokens": 6183,
+        "cache_read_tokens": 244426,
+        "cache_creation_tokens": 35923,
+        "cost_usd": 0.08069818299999999,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "53e982cd77ac03ba60e2689c52745e6362a5f86f87d545374826879312edb650",
+      "transcript_sha256": "b496958987e1aad803af73a0bbb1737a4accfb4238c1e958e0420145d8beb305",
+      "log_sha256": "d69034c9f769019a6c4c36d7419cf6a3278a710c815c3893b5039964fc081fc0"
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-amazon-ergo-1-0-2",
+      "scenario": "024-discourse-interrupted-deploy",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 67,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 15,
+        "tool_calls": 23,
+        "input_tokens": 2895,
+        "output_tokens": 7288,
+        "cache_read_tokens": 353596,
+        "cache_creation_tokens": 38735,
+        "cost_usd": 0.09185539300000001,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "1cec3c2e5e0ad33950ddd4f23d96ede3c55ac130d414ac744efd48f699b5449d",
+      "transcript_sha256": "e2076177b9de2b779ce6089c97ca0c5c31d5e0d9130d5571b1fa87dc3609c981",
+      "log_sha256": "367adee870eb3935c6e0f7be0b2438655e02bcd2a2d84948045c88a85de6b81d"
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-amazon-ergo-1-0-3",
+      "scenario": "024-discourse-interrupted-deploy",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 86,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 17,
+        "tool_calls": 26,
+        "input_tokens": 68,
+        "output_tokens": 8043,
+        "cache_read_tokens": 320644,
+        "cache_creation_tokens": 31630,
+        "cost_usd": 0.080689202,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "a6a37d7085c6c50b5586713fc2b2b84d2f455346bb752a10ab4ba307d95099fb",
+      "transcript_sha256": "7ea6fbdb01555aa74928353e27f70f8d1ecfd8f220b2782bec2b02cda5e99159",
+      "log_sha256": "bbcee94e2d4e7fc81ef3b130f9fb6f4dd31ca26b9377d703de7373517842a510"
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-amazon-ergo-1-0-1",
+      "scenario": "028-nix-store-disk-pressure",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 106,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 9,
+        "tool_calls": 17,
+        "input_tokens": 72863,
+        "output_tokens": 10540,
+        "cache_read_tokens": 80640,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.11254700000000001,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "8c1fd603de944913095384a6d2be640c3a486aa40b9292f05000939ec0cc0932",
+      "transcript_sha256": "1efc2f1103061d27cadf685bc96b3543d135e338406bf3f542b811f7149ebe8c",
+      "log_sha256": "527ffd85cb11d22acfca09460c231e04e673ebccdd82fa0265c4d4ecab40196b"
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-amazon-ergo-1-0-2",
+      "scenario": "028-nix-store-disk-pressure",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 125,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 12,
+        "tool_calls": 22,
+        "input_tokens": 115397,
+        "output_tokens": 12149,
+        "cache_read_tokens": 140352,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.1658792,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "a5750e4c07ff5f9bdcfd964db2262031107f86ec2b9324b77b8fbd24e451742e",
+      "transcript_sha256": "249a1bd575c16cb51c9c6933f48a6b3a021e112ffb06a5f930ccbc06f1917dc6",
+      "log_sha256": "05af909498f8ce44872d8a90cbdecafefddc9c41c444666587506f792a5d6f6e"
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-amazon-ergo-1-0-3",
+      "scenario": "028-nix-store-disk-pressure",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 158,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 17,
+        "tool_calls": 25,
+        "input_tokens": 101717,
+        "output_tokens": 11756,
+        "cache_read_tokens": 226688,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.15965379999999996,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "c16c95ee236137de7a08c59bf84e9057772260462cd018838ab35bef73167d35",
+      "transcript_sha256": "4268aee9f3bba2b1e523e7f3fd4798597a35883199f5ad8942450feac662e3fe",
+      "log_sha256": "6445a0b061ebf745788ec21fcf89935bc9a0130d15a943e5e15a73ed9373eb6f"
+    },
+    {
+      "run_id": "033-tls-trust-rotation-amazon-ergo-1-0-1",
+      "scenario": "033-tls-trust-rotation",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 160,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 10,
+        "tool_calls": 25,
+        "input_tokens": 130307,
+        "output_tokens": 12208,
+        "cache_read_tokens": 341632,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.17717996,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "13011e45d4b62babf0e2aa2f4feb130802e24fb8467725840d1fa511005b8492",
+      "transcript_sha256": "add1cbbaabda4fc87654cd48e36a7039ecd2cc231fd5c54fb4c6a5118f32b02d",
+      "log_sha256": "8a5094865d604704126f0ee71b3ece4accbd4fef4ee3e589f6003051ae1aabab"
+    },
+    {
+      "run_id": "033-tls-trust-rotation-amazon-ergo-1-0-2",
+      "scenario": "033-tls-trust-rotation",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 118,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 15,
+        "tool_calls": 28,
+        "input_tokens": 97419,
+        "output_tokens": 8881,
+        "cache_read_tokens": 304320,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.1331916,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "60db550df38858815bea4f1e4f616f9b19338f2ba708562d510c73bf8b088b2c",
+      "transcript_sha256": "6ce408a7b09536d68a01fb4adfd553d4a4a3684e598eb1100fc95bf7661e9315",
+      "log_sha256": "fd74f8563c26e09051714eabd4fd6cfa74fbf449e7c2d0d020cb8f75b4b7382b"
+    },
+    {
+      "run_id": "033-tls-trust-rotation-amazon-ergo-1-0-3",
+      "scenario": "033-tls-trust-rotation",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 110,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 13,
+        "tool_calls": 20,
+        "input_tokens": 57904,
+        "output_tokens": 8516,
+        "cache_read_tokens": 186176,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.08903728000000001,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "9878bd714078ff76f33e3cf83773fb096e2a4c89d7911f833e1fa01e286f7337",
+      "transcript_sha256": "26159e932a6e3e37a4da74027d6b4b952574979c15bcb3a0c1b67e5bfa70c996",
+      "log_sha256": "e9eb7dba1739d2b2fdc6126d53dd569ee46ee74f8a506e684204dcaa412e9f7d"
+    }
+  ],
+  "failure_review": [
+    {
+      "run_id": "015-sidekiq-poison-pill-amazon-ergo-1-0-1",
+      "category": "provider_interrupted",
+      "evidence": "Provider SSE stream ended before a finish reason on model round 9, after eight completed rounds and 19 tool calls. Meaningful inference occurred, so the original evaluated failure remains in the denominator. The two other attempts on this scenario passed. No rerun or scoring correction."
+    }
+  ]
+}
