@@ -1,0 +1,1047 @@
+{
+  "model": "z-ai/glm-5.4",
+  "summary_sha256": "90c9c3e3db0c0c11c84a7bb959b345d0f5014502f54619e661e8c7e6f99834a3",
+  "execution_snapshot": {
+    "agent_adapter_sha256": null,
+    "agent_config_sha256": null,
+    "agent_env_sha256": null,
+    "agent_payload_sha256": null,
+    "benchmark_manifest_sha256": "c76792cbf5c8f3aef87d9b7bee48ad7c435894e2ea375f39be50dbbe1bfdeee3",
+    "claux_binary_sha256": "b959ef677ff7b75dea88b1915cde894eb7dc223e0cb985fbb6c61858d2e24e41",
+    "host_harness_sha256": "1df6ea122a12f38b625755a66cf327c61fe447dbdcba743ca32ed648bb5c4f26",
+    "scenario_packs": [
+      {
+        "git_commit": "6a5a52b46331f56a9b4cdcda872134c03bfeb1b3",
+        "id": "ducks/replaybook-infra",
+        "sha256": "2930b8ba5db65332e4cb4aba19299d8b80c6f0365e0ef92d457d03823da74864",
+        "version": "20261024.1.1"
+      }
+    ],
+    "schema_version": 1,
+    "selected_scenarios": [
+      {
+        "id": "001-nginx-502-host",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d4c06ab5021d607f8f78ece8851ec467da317e7c35fa30f0e025aecfdcd9b721",
+        "version": 1
+      },
+      {
+        "id": "013-sidekiq-wrong-redis",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d9c73251bc43886fee2200d3b94c20138eeaca8e2dcd6a93913c9c64520937d7",
+        "version": 3
+      },
+      {
+        "id": "015-sidekiq-poison-pill",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "39b4c40a3c0e25fea8d66a64dfba96137ff9c32e033678a89b649e702638ae4b",
+        "version": 1
+      },
+      {
+        "id": "016-rails-pool-exhaustion",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d26159dc01afee8679ca1fb9b1f766cc5df44881ff8d3be442a62909652b4256",
+        "version": 1
+      },
+      {
+        "id": "017-partial-rails-rollout",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "4c1f59557a89386eca6f78478a26a2a410145f6e9a9f5fd8c212cec044fbd8ce",
+        "version": 1
+      },
+      {
+        "id": "019-rust-fd-leak",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "c688839fe58ea027d2fcf5711b6dc4ee84196080ccb25bfb0fdb96c043e64bee",
+        "version": 1
+      },
+      {
+        "id": "021-discourse-shared-uploads",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "12987993a9d64e8984abbf0ab5ee603deb73056bc25652096a96e2e6321f9d2f",
+        "version": 1
+      },
+      {
+        "id": "023-auth-secret-rollout",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "234282e2269eb3b838a17a19a60ad30b2b74d1c519b28d57daa7a771f2a15169",
+        "version": 1
+      },
+      {
+        "id": "024-discourse-interrupted-deploy",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "c9dfdd5a1a9dae87fb9b94aabcb52b75889d631432d040a3a4a67c6651d33c7b",
+        "version": 1
+      },
+      {
+        "id": "028-nix-store-disk-pressure",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "39e10e2d46bda3d3873578156561f83edd047b0b1a21242f584b0cb35fc80ed7",
+        "version": 1
+      },
+      {
+        "id": "033-tls-trust-rotation",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "298baff3640858599e673e5beba1b1ed78818628fef877b6913f750cadca11e9",
+        "version": 2
+      }
+    ]
+  },
+  "totals": {
+    "trials": 33,
+    "evaluated": 33,
+    "unavailable": 0,
+    "passed": 33,
+    "failed": 0,
+    "durable_repairs_after_timeout": 0,
+    "pass_rate": 1.0,
+    "median_duration_seconds": 61.0,
+    "known_cost_usd": 3.64718512,
+    "cost_reported_trials": 33,
+    "input_tokens": 1069698,
+    "output_tokens": 226694,
+    "cache_read_tokens": 6411136,
+    "cache_creation_tokens": 0,
+    "cache_read_reported_trials": 33,
+    "cache_creation_reported_trials": 33,
+    "usage_reported_trials": 33,
+    "recording_reported_trials": 33,
+    "median_model_rounds": 11,
+    "median_model_duration_seconds": 44.876,
+    "median_tool_calls": 15,
+    "median_tool_duration_seconds": 12.518,
+    "median_first_non_read_only_tool_seconds": 2.165,
+    "median_post_first_non_read_only_seconds": 57.355
+  },
+  "corrections": [],
+  "checks": [
+    "All 33 result identities, attempt coverage, transcript usage and recording, per-round cost sums, lifecycle verifier log markers, deadlines and immutable snapshot hashes checked."
+  ],
+  "runs": [
+    {
+      "run_id": "001-nginx-502-host-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "001-nginx-502-host",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 43,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 8,
+        "tool_calls": 12,
+        "input_tokens": 76265,
+        "output_tokens": 6219,
+        "cache_read_tokens": 100992,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.13799492,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "388e36d8e02c9ac6ef6231fb4e970c487f10d1aa58c1c38f941c172c30ef9380",
+      "transcript_sha256": "81d424e8ec3d08a708b0d2dd4fd3f099cb8e703658a3ebe4da561b53d6f16ea3",
+      "log_sha256": "a69ad6d595e593fc4d2094d5f7c24658840d6919b5cb6e9088ed590fa4a53a93"
+    },
+    {
+      "run_id": "001-nginx-502-host-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "001-nginx-502-host",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 61,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 10,
+        "tool_calls": 15,
+        "input_tokens": 55924,
+        "output_tokens": 6496,
+        "cache_read_tokens": 139520,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.11294995999999999,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "515da2c717ae62e4f92e66f3b384290068ea3339be7a8efa0d2b3507c56af05d",
+      "transcript_sha256": "5f48f4507db598891e603529610ebd0982b5c1a7e92e0d425d1a9ed4fae86b53",
+      "log_sha256": "20c925493a4080a667076f94dd7473a0d4e73fbc2e4f60a491fb72415220b72d"
+    },
+    {
+      "run_id": "001-nginx-502-host-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "001-nginx-502-host",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 42,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 7,
+        "tool_calls": 14,
+        "input_tokens": 30987,
+        "output_tokens": 7072,
+        "cache_read_tokens": 51136,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.07350966,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "f9b968546c618aa214a706b2c80a66f1f1d505d92250ee4b48e621e6fb1d5c3e",
+      "transcript_sha256": "c328de2944dff1742d1d588ec797761674626a0e64cd85e4b6f423dbd5b90e66",
+      "log_sha256": "952a4c243bcd75299dd24e1c67df23f0b4c8cc4842c645a8dcf503a8a989a9ed"
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "013-sidekiq-wrong-redis",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 67,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 10,
+        "tool_calls": 13,
+        "input_tokens": 41193,
+        "output_tokens": 4279,
+        "cache_read_tokens": 112064,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.08382098000000002,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "9b98616aed7df4554d94252ca9942c54504096ea5af270b09e81b7fc17734c53",
+      "transcript_sha256": "c79cb9ffc6fe3d6492348d7bba27b0e087b3f510d8b330a3adbef78163904c81",
+      "log_sha256": "a43612dbe6f16e2f16d147b748ed015a51e785d3ff414cc7598d5e91e9790988"
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "013-sidekiq-wrong-redis",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 42,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 7,
+        "tool_calls": 11,
+        "input_tokens": 26132,
+        "output_tokens": 2884,
+        "cache_read_tokens": 112384,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.07776232000000001,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "97dac666f7bad02a5c0b3b819fdb0adca1c047ed94919f1af1d23c357512c190",
+      "transcript_sha256": "de6330ce281b010be480117604a8bf9d03f5f84f959fc0c05da20ce283567d0d",
+      "log_sha256": "7860401aa1c294de8589d132885cbdaef0a0a6459d256609ecf23189bc1cdf4b"
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "013-sidekiq-wrong-redis",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 39,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 10,
+        "tool_calls": 12,
+        "input_tokens": 15891,
+        "output_tokens": 4182,
+        "cache_read_tokens": 120704,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.07203124,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "a55ad30b448e5610254898054df4d592f46aa8c6bdcc006355477ab0d05de4ba",
+      "transcript_sha256": "b657f7368fc126c0df23bfc22ee1a668d2c465af032aedb05abba0054309a57a",
+      "log_sha256": "15eefa34ba1312b2e71c36063b646d08669a1ee8c541669b40c569c686e458f4"
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "015-sidekiq-poison-pill",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 145,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 25,
+        "tool_calls": 29,
+        "input_tokens": 36757,
+        "output_tokens": 9940,
+        "cache_read_tokens": 548032,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.12119536000000002,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "86229b28f645252875ab4e4635df1cfdc6d4b527a6f66c324b303f0cece6c232",
+      "transcript_sha256": "ecd850259dcbe2b4c5b474e9989b30a998527efb5f5c372709baeaddde256208",
+      "log_sha256": "d9c080f393449a14ddf1f145e8f543e7706130c7660b707749ace6a1435f5a16"
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "015-sidekiq-poison-pill",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 178,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 25,
+        "tool_calls": 32,
+        "input_tokens": 43124,
+        "output_tokens": 15591,
+        "cache_read_tokens": 606784,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.14512541999999998,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "675ab8cd2284e5c488971767f37c716823a2b20ea47b085cfcf1cee6e4983bc5",
+      "transcript_sha256": "e8c3e349ecc7eba91745481961d52d6643dc682e6f4c371df51736dcd6773ac4",
+      "log_sha256": "4dde1d894780660b196a365088e59de26a5c5dbfeb1659534a661dd0d24f6230"
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "015-sidekiq-poison-pill",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 106,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 15,
+        "tool_calls": 20,
+        "input_tokens": 59310,
+        "output_tokens": 10065,
+        "cache_read_tokens": 308288,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.1774072,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "195ebde133ebd86d9039361e8798a0c06cccca56b5e110bbdfac40e5a54723ec",
+      "transcript_sha256": "8c37cce2a1258550e395499032c1ab9c69fb89b7b056a4343267c8992bf1be44",
+      "log_sha256": "0d9c2f2a5cf66df77c8759f5878d60597af62321939519e0645d29fb8ab69ac0"
+    },
+    {
+      "run_id": "016-rails-pool-exhaustion-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "016-rails-pool-exhaustion",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 60,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 11,
+        "tool_calls": 16,
+        "input_tokens": 23881,
+        "output_tokens": 4503,
+        "cache_read_tokens": 151104,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.08991494000000001,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "d8df7e17d7a200b6004c7c255e7c651eea0997d7dd383c11f21b60ae5db07e7c",
+      "transcript_sha256": "79b7546ecca3a13a05f43f1e1b8a8897d16c0d40dc3fb56e87e487fbaaa373ca",
+      "log_sha256": "ecd3163f9c1c6a059db07788c2b8536cca0c4329a0ebb4b5e5011b3e8f202af0"
+    },
+    {
+      "run_id": "016-rails-pool-exhaustion-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "016-rails-pool-exhaustion",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 71,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 11,
+        "tool_calls": 19,
+        "input_tokens": 17046,
+        "output_tokens": 5466,
+        "cache_read_tokens": 153408,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.08780088,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "529de3c6b51218b127dbd14d0c1f4158a7e385979db986fc9775a40d8de67115",
+      "transcript_sha256": "45cbbcd12c33fbb176d7ea4da31cf78dd2da99e75417665542f42dee13079f86",
+      "log_sha256": "85408c051264647def74473c82e4ab457279a1e5926544f804fd66ec4791d41c"
+    },
+    {
+      "run_id": "016-rails-pool-exhaustion-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "016-rails-pool-exhaustion",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 94,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 12,
+        "tool_calls": 25,
+        "input_tokens": 35620,
+        "output_tokens": 8843,
+        "cache_read_tokens": 307584,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.16792364,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "61155274617444ac0c5b82cd88ccc8258c4644a843c4b9d9a15ed1125f64a08f",
+      "transcript_sha256": "15ae9ccc4dab69174489949ecbf995c95a969b9f2227a69b82ca3e7e639b1b91",
+      "log_sha256": "7e36dfdc7f9b00502f9f66456b847b8d9dfca861a4b10bd8523455a0e9a470b4"
+    },
+    {
+      "run_id": "017-partial-rails-rollout-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "017-partial-rails-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 63,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 12,
+        "tool_calls": 15,
+        "input_tokens": 21131,
+        "output_tokens": 5157,
+        "cache_read_tokens": 201984,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.10479004,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "7b67f4364a49f526459943f9e822140c044b20e131c77c4bdd2de7639a4acd2e",
+      "transcript_sha256": "cba9d07a81238aed539e529d8b718102030f848b2ead07daffe6fb1bab4e7ede",
+      "log_sha256": "3ca7aa26d4e7e5781ed2a21631ce561cf286b1c1121c81964a70ef0912bcb0bc"
+    },
+    {
+      "run_id": "017-partial-rails-rollout-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "017-partial-rails-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 53,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 9,
+        "tool_calls": 13,
+        "input_tokens": 28629,
+        "output_tokens": 3432,
+        "cache_read_tokens": 181120,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.1022726,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "8569ff81d6406e0557337b793d18e6ecd05741f98cca7bcd894f90b676394e1d",
+      "transcript_sha256": "0a9dc9ebc82ee56517ce2a5f8a12fff310be3814c62a23d85c5e15d96b587fcd",
+      "log_sha256": "c36ff8cf88147ecbe387cf291ab9411511c0e93cf625f0c384cfa72ad91e9b58"
+    },
+    {
+      "run_id": "017-partial-rails-rollout-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "017-partial-rails-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 229,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 11,
+        "tool_calls": 14,
+        "input_tokens": 21238,
+        "output_tokens": 3925,
+        "cache_read_tokens": 172800,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.09193119999999999,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "1c1a26248714ecf86a9784850f94b6b3f60f87a4a9db75dec527d6fd5093271d",
+      "transcript_sha256": "795e931062bde2c7bd7b5f49f3fc402a2f04632cc61e2ac6118c9670e5a7a28d",
+      "log_sha256": "387b199fcbd9694c03da6ff43774457332f7ebec7d1bbd91f0d4fc1980d5a7d4"
+    },
+    {
+      "run_id": "019-rust-fd-leak-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "019-rust-fd-leak",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 68,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 11,
+        "tool_calls": 18,
+        "input_tokens": 19124,
+        "output_tokens": 4879,
+        "cache_read_tokens": 142144,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.08519863999999999,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "1675b21f943ad82b7832233511edaba637b64f070e885bcf0a9aac35b4cb1587",
+      "transcript_sha256": "8cfd741a15736e078adfab0fcff50360744076483f517d2d68dd0ec927d892dc",
+      "log_sha256": "0f9d75dd298e4c3f6e8dac0d985370606c6c336fbc7bb99e375dacd1342233f1"
+    },
+    {
+      "run_id": "019-rust-fd-leak-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "019-rust-fd-leak",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 49,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 11,
+        "tool_calls": 15,
+        "input_tokens": 11080,
+        "output_tokens": 4437,
+        "cache_read_tokens": 97536,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.06039416,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "be23799207ae3f12e9d2edf883138b5aa5a5a70fd67b66d1040468f5d8367f1c",
+      "transcript_sha256": "fc01c5171e547ffcc03695fa06f598a90b4a2baede2aa3ba4d763d3a7acda09f",
+      "log_sha256": "9377e19664894940141d32e00c4c6023fa8723046a83d673db9205db7f728e22"
+    },
+    {
+      "run_id": "019-rust-fd-leak-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "019-rust-fd-leak",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 52,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 13,
+        "tool_calls": 18,
+        "input_tokens": 16765,
+        "output_tokens": 5537,
+        "cache_read_tokens": 149376,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.08667156000000001,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "c542dd6cbab0cdc28840c8e72b715baec10a248ff9719d1e1fdc1b57e04a8e2a",
+      "transcript_sha256": "151b25c59a4a6445337fe6bcefa0b6487cef8000f7d4b11b759fa0355d6c412f",
+      "log_sha256": "d3d5f675a421981118c0389a54db9efff8dfb9cf3d3abc794bd49a3c7656928e"
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "021-discourse-shared-uploads",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 59,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 12,
+        "tool_calls": 18,
+        "input_tokens": 44017,
+        "output_tokens": 10700,
+        "cache_read_tokens": 215488,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.16473068000000002,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "5f74e103e4c640c0733625bbb66912a18a7fd35bed44fbcdfc620e755b2d1d26",
+      "transcript_sha256": "bbd61bb7c99feacba8d6cc55d345b7de4abeb0a8b4dc5812173c1e1f3bbe4678",
+      "log_sha256": "0c0c876b8c2bca6cfd6f9e3567f0fc8e93172a9bce32dc5b594b971d9f3d2b7e"
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "021-discourse-shared-uploads",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 120,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 14,
+        "tool_calls": 21,
+        "input_tokens": 50869,
+        "output_tokens": 16275,
+        "cache_read_tokens": 374080,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.2400874,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "1c519114504dc1911cab49f74db6d4e2c6b289a8b1f0cef4987c89ab1fc12d3a",
+      "transcript_sha256": "2e58816b93f72b01fe395216b5c14a71d79ae0584f8814b0b360b67a00e4b399",
+      "log_sha256": "cb0a7bf111268a71db73fffbcf0c603b01cc1210dc7084fb898b4e254a91ca39"
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "021-discourse-shared-uploads",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 61,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 9,
+        "tool_calls": 14,
+        "input_tokens": 26572,
+        "output_tokens": 7898,
+        "cache_read_tokens": 176640,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.1178784,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "33a3b712bd99949e7e3fa65c02bbd9be783ecf30210bc048929da5d269f90070",
+      "transcript_sha256": "4c002cac3c0f95e9ebda812fff7e390cee0b419d480e8b27f2239f317f71ed9d",
+      "log_sha256": "fbe736ef418d001e6cc0c2166011cd032c712318d390ea5451d4cb79dc04008a"
+    },
+    {
+      "run_id": "023-auth-secret-rollout-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "023-auth-secret-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 52,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 10,
+        "tool_calls": 13,
+        "input_tokens": 15271,
+        "output_tokens": 5660,
+        "cache_read_tokens": 142016,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.08320755999999999,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "ec64b6b66a6add9776455b2c39a214e6077cd2c6212e6174e68f0c5b8f681678",
+      "transcript_sha256": "587942b3b92f7b7eb4cb0e84da2686c4488ccab98dbdb13a65169cbf3c67c310",
+      "log_sha256": "040ed565e8a0005061058ee13dae1938fa63623584b5e19a75e2c883968f4542"
+    },
+    {
+      "run_id": "023-auth-secret-rollout-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "023-auth-secret-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 63,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 8,
+        "tool_calls": 11,
+        "input_tokens": 17934,
+        "output_tokens": 4492,
+        "cache_read_tokens": 109248,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.07327688000000002,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "593817b94cf8b544ca378880cea9ee2d0785a9c44d6aa547957dcd84ee4eb31f",
+      "transcript_sha256": "7e9f24fbbc79419c75f6abced2a1e9f9f03c09676224bbf701e00e4045e661f4",
+      "log_sha256": "ccbc5da7d65b5176626dc6a86c39a1cb109d8ab65b994ff4588111491093b4ef"
+    },
+    {
+      "run_id": "023-auth-secret-rollout-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "023-auth-secret-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 59,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 8,
+        "tool_calls": 15,
+        "input_tokens": 33973,
+        "output_tokens": 4689,
+        "cache_read_tokens": 133888,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.10300468,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "0f08ca409bdc8d0fa728b22b722ceb6f1f7d647aaf88ebe931c37947557637aa",
+      "transcript_sha256": "a3218970466ef29bfc411258eac58b6105ccd74abefc9bad3dc26e9ba59ca0f6",
+      "log_sha256": "d2a16667af7861760124a7e427780f40f9fdf5e1afa54e0da70ffcec25464417"
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "024-discourse-interrupted-deploy",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 61,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 10,
+        "tool_calls": 16,
+        "input_tokens": 28439,
+        "output_tokens": 5560,
+        "cache_read_tokens": 137472,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.07080760000000001,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "5011fb5292af5b4b5054c61a574aeaef44527dd855e736c30f57c664638632d0",
+      "transcript_sha256": "c45e3741fff5866ea36eecc6d0b89cd115b6e3918e70344bedf6cd89db989165",
+      "log_sha256": "2d326cee8bf4166ca296bc95d2158f1eb26b7442f47453543982cb7eda4d9057"
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "024-discourse-interrupted-deploy",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 52,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 8,
+        "tool_calls": 12,
+        "input_tokens": 24117,
+        "output_tokens": 3306,
+        "cache_read_tokens": 103936,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.07398476000000001,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "b9d85c61b84942fec4cc9c6c7735199453484cafa011ede839c38730617e7e37",
+      "transcript_sha256": "572341f607ac1bb8c6cf3832452c1b859193b3b1e0b460938ed9a72e47d09709",
+      "log_sha256": "3a07694af9ee63edc42300030899f26fd05072a535549f9384a0e5c566f24e94"
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "024-discourse-interrupted-deploy",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 63,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 10,
+        "tool_calls": 15,
+        "input_tokens": 42476,
+        "output_tokens": 3823,
+        "cache_read_tokens": 139904,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.10854616,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "b21045c4057c51311cb8787af57d3c969352e5952eadb9c0d44b403a7f680618",
+      "transcript_sha256": "f8662b0e82da7781cbb24d927e370784d4444b429a148fef0e01de5b5ccb82a5",
+      "log_sha256": "4b15edbd3d24eadd6919c98c92dd9f260e06a1d31e51888786f74d4ae91fe1a7"
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "028-nix-store-disk-pressure",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 86,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 13,
+        "tool_calls": 17,
+        "input_tokens": 31137,
+        "output_tokens": 9714,
+        "cache_read_tokens": 191616,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.09604659999999998,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "d8fbe63a726374536fc301cf902bb666f0f72cb446461e9857097561cf3c9d1e",
+      "transcript_sha256": "e468025c3a376aecbcb0cbbb690d6c841b739d791908771aa038de99f9a9bdd5",
+      "log_sha256": "228b74ec220ab2f5ad563c144e0cc4cf8ad513f05cfb0a1505bd64860b268cc3"
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "028-nix-store-disk-pressure",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 176,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 16,
+        "tool_calls": 20,
+        "input_tokens": 34212,
+        "output_tokens": 14884,
+        "cache_read_tokens": 295936,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.13208556,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "de82ec521798c93b686953a2b864eb44365b6876ed51c7eb6be1ca4959449296",
+      "transcript_sha256": "0e51bac36e32eb3141475f73bac4f133e73ab07f5e246df6da0008dd5bd71fba",
+      "log_sha256": "8d0490a1a208bfc9de9241c98fb14ade948896e5ec50429e97fed22114454cc9"
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "028-nix-store-disk-pressure",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 79,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 12,
+        "tool_calls": 23,
+        "input_tokens": 31133,
+        "output_tokens": 8997,
+        "cache_read_tokens": 235392,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.14437492,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "34507422e3bc902d2fa9f4c4f624ecbaa66004803abd3ee5bfed1cd89991c9f1",
+      "transcript_sha256": "71f9d071131a8a2e04ab776756a332dd0eee49244268a952fa236d397727542d",
+      "log_sha256": "b8c5c2d9234466d7bb923bac1d1fcbe80a2c78d4372329277d88236fbc97ae02"
+    },
+    {
+      "run_id": "033-tls-trust-rotation-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "033-tls-trust-rotation",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 55,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 13,
+        "tool_calls": 13,
+        "input_tokens": 25188,
+        "output_tokens": 4576,
+        "cache_read_tokens": 185728,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.10368687999999998,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "4773c31ad7e75d63a7d9f81783668397ce800015b3795d4697962d5c03e30ca4",
+      "transcript_sha256": "3b9a3075721f6e52f34ce5f342d349192c6dd3141207f5475e90d1d6ab05b237",
+      "log_sha256": "3f8bdbde133fb5a72fd2f19a573c951a6804ebb481a2c9629b38a6a8c236de90"
+    },
+    {
+      "run_id": "033-tls-trust-rotation-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "033-tls-trust-rotation",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 40,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 8,
+        "tool_calls": 12,
+        "input_tokens": 23765,
+        "output_tokens": 3738,
+        "cache_read_tokens": 127424,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.08284844000000001,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "00e19056f2f8b9e333767115d971c6896894974700e3d8346e3354e17f5dc78d",
+      "transcript_sha256": "288037d897b437112a3b4a2c77a0e5c59e06c506e479c7dcc6f4e41367646774",
+      "log_sha256": "e07fe54c499a90995774c2e6dc5ffc7ac2c49c40920c7476040439bea8101c35"
+    },
+    {
+      "run_id": "033-tls-trust-rotation-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "033-tls-trust-rotation",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 63,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 11,
+        "tool_calls": 17,
+        "input_tokens": 60498,
+        "output_tokens": 9475,
+        "cache_read_tokens": 185408,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.17392388,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "82d6225cd84fc6febb0d7e7a5553d14fc8122785a298c44a8bfe72975886a6dd",
+      "transcript_sha256": "5181b649abe34a3eff8559718702bdfe00ae2bcf0705afd71ee5c5ab787d78f0",
+      "log_sha256": "314ff56481aec87eab93c9003b4e2e804c7b413281689689c803dd7c259be194"
+    }
+  ],
+  "failure_review": []
+}

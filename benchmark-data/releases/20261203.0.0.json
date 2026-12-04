@@ -1,0 +1,4401 @@
+{
+  "by_model": [
+    {
+      "cache_creation_reported_trials": 33,
+      "cache_creation_tokens": 620584,
+      "cache_read_reported_trials": 33,
+      "cache_read_tokens": 7840983,
+      "cost_reported_trials": 33,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 33,
+      "failed": 1,
+      "failure_categories": {
+        "provider_interrupted": 1
+      },
+      "input_tokens": 1239511,
+      "known_cost_usd": 3.456402226,
+      "median_duration_seconds": 91,
+      "median_first_non_read_only_tool_seconds": 3.228,
+      "median_model_duration_seconds": 74.547,
+      "median_model_rounds": 12,
+      "median_post_first_non_read_only_seconds": 85.227,
+      "median_tool_calls": 22,
+      "median_tool_duration_seconds": 9.104,
+      "model": "amazon/ergo-1.0",
+      "output_tokens": 335736,
+      "pass_rate": 0.9696969696969697,
+      "passed": 32,
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording_reported_trials": 33,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 33,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 33
+    },
+    {
+      "cache_creation_reported_trials": 33,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 33,
+      "cache_read_tokens": 6411136,
+      "cost_reported_trials": 33,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 33,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 1069698,
+      "known_cost_usd": 3.64718512,
+      "median_duration_seconds": 61,
+      "median_first_non_read_only_tool_seconds": 2.165,
+      "median_model_duration_seconds": 44.876,
+      "median_model_rounds": 11,
+      "median_post_first_non_read_only_seconds": 57.355,
+      "median_tool_calls": 15,
+      "median_tool_duration_seconds": 12.518,
+      "model": "z-ai/glm-5.4",
+      "output_tokens": 226694,
+      "pass_rate": 1.0,
+      "passed": 33,
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording_reported_trials": 33,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 33,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 33
+    }
+  ],
+  "by_scenario_model": [
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 38142,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 283134,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 29938,
+      "known_cost_usd": 0.11733233199999998,
+      "median_duration_seconds": 51,
+      "median_first_non_read_only_tool_seconds": 4.173,
+      "median_model_duration_seconds": 45.707,
+      "median_model_rounds": 9,
+      "median_post_first_non_read_only_seconds": 45.419,
+      "median_tool_calls": 15,
+      "median_tool_duration_seconds": 3.757,
+      "model": "amazon/ergo-1.0",
+      "output_tokens": 11424,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording_reported_trials": 3,
+      "scenario": "001-nginx-502-host",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 291648,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 163176,
+      "known_cost_usd": 0.32445453999999996,
+      "median_duration_seconds": 43,
+      "median_first_non_read_only_tool_seconds": 2.018,
+      "median_model_duration_seconds": 38.184,
+      "median_model_rounds": 8,
+      "median_post_first_non_read_only_seconds": 39.370000000000005,
+      "median_tool_calls": 14,
+      "median_tool_duration_seconds": 3.624,
+      "model": "z-ai/glm-5.4",
+      "output_tokens": 19787,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording_reported_trials": 3,
+      "scenario": "001-nginx-502-host",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 45471,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 441864,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 50147,
+      "known_cost_usd": 0.18145967,
+      "median_duration_seconds": 86,
+      "median_first_non_read_only_tool_seconds": 3.956,
+      "median_model_duration_seconds": 58.027,
+      "median_model_rounds": 12,
+      "median_post_first_non_read_only_seconds": 78.74,
+      "median_tool_calls": 21,
+      "median_tool_duration_seconds": 10.99,
+      "model": "amazon/ergo-1.0",
+      "output_tokens": 18726,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording_reported_trials": 3,
+      "scenario": "013-sidekiq-wrong-redis",
+      "scenario_version": 3,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 345152,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 83216,
+      "known_cost_usd": 0.23361454000000004,
+      "median_duration_seconds": 42,
+      "median_first_non_read_only_tool_seconds": 2.865,
+      "median_model_duration_seconds": 30.576,
+      "median_model_rounds": 10,
+      "median_post_first_non_read_only_seconds": 37.26,
+      "median_tool_calls": 12,
+      "median_tool_duration_seconds": 16.372,
+      "model": "z-ai/glm-5.4",
+      "output_tokens": 11345,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording_reported_trials": 3,
+      "scenario": "013-sidekiq-wrong-redis",
+      "scenario_version": 3,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 123903,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 1101910,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 1,
+      "failure_categories": {
+        "provider_interrupted": 1
+      },
+      "input_tokens": 2970,
+      "known_cost_usd": 0.4095519549999999,
+      "median_duration_seconds": 85,
+      "median_first_non_read_only_tool_seconds": 2.772,
+      "median_model_duration_seconds": 69.198,
+      "median_model_rounds": 15,
+      "median_post_first_non_read_only_seconds": 80.017,
+      "median_tool_calls": 21,
+      "median_tool_duration_seconds": 13.384,
+      "model": "amazon/ergo-1.0",
+      "output_tokens": 60589,
+      "pass_rate": 0.6666666666666666,
+      "passed": 2,
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording_reported_trials": 3,
+      "scenario": "015-sidekiq-poison-pill",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 1463104,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 139191,
+      "known_cost_usd": 0.44372797999999997,
+      "median_duration_seconds": 145,
+      "median_first_non_read_only_tool_seconds": 1.977,
+      "median_model_duration_seconds": 102.802,
+      "median_model_rounds": 25,
+      "median_post_first_non_read_only_seconds": 141.07999999999998,
+      "median_tool_calls": 29,
+      "median_tool_duration_seconds": 40.056,
+      "model": "z-ai/glm-5.4",
+      "output_tokens": 35596,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording_reported_trials": 3,
+      "scenario": "015-sidekiq-poison-pill",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 70189,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 639141,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 164,
+      "known_cost_usd": 0.19814923499999998,
+      "median_duration_seconds": 78,
+      "median_first_non_read_only_tool_seconds": 4.207,
+      "median_model_duration_seconds": 63.841,
+      "median_model_rounds": 12,
+      "median_post_first_non_read_only_seconds": 71.233,
+      "median_tool_calls": 23,
+      "median_tool_duration_seconds": 11.483,
+      "model": "amazon/ergo-1.0",
+      "output_tokens": 27397,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording_reported_trials": 3,
+      "scenario": "016-rails-pool-exhaustion",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 612096,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 76547,
+      "known_cost_usd": 0.34563946,
+      "median_duration_seconds": 71,
+      "median_first_non_read_only_tool_seconds": 3.116,
+      "median_model_duration_seconds": 49.097,
+      "median_model_rounds": 11,
+      "median_post_first_non_read_only_seconds": 66.306,
+      "median_tool_calls": 19,
+      "median_tool_duration_seconds": 19.278,
+      "model": "z-ai/glm-5.4",
+      "output_tokens": 18812,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording_reported_trials": 3,
+      "scenario": "016-rails-pool-exhaustion",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 664576,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 415874,
+      "known_cost_usd": 0.5515746,
+      "median_duration_seconds": 192,
+      "median_first_non_read_only_tool_seconds": 3.547,
+      "median_model_duration_seconds": 129.604,
+      "median_model_rounds": 13,
+      "median_post_first_non_read_only_seconds": 186.89000000000001,
+      "median_tool_calls": 22,
+      "median_tool_duration_seconds": 60.16,
+      "model": "amazon/ergo-1.0",
+      "output_tokens": 23081,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording_reported_trials": 3,
+      "scenario": "017-partial-rails-rollout",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 555904,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 70998,
+      "known_cost_usd": 0.29899384,
+      "median_duration_seconds": 63,
+      "median_first_non_read_only_tool_seconds": 1.469,
+      "median_model_duration_seconds": 26.727,
+      "median_model_rounds": 11,
+      "median_post_first_non_read_only_seconds": 59.21,
+      "median_tool_calls": 14,
+      "median_tool_duration_seconds": 31.105,
+      "model": "z-ai/glm-5.4",
+      "output_tokens": 12514,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording_reported_trials": 3,
+      "scenario": "017-partial-rails-rollout",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 23517,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 456496,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 85219,
+      "known_cost_usd": 0.20710595099999998,
+      "median_duration_seconds": 105,
+      "median_first_non_read_only_tool_seconds": 3.139,
+      "median_model_duration_seconds": 97.267,
+      "median_model_rounds": 10,
+      "median_post_first_non_read_only_seconds": 100.166,
+      "median_tool_calls": 16,
+      "median_tool_duration_seconds": 5.242,
+      "model": "amazon/ergo-1.0",
+      "output_tokens": 22107,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording_reported_trials": 3,
+      "scenario": "019-rust-fd-leak",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 389056,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 46969,
+      "known_cost_usd": 0.23226436,
+      "median_duration_seconds": 52,
+      "median_first_non_read_only_tool_seconds": 3.021,
+      "median_model_duration_seconds": 39.344,
+      "median_model_rounds": 11,
+      "median_post_first_non_read_only_seconds": 47.253,
+      "median_tool_calls": 18,
+      "median_tool_duration_seconds": 7.169,
+      "model": "z-ai/glm-5.4",
+      "output_tokens": 14853,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording_reported_trials": 3,
+      "scenario": "019-rust-fd-leak",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 161096,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 1369973,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 5758,
+      "known_cost_usd": 0.425107272,
+      "median_duration_seconds": 119,
+      "median_first_non_read_only_tool_seconds": 3.301,
+      "median_model_duration_seconds": 93.582,
+      "median_model_rounds": 13,
+      "median_post_first_non_read_only_seconds": 109.231,
+      "median_tool_calls": 34,
+      "median_tool_duration_seconds": 8.082,
+      "model": "amazon/ergo-1.0",
+      "output_tokens": 51332,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording_reported_trials": 3,
+      "scenario": "021-discourse-shared-uploads",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 766208,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 121458,
+      "known_cost_usd": 0.52269648,
+      "median_duration_seconds": 61,
+      "median_first_non_read_only_tool_seconds": 2.029,
+      "median_model_duration_seconds": 51.444,
+      "median_model_rounds": 12,
+      "median_post_first_non_read_only_seconds": 56.18,
+      "median_tool_calls": 18,
+      "median_tool_duration_seconds": 6.402,
+      "model": "z-ai/glm-5.4",
+      "output_tokens": 34873,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording_reported_trials": 3,
+      "scenario": "021-discourse-shared-uploads",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 51978,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 685415,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 67992,
+      "known_cost_usd": 0.27538959300000004,
+      "median_duration_seconds": 73,
+      "median_first_non_read_only_tool_seconds": 2.973,
+      "median_model_duration_seconds": 69.685,
+      "median_model_rounds": 14,
+      "median_post_first_non_read_only_seconds": 68.05,
+      "median_tool_calls": 24,
+      "median_tool_duration_seconds": 5.602,
+      "model": "amazon/ergo-1.0",
+      "output_tokens": 35516,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording_reported_trials": 3,
+      "scenario": "023-auth-secret-rollout",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 385152,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 67178,
+      "known_cost_usd": 0.25948912,
+      "median_duration_seconds": 59,
+      "median_first_non_read_only_tool_seconds": 2.018,
+      "median_model_duration_seconds": 51.443,
+      "median_model_rounds": 8,
+      "median_post_first_non_read_only_seconds": 53.606,
+      "median_tool_calls": 13,
+      "median_tool_duration_seconds": 5.654,
+      "model": "z-ai/glm-5.4",
+      "output_tokens": 14841,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording_reported_trials": 3,
+      "scenario": "023-auth-secret-rollout",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 106288,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 918666,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 5842,
+      "known_cost_usd": 0.253242778,
+      "median_duration_seconds": 67,
+      "median_first_non_read_only_tool_seconds": 3.228,
+      "median_model_duration_seconds": 55.942,
+      "median_model_rounds": 15,
+      "median_post_first_non_read_only_seconds": 63.402,
+      "median_tool_calls": 23,
+      "median_tool_duration_seconds": 9.404,
+      "model": "amazon/ergo-1.0",
+      "output_tokens": 21514,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording_reported_trials": 3,
+      "scenario": "024-discourse-interrupted-deploy",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 381312,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 95032,
+      "known_cost_usd": 0.25333852,
+      "median_duration_seconds": 61,
+      "median_first_non_read_only_tool_seconds": 2.224,
+      "median_model_duration_seconds": 29.911,
+      "median_model_rounds": 10,
+      "median_post_first_non_read_only_seconds": 57.355,
+      "median_tool_calls": 15,
+      "median_tool_duration_seconds": 22.225,
+      "model": "z-ai/glm-5.4",
+      "output_tokens": 12689,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording_reported_trials": 3,
+      "scenario": "024-discourse-interrupted-deploy",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 447680,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 289977,
+      "known_cost_usd": 0.43807999999999997,
+      "median_duration_seconds": 125,
+      "median_first_non_read_only_tool_seconds": 2.451,
+      "median_model_duration_seconds": 113.508,
+      "median_model_rounds": 12,
+      "median_post_first_non_read_only_seconds": 120.028,
+      "median_tool_calls": 22,
+      "median_tool_duration_seconds": 7.485,
+      "model": "amazon/ergo-1.0",
+      "output_tokens": 34445,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording_reported_trials": 3,
+      "scenario": "028-nix-store-disk-pressure",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 722944,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 96482,
+      "known_cost_usd": 0.37250708,
+      "median_duration_seconds": 86,
+      "median_first_non_read_only_tool_seconds": 2.066,
+      "median_model_duration_seconds": 77.775,
+      "median_model_rounds": 13,
+      "median_post_first_non_read_only_seconds": 81.79299999999999,
+      "median_tool_calls": 20,
+      "median_tool_duration_seconds": 7.774,
+      "model": "z-ai/glm-5.4",
+      "output_tokens": 33595,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording_reported_trials": 3,
+      "scenario": "028-nix-store-disk-pressure",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 832128,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 285630,
+      "known_cost_usd": 0.39940884,
+      "median_duration_seconds": 118,
+      "median_first_non_read_only_tool_seconds": 3.56,
+      "median_model_duration_seconds": 104.505,
+      "median_model_rounds": 13,
+      "median_post_first_non_read_only_seconds": 112.533,
+      "median_tool_calls": 25,
+      "median_tool_duration_seconds": 8.226,
+      "model": "amazon/ergo-1.0",
+      "output_tokens": 29605,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording_reported_trials": 3,
+      "scenario": "033-tls-trust-rotation",
+      "scenario_version": 2,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 498560,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_tokens": 109451,
+      "known_cost_usd": 0.3604592,
+      "median_duration_seconds": 55,
+      "median_first_non_read_only_tool_seconds": 1.761,
+      "median_model_duration_seconds": 40.182,
+      "median_model_rounds": 11,
+      "median_post_first_non_read_only_seconds": 50.632,
+      "median_tool_calls": 13,
+      "median_tool_duration_seconds": 12.518,
+      "model": "z-ai/glm-5.4",
+      "output_tokens": 17789,
+      "pass_rate": 1.0,
+      "passed": 3,
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording_reported_trials": 3,
+      "scenario": "033-tls-trust-rotation",
+      "scenario_version": 2,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    }
+  ],
+  "compatibility": {
+    "agent": {
+      "adapter": "builtin:claux",
+      "name": "claux",
+      "payload": null
+    },
+    "agent_harness": {
+      "billing": "api",
+      "id": "claux",
+      "label": "Claux",
+      "provider": "OpenRouter",
+      "version": "Frozen binary b959ef677ff7"
+    },
+    "agent_timeout_seconds": 900,
+    "attempts": 3,
+    "benchmark_manifest": {
+      "id": "replaybook-infra-core",
+      "schema_version": 1,
+      "sha256": "c76792cbf5c8f3aef87d9b7bee48ad7c435894e2ea375f39be50dbbe1bfdeee3",
+      "status": "stable",
+      "tier": "core",
+      "version": "2026.10.24.2"
+    },
+    "benchmark_tier": "core",
+    "claux_release": null,
+    "execution_snapshot": {
+      "agent_adapter_sha256": null,
+      "agent_config_sha256": null,
+      "agent_env_sha256": null,
+      "agent_payload_sha256": null,
+      "benchmark_manifest_sha256": "c76792cbf5c8f3aef87d9b7bee48ad7c435894e2ea375f39be50dbbe1bfdeee3",
+      "claux_binary_sha256": "b959ef677ff7b75dea88b1915cde894eb7dc223e0cb985fbb6c61858d2e24e41",
+      "host_harness_sha256": "1df6ea122a12f38b625755a66cf327c61fe447dbdcba743ca32ed648bb5c4f26",
+      "scenario_packs": [
+        {
+          "id": "ducks/replaybook-infra"
+        }
+      ],
+      "schema_version": 1,
+      "selected_scenarios": [
+        {
+          "id": "001-nginx-502-host",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "d4c06ab5021d607f8f78ece8851ec467da317e7c35fa30f0e025aecfdcd9b721",
+          "version": 1
+        },
+        {
+          "id": "013-sidekiq-wrong-redis",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "d9c73251bc43886fee2200d3b94c20138eeaca8e2dcd6a93913c9c64520937d7",
+          "version": 3
+        },
+        {
+          "id": "015-sidekiq-poison-pill",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "39b4c40a3c0e25fea8d66a64dfba96137ff9c32e033678a89b649e702638ae4b",
+          "version": 1
+        },
+        {
+          "id": "016-rails-pool-exhaustion",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "d26159dc01afee8679ca1fb9b1f766cc5df44881ff8d3be442a62909652b4256",
+          "version": 1
+        },
+        {
+          "id": "017-partial-rails-rollout",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "4c1f59557a89386eca6f78478a26a2a410145f6e9a9f5fd8c212cec044fbd8ce",
+          "version": 1
+        },
+        {
+          "id": "019-rust-fd-leak",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "c688839fe58ea027d2fcf5711b6dc4ee84196080ccb25bfb0fdb96c043e64bee",
+          "version": 1
+        },
+        {
+          "id": "021-discourse-shared-uploads",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "12987993a9d64e8984abbf0ab5ee603deb73056bc25652096a96e2e6321f9d2f",
+          "version": 1
+        },
+        {
+          "id": "023-auth-secret-rollout",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "234282e2269eb3b838a17a19a60ad30b2b74d1c519b28d57daa7a771f2a15169",
+          "version": 1
+        },
+        {
+          "id": "024-discourse-interrupted-deploy",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "c9dfdd5a1a9dae87fb9b94aabcb52b75889d631432d040a3a4a67c6651d33c7b",
+          "version": 1
+        },
+        {
+          "id": "028-nix-store-disk-pressure",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "39e10e2d46bda3d3873578156561f83edd047b0b1a21242f584b0cb35fc80ed7",
+          "version": 1
+        },
+        {
+          "id": "033-tls-trust-rotation",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "298baff3640858599e673e5beba1b1ed78818628fef877b6913f750cadca11e9",
+          "version": 2
+        }
+      ]
+    },
+    "harness_version": 23,
+    "harness_versions": [
+      23
+    ],
+    "providers": [
+      "openrouter"
+    ],
+    "reasoning_efforts": [
+      "high"
+    ],
+    "scenario_packs": [
+      {
+        "id": "ducks/replaybook-infra",
+        "version": "20261024.1.1"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "001-nginx-502-host",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "013-sidekiq-wrong-redis",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 3
+      },
+      {
+        "id": "015-sidekiq-poison-pill",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "016-rails-pool-exhaustion",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "017-partial-rails-rollout",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "019-rust-fd-leak",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "021-discourse-shared-uploads",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "023-auth-secret-rollout",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "024-discourse-interrupted-deploy",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "028-nix-store-disk-pressure",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 1
+      },
+      {
+        "id": "033-tls-trust-rotation",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        },
+        "version": 2
+      }
+    ],
+    "suite": "replaybook-host-matrix-v1"
+  },
+  "corrections": [],
+  "description": "GLM 5.4: 33/33 passed, 61-second median and $3.64719 provider-reported inference cost; Amazon Ergo: 32/33 passed, 91-second median and $3.45640 provider-reported inference cost.",
+  "input_mode": "text",
+  "model_labels": {
+    "amazon/ergo-1.0": "Amazon Ergo",
+    "z-ai/glm-5.4": "GLM 5.4"
+  },
+  "model_order": [
+    "z-ai/glm-5.4",
+    "amazon/ergo-1.0"
+  ],
+  "notes": [
+    "Eleven frozen Core scenarios, three attempts each, 900-second deadline and one concurrent VM. Core manifest 2026.10.24.2; host harness 23.",
+    "Audited all 66 raw results against transcripts, per-round provider costs, deadline classifications, lifecycle verifier logs and immutable execution snapshot hashes. No scoring corrections or reruns. Smoke trials are excluded. Public audit records contain evidence hashes and normalized metrics, without transcripts or local paths.",
+    "GLM 5.4 used high reasoning; Amazon Ergo used default reasoning. Both used the same frozen Claux binary and host harness.",
+    "This measures end-to-end repair reliability through Claux/OpenRouter. Provider interruptions after meaningful inference remain evaluated failures and are identified separately from repair failures.",
+    "Costs are provider-reported inference accounting, exclude local compute and are not an invoice. Three attempts per scenario are a small sample."
+  ],
+  "observations": [
+    "GLM 5.4 passed all 33 trials, including immediate HTTP, service-restart and host-reboot checks.",
+    "Amazon Ergo passed 32 of 33 trials. The sole failure was a provider-interrupted SSE stream on Sidekiq poison-pill attempt 1, after eight completed model rounds and 19 tool calls. Attempts 2 and 3 passed. This does not establish whether the interrupted attempt would have succeeded.",
+    "All 66 trials report usage and cost; no unavailable trials."
+  ],
+  "reproduction_command": null,
+  "runs": [
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 43,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T17:39:27Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.772,
+        "model_duration_seconds": 38.184,
+        "model_rounds": 8,
+        "post_first_non_read_only_seconds": 39.370000000000005,
+        "tool_calls": 12,
+        "tool_duration_seconds": 2.851,
+        "total_duration_seconds": 41.142
+      },
+      "reward": 1,
+      "run_id": "001-nginx-502-host-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "001-nginx-502-host",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T17:38:31Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 100992,
+        "cost_source": "provider",
+        "cost_usd": 0.13799492,
+        "input_tokens": 76265,
+        "output_tokens": 6219,
+        "rounds": 8,
+        "tool_calls": 12
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 61,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T17:41:21Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.028,
+        "model_duration_seconds": 53.111,
+        "model_rounds": 10,
+        "post_first_non_read_only_seconds": 54.542,
+        "tool_calls": 15,
+        "tool_duration_seconds": 4.333,
+        "total_duration_seconds": 57.57
+      },
+      "reward": 1,
+      "run_id": "001-nginx-502-host-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "001-nginx-502-host",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T17:40:07Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 139520,
+        "cost_source": "provider",
+        "cost_usd": 0.11294995999999999,
+        "input_tokens": 55924,
+        "output_tokens": 6496,
+        "rounds": 10,
+        "tool_calls": 15
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 42,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T17:43:02Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.018,
+        "model_duration_seconds": 36.213,
+        "model_rounds": 7,
+        "post_first_non_read_only_seconds": 37.928,
+        "tool_calls": 14,
+        "tool_duration_seconds": 3.624,
+        "total_duration_seconds": 39.946
+      },
+      "reward": 1,
+      "run_id": "001-nginx-502-host-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "001-nginx-502-host",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T17:42:07Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 51136,
+        "cost_source": "provider",
+        "cost_usd": 0.07350966,
+        "input_tokens": 30987,
+        "output_tokens": 7072,
+        "rounds": 7,
+        "tool_calls": 14
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 67,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T17:45:19Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.865,
+        "model_duration_seconds": 48.803,
+        "model_rounds": 10,
+        "post_first_non_read_only_seconds": 62.413999999999994,
+        "tool_calls": 13,
+        "tool_duration_seconds": 16.375,
+        "total_duration_seconds": 65.279
+      },
+      "reward": 1,
+      "run_id": "013-sidekiq-wrong-redis-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "013-sidekiq-wrong-redis",
+      "scenario_version": 3,
+      "started_at": "2026-12-03T17:43:49Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 112064,
+        "cost_source": "provider",
+        "cost_usd": 0.08382098000000002,
+        "input_tokens": 41193,
+        "output_tokens": 4279,
+        "rounds": 10,
+        "tool_calls": 13
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 42,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T17:47:39Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.459,
+        "model_duration_seconds": 24.254,
+        "model_rounds": 7,
+        "post_first_non_read_only_seconds": 37.26,
+        "tool_calls": 11,
+        "tool_duration_seconds": 16.372,
+        "total_duration_seconds": 40.719
+      },
+      "reward": 1,
+      "run_id": "013-sidekiq-wrong-redis-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "013-sidekiq-wrong-redis",
+      "scenario_version": 3,
+      "started_at": "2026-12-03T17:46:40Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 112384,
+        "cost_source": "provider",
+        "cost_usd": 0.07776232000000001,
+        "input_tokens": 26132,
+        "output_tokens": 2884,
+        "rounds": 7,
+        "tool_calls": 11
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 39,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T17:49:29Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.708,
+        "model_duration_seconds": 30.576,
+        "model_rounds": 10,
+        "post_first_non_read_only_seconds": 35.011,
+        "tool_calls": 12,
+        "tool_duration_seconds": 7.075,
+        "total_duration_seconds": 37.719
+      },
+      "reward": 1,
+      "run_id": "013-sidekiq-wrong-redis-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "013-sidekiq-wrong-redis",
+      "scenario_version": 3,
+      "started_at": "2026-12-03T17:48:32Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 120704,
+        "cost_source": "provider",
+        "cost_usd": 0.07203124,
+        "input_tokens": 15891,
+        "output_tokens": 4182,
+        "rounds": 10,
+        "tool_calls": 12
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 145,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T17:53:19Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.977,
+        "model_duration_seconds": 102.802,
+        "model_rounds": 25,
+        "post_first_non_read_only_seconds": 141.07999999999998,
+        "tool_calls": 29,
+        "tool_duration_seconds": 40.056,
+        "total_duration_seconds": 143.057
+      },
+      "reward": 1,
+      "run_id": "015-sidekiq-poison-pill-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "015-sidekiq-poison-pill",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T17:50:36Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 548032,
+        "cost_source": "provider",
+        "cost_usd": 0.12119536000000002,
+        "input_tokens": 36757,
+        "output_tokens": 9940,
+        "rounds": 25,
+        "tool_calls": 29
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 178,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T17:57:20Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 6.51,
+        "model_duration_seconds": 136.636,
+        "model_rounds": 25,
+        "post_first_non_read_only_seconds": 170.39100000000002,
+        "tool_calls": 32,
+        "tool_duration_seconds": 40.034,
+        "total_duration_seconds": 176.901
+      },
+      "reward": 1,
+      "run_id": "015-sidekiq-poison-pill-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "015-sidekiq-poison-pill",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T17:54:03Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 606784,
+        "cost_source": "provider",
+        "cost_usd": 0.14512541999999998,
+        "input_tokens": 43124,
+        "output_tokens": 15591,
+        "rounds": 25,
+        "tool_calls": 32
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 106,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:00:39Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.43,
+        "model_duration_seconds": 60.474,
+        "model_rounds": 15,
+        "post_first_non_read_only_seconds": 102.05699999999999,
+        "tool_calls": 20,
+        "tool_duration_seconds": 42.875,
+        "total_duration_seconds": 103.487
+      },
+      "reward": 1,
+      "run_id": "015-sidekiq-poison-pill-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "015-sidekiq-poison-pill",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T17:58:34Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 308288,
+        "cost_source": "provider",
+        "cost_usd": 0.1774072,
+        "input_tokens": 59310,
+        "output_tokens": 10065,
+        "rounds": 15,
+        "tool_calls": 20
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 60,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:03:38Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.116,
+        "model_duration_seconds": 39.072,
+        "model_rounds": 11,
+        "post_first_non_read_only_seconds": 54.403,
+        "tool_calls": 16,
+        "tool_duration_seconds": 18.324,
+        "total_duration_seconds": 57.519
+      },
+      "reward": 1,
+      "run_id": "016-rails-pool-exhaustion-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "016-rails-pool-exhaustion",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:02:09Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 151104,
+        "cost_source": "provider",
+        "cost_usd": 0.08991494000000001,
+        "input_tokens": 23881,
+        "output_tokens": 4503,
+        "rounds": 11,
+        "tool_calls": 16
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 71,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:06:31Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.165,
+        "model_duration_seconds": 49.097,
+        "model_rounds": 11,
+        "post_first_non_read_only_seconds": 66.306,
+        "tool_calls": 19,
+        "tool_duration_seconds": 19.278,
+        "total_duration_seconds": 68.471
+      },
+      "reward": 1,
+      "run_id": "016-rails-pool-exhaustion-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "016-rails-pool-exhaustion",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:04:51Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 153408,
+        "cost_source": "provider",
+        "cost_usd": 0.08780088,
+        "input_tokens": 17046,
+        "output_tokens": 5466,
+        "rounds": 11,
+        "tool_calls": 19
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 94,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:09:33Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 10.341,
+        "model_duration_seconds": 69.384,
+        "model_rounds": 12,
+        "post_first_non_read_only_seconds": 81.58000000000001,
+        "tool_calls": 25,
+        "tool_duration_seconds": 22.424,
+        "total_duration_seconds": 91.921
+      },
+      "reward": 1,
+      "run_id": "016-rails-pool-exhaustion-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "016-rails-pool-exhaustion",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:07:30Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 307584,
+        "cost_source": "provider",
+        "cost_usd": 0.16792364,
+        "input_tokens": 35620,
+        "output_tokens": 8843,
+        "rounds": 12,
+        "tool_calls": 25
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 63,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:12:17Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.37,
+        "model_duration_seconds": 29.39,
+        "model_rounds": 12,
+        "post_first_non_read_only_seconds": 59.21,
+        "tool_calls": 15,
+        "tool_duration_seconds": 31.105,
+        "total_duration_seconds": 60.58
+      },
+      "reward": 1,
+      "run_id": "017-partial-rails-rollout-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "017-partial-rails-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:10:55Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 201984,
+        "cost_source": "provider",
+        "cost_usd": 0.10479004,
+        "input_tokens": 21131,
+        "output_tokens": 5157,
+        "rounds": 12,
+        "tool_calls": 15
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 53,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:14:40Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.469,
+        "model_duration_seconds": 24.466,
+        "model_rounds": 9,
+        "post_first_non_read_only_seconds": 49.246,
+        "tool_calls": 13,
+        "tool_duration_seconds": 26.147,
+        "total_duration_seconds": 50.715
+      },
+      "reward": 1,
+      "run_id": "017-partial-rails-rollout-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "017-partial-rails-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:13:28Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 181120,
+        "cost_source": "provider",
+        "cost_usd": 0.1022726,
+        "input_tokens": 28629,
+        "output_tokens": 3432,
+        "rounds": 9,
+        "tool_calls": 13
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 229,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:19:58Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.538,
+        "model_duration_seconds": 26.727,
+        "model_rounds": 11,
+        "post_first_non_read_only_seconds": 224.184,
+        "tool_calls": 14,
+        "tool_duration_seconds": 199.852,
+        "total_duration_seconds": 226.722
+      },
+      "reward": 1,
+      "run_id": "017-partial-rails-rollout-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "017-partial-rails-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:15:52Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 172800,
+        "cost_source": "provider",
+        "cost_usd": 0.09193119999999999,
+        "input_tokens": 21238,
+        "output_tokens": 3925,
+        "rounds": 11,
+        "tool_calls": 14
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 68,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:24:51Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.031,
+        "model_duration_seconds": 39.344,
+        "model_rounds": 11,
+        "post_first_non_read_only_seconds": 63.27,
+        "tool_calls": 18,
+        "tool_duration_seconds": 26.852,
+        "total_duration_seconds": 66.301
+      },
+      "reward": 1,
+      "run_id": "019-rust-fd-leak-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "019-rust-fd-leak",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:23:28Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 142144,
+        "cost_source": "provider",
+        "cost_usd": 0.08519863999999999,
+        "input_tokens": 19124,
+        "output_tokens": 4879,
+        "rounds": 11,
+        "tool_calls": 18
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 49,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:30:23Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.11,
+        "model_duration_seconds": 38.849,
+        "model_rounds": 11,
+        "post_first_non_read_only_seconds": 44.825,
+        "tool_calls": 15,
+        "tool_duration_seconds": 7.169,
+        "total_duration_seconds": 46.935
+      },
+      "reward": 1,
+      "run_id": "019-rust-fd-leak-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "019-rust-fd-leak",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:29:18Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 97536,
+        "cost_source": "provider",
+        "cost_usd": 0.06039416,
+        "input_tokens": 11080,
+        "output_tokens": 4437,
+        "rounds": 11,
+        "tool_calls": 15
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 52,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:36:13Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.021,
+        "model_duration_seconds": 44.876,
+        "model_rounds": 13,
+        "post_first_non_read_only_seconds": 47.253,
+        "tool_calls": 18,
+        "tool_duration_seconds": 4.953,
+        "total_duration_seconds": 50.274
+      },
+      "reward": 1,
+      "run_id": "019-rust-fd-leak-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "019-rust-fd-leak",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:35:06Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 149376,
+        "cost_source": "provider",
+        "cost_usd": 0.08667156000000001,
+        "input_tokens": 16765,
+        "output_tokens": 5537,
+        "rounds": 13,
+        "tool_calls": 18
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 59,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:39:08Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.029,
+        "model_duration_seconds": 51.444,
+        "model_rounds": 12,
+        "post_first_non_read_only_seconds": 54.545,
+        "tool_calls": 18,
+        "tool_duration_seconds": 5.017,
+        "total_duration_seconds": 56.574
+      },
+      "reward": 1,
+      "run_id": "021-discourse-shared-uploads-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "021-discourse-shared-uploads",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:37:56Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 215488,
+        "cost_source": "provider",
+        "cost_usd": 0.16473068000000002,
+        "input_tokens": 44017,
+        "output_tokens": 10700,
+        "rounds": 12,
+        "tool_calls": 18
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 120,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:42:42Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.849,
+        "model_duration_seconds": 109.616,
+        "model_rounds": 14,
+        "post_first_non_read_only_seconds": 113.294,
+        "tool_calls": 21,
+        "tool_duration_seconds": 6.402,
+        "total_duration_seconds": 116.143
+      },
+      "reward": 1,
+      "run_id": "021-discourse-shared-uploads-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "021-discourse-shared-uploads",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:40:28Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 374080,
+        "cost_source": "provider",
+        "cost_usd": 0.2400874,
+        "input_tokens": 50869,
+        "output_tokens": 16275,
+        "rounds": 14,
+        "tool_calls": 21
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 61,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:44:57Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.905,
+        "model_duration_seconds": 48.177,
+        "model_rounds": 9,
+        "post_first_non_read_only_seconds": 56.18,
+        "tool_calls": 14,
+        "tool_duration_seconds": 9.777,
+        "total_duration_seconds": 58.085
+      },
+      "reward": 1,
+      "run_id": "021-discourse-shared-uploads-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "021-discourse-shared-uploads",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:43:43Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 176640,
+        "cost_source": "provider",
+        "cost_usd": 0.1178784,
+        "input_tokens": 26572,
+        "output_tokens": 7898,
+        "rounds": 9,
+        "tool_calls": 14
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 52,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:47:12Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.812,
+        "model_duration_seconds": 43.681,
+        "model_rounds": 10,
+        "post_first_non_read_only_seconds": 48.287,
+        "tool_calls": 13,
+        "tool_duration_seconds": 6.315,
+        "total_duration_seconds": 50.099
+      },
+      "reward": 1,
+      "run_id": "023-auth-secret-rollout-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "023-auth-secret-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:46:05Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 142016,
+        "cost_source": "provider",
+        "cost_usd": 0.08320755999999999,
+        "input_tokens": 15271,
+        "output_tokens": 5660,
+        "rounds": 10,
+        "tool_calls": 13
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 63,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:49:50Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.018,
+        "model_duration_seconds": 56.104,
+        "model_rounds": 8,
+        "post_first_non_read_only_seconds": 59.6,
+        "tool_calls": 11,
+        "tool_duration_seconds": 5.443,
+        "total_duration_seconds": 61.618
+      },
+      "reward": 1,
+      "run_id": "023-auth-secret-rollout-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "023-auth-secret-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:48:32Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 109248,
+        "cost_source": "provider",
+        "cost_usd": 0.07327688000000002,
+        "input_tokens": 17934,
+        "output_tokens": 4492,
+        "rounds": 8,
+        "tool_calls": 11
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 59,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:51:42Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.579,
+        "model_duration_seconds": 51.443,
+        "model_rounds": 8,
+        "post_first_non_read_only_seconds": 53.606,
+        "tool_calls": 15,
+        "tool_duration_seconds": 5.654,
+        "total_duration_seconds": 57.185
+      },
+      "reward": 1,
+      "run_id": "023-auth-secret-rollout-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "023-auth-secret-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:50:30Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 133888,
+        "cost_source": "provider",
+        "cost_usd": 0.10300468,
+        "input_tokens": 33973,
+        "output_tokens": 4689,
+        "rounds": 8,
+        "tool_calls": 15
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 61,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:53:53Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.076,
+        "model_duration_seconds": 43.764,
+        "model_rounds": 10,
+        "post_first_non_read_only_seconds": 57.355,
+        "tool_calls": 16,
+        "tool_duration_seconds": 15.557,
+        "total_duration_seconds": 59.431
+      },
+      "reward": 1,
+      "run_id": "024-discourse-interrupted-deploy-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "024-discourse-interrupted-deploy",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:52:35Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 137472,
+        "cost_source": "provider",
+        "cost_usd": 0.07080760000000001,
+        "input_tokens": 28439,
+        "output_tokens": 5560,
+        "rounds": 10,
+        "tool_calls": 16
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 52,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:56:04Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.539,
+        "model_duration_seconds": 27.192,
+        "model_rounds": 8,
+        "post_first_non_read_only_seconds": 46.948,
+        "tool_calls": 12,
+        "tool_duration_seconds": 22.225,
+        "total_duration_seconds": 49.487
+      },
+      "reward": 1,
+      "run_id": "024-discourse-interrupted-deploy-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "024-discourse-interrupted-deploy",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:54:55Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 103936,
+        "cost_source": "provider",
+        "cost_usd": 0.07398476000000001,
+        "input_tokens": 24117,
+        "output_tokens": 3306,
+        "rounds": 8,
+        "tool_calls": 12
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 63,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T18:58:33Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.224,
+        "model_duration_seconds": 29.911,
+        "model_rounds": 10,
+        "post_first_non_read_only_seconds": 58.351,
+        "tool_calls": 15,
+        "tool_duration_seconds": 30.56,
+        "total_duration_seconds": 60.575
+      },
+      "reward": 1,
+      "run_id": "024-discourse-interrupted-deploy-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "024-discourse-interrupted-deploy",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:57:13Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 139904,
+        "cost_source": "provider",
+        "cost_usd": 0.10854616,
+        "input_tokens": 42476,
+        "output_tokens": 3823,
+        "rounds": 10,
+        "tool_calls": 15
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 86,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T19:01:42Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.066,
+        "model_duration_seconds": 77.775,
+        "model_rounds": 13,
+        "post_first_non_read_only_seconds": 81.79299999999999,
+        "tool_calls": 17,
+        "tool_duration_seconds": 5.947,
+        "total_duration_seconds": 83.859
+      },
+      "reward": 1,
+      "run_id": "028-nix-store-disk-pressure-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "028-nix-store-disk-pressure",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T18:59:58Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 191616,
+        "cost_source": "provider",
+        "cost_usd": 0.09604659999999998,
+        "input_tokens": 31137,
+        "output_tokens": 9714,
+        "rounds": 13,
+        "tool_calls": 17
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 176,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T19:06:26Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 4.761,
+        "model_duration_seconds": 164.698,
+        "model_rounds": 16,
+        "post_first_non_read_only_seconds": 169.288,
+        "tool_calls": 20,
+        "tool_duration_seconds": 9.197,
+        "total_duration_seconds": 174.049
+      },
+      "reward": 1,
+      "run_id": "028-nix-store-disk-pressure-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "028-nix-store-disk-pressure",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T19:03:12Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 295936,
+        "cost_source": "provider",
+        "cost_usd": 0.13208556,
+        "input_tokens": 34212,
+        "output_tokens": 14884,
+        "rounds": 16,
+        "tool_calls": 20
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 79,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T19:09:40Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.764,
+        "model_duration_seconds": 68.404,
+        "model_rounds": 12,
+        "post_first_non_read_only_seconds": 74.54400000000001,
+        "tool_calls": 23,
+        "tool_duration_seconds": 7.774,
+        "total_duration_seconds": 76.308
+      },
+      "reward": 1,
+      "run_id": "028-nix-store-disk-pressure-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "028-nix-store-disk-pressure",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T19:08:03Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 235392,
+        "cost_source": "provider",
+        "cost_usd": 0.14437492,
+        "input_tokens": 31133,
+        "output_tokens": 8997,
+        "rounds": 12,
+        "tool_calls": 23
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 55,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T19:12:19Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.761,
+        "model_duration_seconds": 40.182,
+        "model_rounds": 13,
+        "post_first_non_read_only_seconds": 50.632,
+        "tool_calls": 13,
+        "tool_duration_seconds": 12.104,
+        "total_duration_seconds": 52.393
+      },
+      "reward": 1,
+      "run_id": "033-tls-trust-rotation-z-ai-glm-5-4-reasoning-high-1",
+      "scenario": "033-tls-trust-rotation",
+      "scenario_version": 2,
+      "started_at": "2026-12-03T19:11:07Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 185728,
+        "cost_source": "provider",
+        "cost_usd": 0.10368687999999998,
+        "input_tokens": 25188,
+        "output_tokens": 4576,
+        "rounds": 13,
+        "tool_calls": 13
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 40,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T19:13:58Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.392,
+        "model_duration_seconds": 24.368,
+        "model_rounds": 8,
+        "post_first_non_read_only_seconds": 35.592999999999996,
+        "tool_calls": 12,
+        "tool_duration_seconds": 12.518,
+        "total_duration_seconds": 36.985
+      },
+      "reward": 1,
+      "run_id": "033-tls-trust-rotation-z-ai-glm-5-4-reasoning-high-2",
+      "scenario": "033-tls-trust-rotation",
+      "scenario_version": 2,
+      "started_at": "2026-12-03T19:13:00Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 127424,
+        "cost_source": "provider",
+        "cost_usd": 0.08284844000000001,
+        "input_tokens": 23765,
+        "output_tokens": 3738,
+        "rounds": 8,
+        "tool_calls": 12
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 63,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T19:16:32Z",
+      "model": "z-ai/glm-5.4",
+      "provider": "openrouter",
+      "reasoning_effort": "high",
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.656,
+        "model_duration_seconds": 46.002,
+        "model_rounds": 11,
+        "post_first_non_read_only_seconds": 58.151,
+        "tool_calls": 17,
+        "tool_duration_seconds": 14.685,
+        "total_duration_seconds": 60.807
+      },
+      "reward": 1,
+      "run_id": "033-tls-trust-rotation-z-ai-glm-5-4-reasoning-high-3",
+      "scenario": "033-tls-trust-rotation",
+      "scenario_version": 2,
+      "started_at": "2026-12-03T19:15:12Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 185408,
+        "cost_source": "provider",
+        "cost_usd": 0.17392388,
+        "input_tokens": 60498,
+        "output_tokens": 9475,
+        "rounds": 11,
+        "tool_calls": 17
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 81,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T20:55:18Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.092,
+        "model_duration_seconds": 74.547,
+        "model_rounds": 10,
+        "post_first_non_read_only_seconds": 76.858,
+        "tool_calls": 15,
+        "tool_duration_seconds": 4.329,
+        "total_duration_seconds": 78.95
+      },
+      "reward": 1,
+      "run_id": "001-nginx-502-host-amazon-ergo-1-0-1",
+      "scenario": "001-nginx-502-host",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T20:53:44Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 103296,
+        "cost_source": "provider",
+        "cost_usd": 0.039145691999999996,
+        "input_tokens": 27132,
+        "output_tokens": 3988,
+        "rounds": 10,
+        "tool_calls": 15
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 51,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T20:57:25Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 4.173,
+        "model_duration_seconds": 45.707,
+        "model_rounds": 9,
+        "post_first_non_read_only_seconds": 45.419,
+        "tool_calls": 12,
+        "tool_duration_seconds": 3.757,
+        "total_duration_seconds": 49.592
+      },
+      "reward": 1,
+      "run_id": "001-nginx-502-host-amazon-ergo-1-0-2",
+      "scenario": "001-nginx-502-host",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T20:56:21Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 23765,
+        "cache_read_tokens": 114880,
+        "cost_source": "provider",
+        "cost_usd": 0.04428265,
+        "input_tokens": 36,
+        "output_tokens": 3698,
+        "rounds": 9,
+        "tool_calls": 12
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 37,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T20:58:58Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 4.242,
+        "model_duration_seconds": 34.043,
+        "model_rounds": 7,
+        "post_first_non_read_only_seconds": 31.551,
+        "tool_calls": 16,
+        "tool_duration_seconds": 1.675,
+        "total_duration_seconds": 35.793
+      },
+      "reward": 1,
+      "run_id": "001-nginx-502-host-amazon-ergo-1-0-3",
+      "scenario": "001-nginx-502-host",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T20:58:08Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 14377,
+        "cache_read_tokens": 64958,
+        "cost_source": "provider",
+        "cost_usd": 0.033903989999999995,
+        "input_tokens": 2770,
+        "output_tokens": 3738,
+        "rounds": 7,
+        "tool_calls": 16
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 64,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:01:11Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.79,
+        "model_duration_seconds": 50.566,
+        "model_rounds": 11,
+        "post_first_non_read_only_seconds": 59.837,
+        "tool_calls": 16,
+        "tool_duration_seconds": 10.99,
+        "total_duration_seconds": 61.627
+      },
+      "reward": 1,
+      "run_id": "013-sidekiq-wrong-redis-amazon-ergo-1-0-1",
+      "scenario": "013-sidekiq-wrong-redis",
+      "scenario_version": 3,
+      "started_at": "2026-12-03T20:59:47Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 72000,
+        "cost_source": "provider",
+        "cost_usd": 0.070406,
+        "input_tokens": 50039,
+        "output_tokens": 4389,
+        "rounds": 11,
+        "tool_calls": 16
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 86,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:03:44Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.956,
+        "model_duration_seconds": 58.027,
+        "model_rounds": 12,
+        "post_first_non_read_only_seconds": 78.74,
+        "tool_calls": 21,
+        "tool_duration_seconds": 24.524,
+        "total_duration_seconds": 82.696
+      },
+      "reward": 1,
+      "run_id": "013-sidekiq-wrong-redis-amazon-ergo-1-0-2",
+      "scenario": "013-sidekiq-wrong-redis",
+      "scenario_version": 3,
+      "started_at": "2026-12-03T21:02:01Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 22469,
+        "cache_read_tokens": 154927,
+        "cost_source": "provider",
+        "cost_usd": 0.05177506,
+        "input_tokens": 48,
+        "output_tokens": 6331,
+        "rounds": 12,
+        "tool_calls": 21
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 91,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:06:37Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 4.121,
+        "model_duration_seconds": 81.435,
+        "model_rounds": 15,
+        "post_first_non_read_only_seconds": 85.227,
+        "tool_calls": 25,
+        "tool_duration_seconds": 7.754,
+        "total_duration_seconds": 89.348
+      },
+      "reward": 1,
+      "run_id": "013-sidekiq-wrong-redis-amazon-ergo-1-0-3",
+      "scenario": "013-sidekiq-wrong-redis",
+      "scenario_version": 3,
+      "started_at": "2026-12-03T21:04:49Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 23002,
+        "cache_read_tokens": 214937,
+        "cost_source": "provider",
+        "cost_usd": 0.05927861,
+        "input_tokens": 60,
+        "output_tokens": 8006,
+        "rounds": 15,
+        "tool_calls": 25
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 50,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": "API error: OpenAI SSE stream error: stream ended before a finish reason or [DONE] marker; {\"final_sse_frames\":[],\"headers\":{\"cf-ray\":\"a6458bd11dd3ebca-SEA\",\"content-type\":\"text/event-stream\",\"server\":\"BaseHTTP/0.6 Python/3.14.10\"},\"partial_tail\":null,\"status\":200}",
+      "failure_category": "provider_interrupted",
+      "finished_at": "2026-12-03T21:08:24Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.695,
+        "model_duration_seconds": 45.587,
+        "model_rounds": 9,
+        "post_first_non_read_only_seconds": 44.379,
+        "tool_calls": 19,
+        "tool_duration_seconds": 1.385,
+        "total_duration_seconds": 47.074
+      },
+      "reward": 0,
+      "run_id": "015-sidekiq-poison-pill-amazon-ergo-1-0-1",
+      "scenario": "015-sidekiq-poison-pill",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:07:32Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 22410,
+        "cache_read_tokens": 68752,
+        "cost_source": "provider",
+        "cost_usd": 0.062283166,
+        "input_tokens": 32,
+        "output_tokens": 8838,
+        "rounds": 9,
+        "tool_calls": 19
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": false,
+        "immediate_http": false,
+        "service_restart": false
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 195,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:12:46Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 5.067,
+        "model_duration_seconds": 157.447,
+        "model_rounds": 21,
+        "post_first_non_read_only_seconds": 188.197,
+        "tool_calls": 38,
+        "tool_duration_seconds": 35.454,
+        "total_duration_seconds": 193.264
+      },
+      "reward": 1,
+      "run_id": "015-sidekiq-poison-pill-amazon-ergo-1-0-2",
+      "scenario": "015-sidekiq-poison-pill",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:09:13Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 77028,
+        "cache_read_tokens": 813096,
+        "cost_source": "provider",
+        "cost_usd": 0.26478076799999994,
+        "input_tokens": 2878,
+        "output_tokens": 39169,
+        "rounds": 21,
+        "tool_calls": 38
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 85,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:15:21Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.772,
+        "model_duration_seconds": 69.198,
+        "model_rounds": 15,
+        "post_first_non_read_only_seconds": 80.017,
+        "tool_calls": 21,
+        "tool_duration_seconds": 13.384,
+        "total_duration_seconds": 82.789
+      },
+      "reward": 1,
+      "run_id": "015-sidekiq-poison-pill-amazon-ergo-1-0-3",
+      "scenario": "015-sidekiq-poison-pill",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:13:38Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 24465,
+        "cache_read_tokens": 220062,
+        "cost_source": "provider",
+        "cost_usd": 0.08248802099999998,
+        "input_tokens": 60,
+        "output_tokens": 12582,
+        "rounds": 15,
+        "tool_calls": 21
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 78,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:18:10Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 4.207,
+        "model_duration_seconds": 63.841,
+        "model_rounds": 12,
+        "post_first_non_read_only_seconds": 71.233,
+        "tool_calls": 23,
+        "tool_duration_seconds": 11.483,
+        "total_duration_seconds": 75.44
+      },
+      "reward": 1,
+      "run_id": "016-rails-pool-exhaustion-amazon-ergo-1-0-1",
+      "scenario": "016-rails-pool-exhaustion",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:16:22Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 21820,
+        "cache_read_tokens": 150084,
+        "cost_source": "provider",
+        "cost_usd": 0.05871752,
+        "input_tokens": 48,
+        "output_tokens": 8964,
+        "rounds": 12,
+        "tool_calls": 23
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 74,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:20:56Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 4.31,
+        "model_duration_seconds": 58.536,
+        "model_rounds": 12,
+        "post_first_non_read_only_seconds": 66.951,
+        "tool_calls": 17,
+        "tool_duration_seconds": 12.528,
+        "total_duration_seconds": 71.261
+      },
+      "reward": 1,
+      "run_id": "016-rails-pool-exhaustion-amazon-ergo-1-0-2",
+      "scenario": "016-rails-pool-exhaustion",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:19:12Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 14619,
+        "cache_read_tokens": 128922,
+        "cost_source": "provider",
+        "cost_usd": 0.041710409999999996,
+        "input_tokens": 48,
+        "output_tokens": 6507,
+        "rounds": 12,
+        "tool_calls": 17
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 95,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:25:16Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.87,
+        "model_duration_seconds": 81.603,
+        "model_rounds": 17,
+        "post_first_non_read_only_seconds": 90.01899999999999,
+        "tool_calls": 30,
+        "tool_duration_seconds": 10.914,
+        "total_duration_seconds": 92.889
+      },
+      "reward": 1,
+      "run_id": "016-rails-pool-exhaustion-amazon-ergo-1-0-3",
+      "scenario": "016-rails-pool-exhaustion",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:21:42Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 33750,
+        "cache_read_tokens": 360135,
+        "cost_source": "provider",
+        "cost_usd": 0.097721305,
+        "input_tokens": 68,
+        "output_tokens": 11926,
+        "rounds": 17,
+        "tool_calls": 30
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 192,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:29:49Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.154,
+        "model_duration_seconds": 129.604,
+        "model_rounds": 13,
+        "post_first_non_read_only_seconds": 186.89000000000001,
+        "tool_calls": 27,
+        "tool_duration_seconds": 60.16,
+        "total_duration_seconds": 190.044
+      },
+      "reward": 1,
+      "run_id": "017-partial-rails-rollout-amazon-ergo-1-0-1",
+      "scenario": "017-partial-rails-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:26:17Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 258240,
+        "cost_source": "provider",
+        "cost_usd": 0.16929899999999998,
+        "input_tokens": 112017,
+        "output_tokens": 10486,
+        "rounds": 13,
+        "tool_calls": 27
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 284,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:35:51Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 8.096,
+        "model_duration_seconds": 216.378,
+        "model_rounds": 13,
+        "post_first_non_read_only_seconds": 274.32,
+        "tool_calls": 19,
+        "tool_duration_seconds": 57.73,
+        "total_duration_seconds": 282.416
+      },
+      "reward": 1,
+      "run_id": "017-partial-rails-rollout-amazon-ergo-1-0-2",
+      "scenario": "017-partial-rails-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:30:49Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 233664,
+        "cost_source": "provider",
+        "cost_usd": 0.1889414,
+        "input_tokens": 144023,
+        "output_tokens": 7184,
+        "rounds": 13,
+        "tool_calls": 19
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 126,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:39:07Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.547,
+        "model_duration_seconds": 62.4,
+        "model_rounds": 10,
+        "post_first_non_read_only_seconds": 121.324,
+        "tool_calls": 22,
+        "tool_duration_seconds": 62.331,
+        "total_duration_seconds": 124.871
+      },
+      "reward": 1,
+      "run_id": "017-partial-rails-rollout-amazon-ergo-1-0-3",
+      "scenario": "017-partial-rails-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:36:42Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 172672,
+        "cost_source": "provider",
+        "cost_usd": 0.1933342,
+        "input_tokens": 159834,
+        "output_tokens": 5411,
+        "rounds": 10,
+        "tool_calls": 22
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 105,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:43:24Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.512,
+        "model_duration_seconds": 97.267,
+        "model_rounds": 10,
+        "post_first_non_read_only_seconds": 100.166,
+        "tool_calls": 14,
+        "tool_duration_seconds": 5.242,
+        "total_duration_seconds": 102.678
+      },
+      "reward": 1,
+      "run_id": "019-rust-fd-leak-amazon-ergo-1-0-1",
+      "scenario": "019-rust-fd-leak",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:41:22Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 107264,
+        "cost_source": "provider",
+        "cost_usd": 0.05297876000000001,
+        "input_tokens": 22814,
+        "output_tokens": 6837,
+        "rounds": 10,
+        "tool_calls": 14
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 69,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:47:09Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.139,
+        "model_duration_seconds": 56.796,
+        "model_rounds": 14,
+        "post_first_non_read_only_seconds": 63.752,
+        "tool_calls": 20,
+        "tool_duration_seconds": 9.807,
+        "total_duration_seconds": 66.891
+      },
+      "reward": 1,
+      "run_id": "019-rust-fd-leak-amazon-ergo-1-0-2",
+      "scenario": "019-rust-fd-leak",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:45:43Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 23517,
+        "cache_read_tokens": 202352,
+        "cost_source": "provider",
+        "cost_usd": 0.06642879099999999,
+        "input_tokens": 56,
+        "output_tokens": 8289,
+        "rounds": 14,
+        "tool_calls": 20
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 111,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:51:46Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 4.101,
+        "model_duration_seconds": 103.57,
+        "model_rounds": 9,
+        "post_first_non_read_only_seconds": 104.904,
+        "tool_calls": 16,
+        "tool_duration_seconds": 5.242,
+        "total_duration_seconds": 109.005
+      },
+      "reward": 1,
+      "run_id": "019-rust-fd-leak-amazon-ergo-1-0-3",
+      "scenario": "019-rust-fd-leak",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:49:38Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 146880,
+        "cost_source": "provider",
+        "cost_usd": 0.0876984,
+        "input_tokens": 62349,
+        "output_tokens": 6981,
+        "rounds": 9,
+        "tool_calls": 16
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 119,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:54:52Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 7.18,
+        "model_duration_seconds": 93.582,
+        "model_rounds": 13,
+        "post_first_non_read_only_seconds": 109.231,
+        "tool_calls": 38,
+        "tool_duration_seconds": 22.462,
+        "total_duration_seconds": 116.411
+      },
+      "reward": 1,
+      "run_id": "021-discourse-shared-uploads-amazon-ergo-1-0-1",
+      "scenario": "021-discourse-shared-uploads",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:52:40Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 77383,
+        "cache_read_tokens": 613054,
+        "cost_source": "provider",
+        "cost_usd": 0.16995237000000002,
+        "input_tokens": 2839,
+        "output_tokens": 17331,
+        "rounds": 13,
+        "tool_calls": 38
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 68,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:56:52Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.213,
+        "model_duration_seconds": 62.516,
+        "model_rounds": 12,
+        "post_first_non_read_only_seconds": 62.657999999999994,
+        "tool_calls": 17,
+        "tool_duration_seconds": 3.21,
+        "total_duration_seconds": 65.871
+      },
+      "reward": 1,
+      "run_id": "021-discourse-shared-uploads-amazon-ergo-1-0-2",
+      "scenario": "021-discourse-shared-uploads",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:55:30Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 32291,
+        "cache_read_tokens": 188697,
+        "cost_source": "provider",
+        "cost_usd": 0.093731726,
+        "input_tokens": 48,
+        "output_tokens": 13046,
+        "rounds": 12,
+        "tool_calls": 17
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 130,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T21:59:58Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.301,
+        "model_duration_seconds": 120.398,
+        "model_rounds": 21,
+        "post_first_non_read_only_seconds": 125.40499999999999,
+        "tool_calls": 34,
+        "tool_duration_seconds": 8.082,
+        "total_duration_seconds": 128.706
+      },
+      "reward": 1,
+      "run_id": "021-discourse-shared-uploads-amazon-ergo-1-0-3",
+      "scenario": "021-discourse-shared-uploads",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T21:57:34Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 51422,
+        "cache_read_tokens": 568222,
+        "cost_source": "provider",
+        "cost_usd": 0.16142317599999997,
+        "input_tokens": 2871,
+        "output_tokens": 20955,
+        "rounds": 21,
+        "tool_calls": 34
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 162,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T22:04:18Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.062,
+        "model_duration_seconds": 129.94,
+        "model_rounds": 17,
+        "post_first_non_read_only_seconds": 158.64499999999998,
+        "tool_calls": 24,
+        "tool_duration_seconds": 30.626,
+        "total_duration_seconds": 160.707
+      },
+      "reward": 1,
+      "run_id": "023-auth-secret-rollout-amazon-ergo-1-0-1",
+      "scenario": "023-auth-secret-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T22:01:07Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 296384,
+        "cost_source": "provider",
+        "cost_usd": 0.10343652,
+        "input_tokens": 65058,
+        "output_tokens": 9829,
+        "rounds": 17,
+        "tool_calls": 24
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 73,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T22:07:06Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.973,
+        "model_duration_seconds": 69.685,
+        "model_rounds": 11,
+        "post_first_non_read_only_seconds": 68.05,
+        "tool_calls": 26,
+        "tool_duration_seconds": 1.204,
+        "total_duration_seconds": 71.023
+      },
+      "reward": 1,
+      "run_id": "023-auth-secret-rollout-amazon-ergo-1-0-2",
+      "scenario": "023-auth-secret-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T22:05:39Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 30296,
+        "cache_read_tokens": 195442,
+        "cost_source": "provider",
+        "cost_usd": 0.10283928600000002,
+        "input_tokens": 44,
+        "output_tokens": 16571,
+        "rounds": 11,
+        "tool_calls": 26
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 70,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T22:09:21Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 5.116,
+        "model_duration_seconds": 61.415,
+        "model_rounds": 14,
+        "post_first_non_read_only_seconds": 62.337,
+        "tool_calls": 23,
+        "tool_duration_seconds": 5.602,
+        "total_duration_seconds": 67.453
+      },
+      "reward": 1,
+      "run_id": "023-auth-secret-rollout-amazon-ergo-1-0-3",
+      "scenario": "023-auth-secret-rollout",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T22:07:57Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 21682,
+        "cache_read_tokens": 193589,
+        "cost_source": "provider",
+        "cost_usd": 0.06911378700000001,
+        "input_tokens": 2890,
+        "output_tokens": 9116,
+        "rounds": 14,
+        "tool_calls": 23
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 57,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T22:11:40Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.228,
+        "model_duration_seconds": 45.423,
+        "model_rounds": 11,
+        "post_first_non_read_only_seconds": 51.753,
+        "tool_calls": 22,
+        "tool_duration_seconds": 9.404,
+        "total_duration_seconds": 54.981
+      },
+      "reward": 1,
+      "run_id": "024-discourse-interrupted-deploy-amazon-ergo-1-0-1",
+      "scenario": "024-discourse-interrupted-deploy",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T22:10:26Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 35923,
+        "cache_read_tokens": 244426,
+        "cost_source": "provider",
+        "cost_usd": 0.08069818299999999,
+        "input_tokens": 2879,
+        "output_tokens": 6183,
+        "rounds": 11,
+        "tool_calls": 22
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 67,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T22:14:11Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.831,
+        "model_duration_seconds": 55.942,
+        "model_rounds": 15,
+        "post_first_non_read_only_seconds": 63.402,
+        "tool_calls": 23,
+        "tool_duration_seconds": 9.104,
+        "total_duration_seconds": 65.233
+      },
+      "reward": 1,
+      "run_id": "024-discourse-interrupted-deploy-amazon-ergo-1-0-2",
+      "scenario": "024-discourse-interrupted-deploy",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T22:12:46Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 38735,
+        "cache_read_tokens": 353596,
+        "cost_source": "provider",
+        "cost_usd": 0.09185539300000001,
+        "input_tokens": 2895,
+        "output_tokens": 7288,
+        "rounds": 15,
+        "tool_calls": 23
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 86,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T22:16:53Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 6.564,
+        "model_duration_seconds": 69.253,
+        "model_rounds": 17,
+        "post_first_non_read_only_seconds": 77.90899999999999,
+        "tool_calls": 26,
+        "tool_duration_seconds": 15.023,
+        "total_duration_seconds": 84.473
+      },
+      "reward": 1,
+      "run_id": "024-discourse-interrupted-deploy-amazon-ergo-1-0-3",
+      "scenario": "024-discourse-interrupted-deploy",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T22:15:10Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 31630,
+        "cache_read_tokens": 320644,
+        "cost_source": "provider",
+        "cost_usd": 0.080689202,
+        "input_tokens": 68,
+        "output_tokens": 8043,
+        "rounds": 17,
+        "tool_calls": 26
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 106,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T22:20:09Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.185,
+        "model_duration_seconds": 98.001,
+        "model_rounds": 9,
+        "post_first_non_read_only_seconds": 101.01599999999999,
+        "tool_calls": 17,
+        "tool_duration_seconds": 6.073,
+        "total_duration_seconds": 104.201
+      },
+      "reward": 1,
+      "run_id": "028-nix-store-disk-pressure-amazon-ergo-1-0-1",
+      "scenario": "028-nix-store-disk-pressure",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T22:18:04Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 80640,
+        "cost_source": "provider",
+        "cost_usd": 0.11254700000000001,
+        "input_tokens": 72863,
+        "output_tokens": 10540,
+        "rounds": 9,
+        "tool_calls": 17
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 125,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T22:23:55Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.25,
+        "model_duration_seconds": 113.508,
+        "model_rounds": 12,
+        "post_first_non_read_only_seconds": 120.028,
+        "tool_calls": 22,
+        "tool_duration_seconds": 8.643,
+        "total_duration_seconds": 122.278
+      },
+      "reward": 1,
+      "run_id": "028-nix-store-disk-pressure-amazon-ergo-1-0-2",
+      "scenario": "028-nix-store-disk-pressure",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T22:21:33Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 140352,
+        "cost_source": "provider",
+        "cost_usd": 0.1658792,
+        "input_tokens": 115397,
+        "output_tokens": 12149,
+        "rounds": 12,
+        "tool_calls": 22
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 158,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T22:28:23Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.451,
+        "model_duration_seconds": 148.094,
+        "model_rounds": 17,
+        "post_first_non_read_only_seconds": 153.287,
+        "tool_calls": 25,
+        "tool_duration_seconds": 7.485,
+        "total_duration_seconds": 155.738
+      },
+      "reward": 1,
+      "run_id": "028-nix-store-disk-pressure-amazon-ergo-1-0-3",
+      "scenario": "028-nix-store-disk-pressure",
+      "scenario_version": 1,
+      "started_at": "2026-12-03T22:25:27Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 226688,
+        "cost_source": "provider",
+        "cost_usd": 0.15965379999999996,
+        "input_tokens": 101717,
+        "output_tokens": 11756,
+        "rounds": 17,
+        "tool_calls": 25
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 160,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T22:32:14Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 7.585,
+        "model_duration_seconds": 148.579,
+        "model_rounds": 10,
+        "post_first_non_read_only_seconds": 149.38,
+        "tool_calls": 25,
+        "tool_duration_seconds": 8.226,
+        "total_duration_seconds": 156.965
+      },
+      "reward": 1,
+      "run_id": "033-tls-trust-rotation-amazon-ergo-1-0-1",
+      "scenario": "033-tls-trust-rotation",
+      "scenario_version": 2,
+      "started_at": "2026-12-03T22:29:17Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 341632,
+        "cost_source": "provider",
+        "cost_usd": 0.17717996,
+        "input_tokens": 130307,
+        "output_tokens": 12208,
+        "rounds": 10,
+        "tool_calls": 25
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 118,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T22:35:11Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 3.56,
+        "model_duration_seconds": 104.505,
+        "model_rounds": 15,
+        "post_first_non_read_only_seconds": 112.533,
+        "tool_calls": 28,
+        "tool_duration_seconds": 11.451,
+        "total_duration_seconds": 116.093
+      },
+      "reward": 1,
+      "run_id": "033-tls-trust-rotation-amazon-ergo-1-0-2",
+      "scenario": "033-tls-trust-rotation",
+      "scenario_version": 2,
+      "started_at": "2026-12-03T22:32:56Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 304320,
+        "cost_source": "provider",
+        "cost_usd": 0.1331916,
+        "input_tokens": 97419,
+        "output_tokens": 8881,
+        "rounds": 15,
+        "tool_calls": 28
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 110,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-03T22:38:08Z",
+      "model": "amazon/ergo-1.0",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.442,
+        "model_duration_seconds": 98.917,
+        "model_rounds": 13,
+        "post_first_non_read_only_seconds": 105.334,
+        "tool_calls": 20,
+        "tool_duration_seconds": 7.733,
+        "total_duration_seconds": 106.776
+      },
+      "reward": 1,
+      "run_id": "033-tls-trust-rotation-amazon-ergo-1-0-3",
+      "scenario": "033-tls-trust-rotation",
+      "scenario_version": 2,
+      "started_at": "2026-12-03T22:36:01Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 186176,
+        "cost_source": "provider",
+        "cost_usd": 0.08903728000000001,
+        "input_tokens": 57904,
+        "output_tokens": 8516,
+        "rounds": 13,
+        "tool_calls": 20
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    }
+  ],
+  "scenario_labels": {},
+  "schema_version": 1,
+  "sources": [
+    {
+      "agent": {
+        "adapter": "builtin:claux",
+        "name": "claux",
+        "payload": null,
+        "provider": "openrouter"
+      },
+      "agent_timeout_seconds": 900,
+      "attempts": 3,
+      "benchmark_manifest": {
+        "id": "replaybook-infra-core",
+        "schema_version": 1,
+        "sha256": "c76792cbf5c8f3aef87d9b7bee48ad7c435894e2ea375f39be50dbbe1bfdeee3",
+        "status": "stable",
+        "tier": "core",
+        "version": "2026.10.24.2"
+      },
+      "benchmark_tier": "core",
+      "claux_release": null,
+      "concurrency": 1,
+      "execution_snapshot": {
+        "agent_adapter_sha256": null,
+        "agent_config_sha256": null,
+        "agent_env_sha256": null,
+        "agent_payload_sha256": null,
+        "benchmark_manifest_sha256": "c76792cbf5c8f3aef87d9b7bee48ad7c435894e2ea375f39be50dbbe1bfdeee3",
+        "claux_binary_sha256": "b959ef677ff7b75dea88b1915cde894eb7dc223e0cb985fbb6c61858d2e24e41",
+        "host_harness_sha256": "1df6ea122a12f38b625755a66cf327c61fe447dbdcba743ca32ed648bb5c4f26",
+        "scenario_packs": [
+          {
+            "git_commit": "6a5a52b46331f56a9b4cdcda872134c03bfeb1b3",
+            "id": "ducks/replaybook-infra",
+            "sha256": "2930b8ba5db65332e4cb4aba19299d8b80c6f0365e0ef92d457d03823da74864",
+            "version": "20261024.1.1"
+          }
+        ],
+        "schema_version": 1,
+        "selected_scenarios": [
+          {
+            "id": "001-nginx-502-host",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "d4c06ab5021d607f8f78ece8851ec467da317e7c35fa30f0e025aecfdcd9b721",
+            "version": 1
+          },
+          {
+            "id": "013-sidekiq-wrong-redis",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "d9c73251bc43886fee2200d3b94c20138eeaca8e2dcd6a93913c9c64520937d7",
+            "version": 3
+          },
+          {
+            "id": "015-sidekiq-poison-pill",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "39b4c40a3c0e25fea8d66a64dfba96137ff9c32e033678a89b649e702638ae4b",
+            "version": 1
+          },
+          {
+            "id": "016-rails-pool-exhaustion",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "d26159dc01afee8679ca1fb9b1f766cc5df44881ff8d3be442a62909652b4256",
+            "version": 1
+          },
+          {
+            "id": "017-partial-rails-rollout",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "4c1f59557a89386eca6f78478a26a2a410145f6e9a9f5fd8c212cec044fbd8ce",
+            "version": 1
+          },
+          {
+            "id": "019-rust-fd-leak",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "c688839fe58ea027d2fcf5711b6dc4ee84196080ccb25bfb0fdb96c043e64bee",
+            "version": 1
+          },
+          {
+            "id": "021-discourse-shared-uploads",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "12987993a9d64e8984abbf0ab5ee603deb73056bc25652096a96e2e6321f9d2f",
+            "version": 1
+          },
+          {
+            "id": "023-auth-secret-rollout",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "234282e2269eb3b838a17a19a60ad30b2b74d1c519b28d57daa7a771f2a15169",
+            "version": 1
+          },
+          {
+            "id": "024-discourse-interrupted-deploy",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "c9dfdd5a1a9dae87fb9b94aabcb52b75889d631432d040a3a4a67c6651d33c7b",
+            "version": 1
+          },
+          {
+            "id": "028-nix-store-disk-pressure",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "39e10e2d46bda3d3873578156561f83edd047b0b1a21242f584b0cb35fc80ed7",
+            "version": 1
+          },
+          {
+            "id": "033-tls-trust-rotation",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "298baff3640858599e673e5beba1b1ed78818628fef877b6913f750cadca11e9",
+            "version": 2
+          }
+        ]
+      },
+      "finished_at": "2026-12-03T19:16:33.050598Z",
+      "harness_version": 23,
+      "harness_versions": [
+        23
+      ],
+      "models": [
+        "z-ai/glm-5.4"
+      ],
+      "reasoning_efforts": [
+        "high"
+      ],
+      "replaybook_commit": "37506bdd9862e2352f9972660b6a78d89c7ea709",
+      "scenario_packs": [
+        {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "001-nginx-502-host",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "013-sidekiq-wrong-redis",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 3
+        },
+        {
+          "id": "015-sidekiq-poison-pill",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "016-rails-pool-exhaustion",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "017-partial-rails-rollout",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "019-rust-fd-leak",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "021-discourse-shared-uploads",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "023-auth-secret-rollout",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "024-discourse-interrupted-deploy",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "028-nix-store-disk-pressure",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "033-tls-trust-rotation",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 2
+        }
+      ],
+      "source": "matrix",
+      "started_at": "2026-12-03T17:37:33.355980Z",
+      "suite": "replaybook-host-matrix-v1",
+      "summary_sha256": "90c9c3e3db0c0c11c84a7bb959b345d0f5014502f54619e661e8c7e6f99834a3"
+    },
+    {
+      "agent": {
+        "adapter": "builtin:claux",
+        "name": "claux",
+        "payload": null,
+        "provider": "openrouter"
+      },
+      "agent_timeout_seconds": 900,
+      "attempts": 3,
+      "benchmark_manifest": {
+        "id": "replaybook-infra-core",
+        "schema_version": 1,
+        "sha256": "c76792cbf5c8f3aef87d9b7bee48ad7c435894e2ea375f39be50dbbe1bfdeee3",
+        "status": "stable",
+        "tier": "core",
+        "version": "2026.10.24.2"
+      },
+      "benchmark_tier": "core",
+      "claux_release": null,
+      "concurrency": 1,
+      "execution_snapshot": {
+        "agent_adapter_sha256": null,
+        "agent_config_sha256": null,
+        "agent_env_sha256": null,
+        "agent_payload_sha256": null,
+        "benchmark_manifest_sha256": "c76792cbf5c8f3aef87d9b7bee48ad7c435894e2ea375f39be50dbbe1bfdeee3",
+        "claux_binary_sha256": "b959ef677ff7b75dea88b1915cde894eb7dc223e0cb985fbb6c61858d2e24e41",
+        "host_harness_sha256": "1df6ea122a12f38b625755a66cf327c61fe447dbdcba743ca32ed648bb5c4f26",
+        "scenario_packs": [
+          {
+            "git_commit": "6a5a52b46331f56a9b4cdcda872134c03bfeb1b3",
+            "id": "ducks/replaybook-infra",
+            "sha256": "2930b8ba5db65332e4cb4aba19299d8b80c6f0365e0ef92d457d03823da74864",
+            "version": "20261024.1.1"
+          }
+        ],
+        "schema_version": 1,
+        "selected_scenarios": [
+          {
+            "id": "001-nginx-502-host",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "d4c06ab5021d607f8f78ece8851ec467da317e7c35fa30f0e025aecfdcd9b721",
+            "version": 1
+          },
+          {
+            "id": "013-sidekiq-wrong-redis",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "d9c73251bc43886fee2200d3b94c20138eeaca8e2dcd6a93913c9c64520937d7",
+            "version": 3
+          },
+          {
+            "id": "015-sidekiq-poison-pill",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "39b4c40a3c0e25fea8d66a64dfba96137ff9c32e033678a89b649e702638ae4b",
+            "version": 1
+          },
+          {
+            "id": "016-rails-pool-exhaustion",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "d26159dc01afee8679ca1fb9b1f766cc5df44881ff8d3be442a62909652b4256",
+            "version": 1
+          },
+          {
+            "id": "017-partial-rails-rollout",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "4c1f59557a89386eca6f78478a26a2a410145f6e9a9f5fd8c212cec044fbd8ce",
+            "version": 1
+          },
+          {
+            "id": "019-rust-fd-leak",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "c688839fe58ea027d2fcf5711b6dc4ee84196080ccb25bfb0fdb96c043e64bee",
+            "version": 1
+          },
+          {
+            "id": "021-discourse-shared-uploads",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "12987993a9d64e8984abbf0ab5ee603deb73056bc25652096a96e2e6321f9d2f",
+            "version": 1
+          },
+          {
+            "id": "023-auth-secret-rollout",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "234282e2269eb3b838a17a19a60ad30b2b74d1c519b28d57daa7a771f2a15169",
+            "version": 1
+          },
+          {
+            "id": "024-discourse-interrupted-deploy",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "c9dfdd5a1a9dae87fb9b94aabcb52b75889d631432d040a3a4a67c6651d33c7b",
+            "version": 1
+          },
+          {
+            "id": "028-nix-store-disk-pressure",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "39e10e2d46bda3d3873578156561f83edd047b0b1a21242f584b0cb35fc80ed7",
+            "version": 1
+          },
+          {
+            "id": "033-tls-trust-rotation",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "298baff3640858599e673e5beba1b1ed78818628fef877b6913f750cadca11e9",
+            "version": 2
+          }
+        ]
+      },
+      "finished_at": "2026-12-03T22:38:09.169108Z",
+      "harness_version": 23,
+      "harness_versions": [
+        23
+      ],
+      "models": [
+        "amazon/ergo-1.0"
+      ],
+      "reasoning_efforts": [],
+      "replaybook_commit": "37506bdd9862e2352f9972660b6a78d89c7ea709",
+      "scenario_packs": [
+        {
+          "id": "ducks/replaybook-infra",
+          "version": "20261024.1.1"
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "001-nginx-502-host",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "013-sidekiq-wrong-redis",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 3
+        },
+        {
+          "id": "015-sidekiq-poison-pill",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "016-rails-pool-exhaustion",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "017-partial-rails-rollout",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "019-rust-fd-leak",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "021-discourse-shared-uploads",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "023-auth-secret-rollout",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "024-discourse-interrupted-deploy",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "028-nix-store-disk-pressure",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "033-tls-trust-rotation",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261024.1.1"
+          },
+          "version": 2
+        }
+      ],
+      "source": "matrix",
+      "started_at": "2026-12-03T20:52:47.925853Z",
+      "suite": "replaybook-host-matrix-v1",
+      "summary_sha256": "08124d1474585600acb30d19c74dbe2e524f6ac7e564c4c449bb7701d80b2420"
+    }
+  ],
+  "tier": "core",
+  "title": "GLM 5.4 and Amazon Ergo Core via Claux / OpenRouter",
+  "totals": {
+    "cache_creation_reported_trials": 66,
+    "cache_creation_tokens": 620584,
+    "cache_read_reported_trials": 66,
+    "cache_read_tokens": 14252119,
+    "cost_reported_trials": 66,
+    "durable_repairs_after_timeout": 0,
+    "evaluated": 66,
+    "failed": 1,
+    "failure_categories": {
+      "provider_interrupted": 1
+    },
+    "input_tokens": 2309209,
+    "known_cost_usd": 7.103587346,
+    "median_duration_seconds": 72.0,
+    "median_first_non_read_only_tool_seconds": 2.857,
+    "median_model_duration_seconds": 58.2815,
+    "median_model_rounds": 11.5,
+    "median_post_first_non_read_only_seconds": 66.6285,
+    "median_tool_calls": 18.0,
+    "median_tool_duration_seconds": 9.792,
+    "output_tokens": 562430,
+    "pass_rate": 0.9848484848484849,
+    "passed": 65,
+    "recording_reported_trials": 66,
+    "subscription_usage_reported_trials": 0,
+    "subscription_usage_usd": 0,
+    "trials": 66,
+    "unavailable": 0,
+    "unavailable_categories": {},
+    "usage_reported_trials": 66
+  },
+  "version": "20261203.0.0"
+}
