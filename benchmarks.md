@@ -9,20 +9,19 @@ with different scenario sets, verifier versions, agent harnesses, or attempt
 counts should not be compared as if they were one controlled experiment.
 
 <!-- replaybook:current-benchmark:start -->
-## GLM 5.4 and Amazon Ergo Core via Claux / OpenRouter
+## MiniMax M4 Core via Claux / OpenRouter
 
-GLM 5.4: 33/33 passed, 61-second median and $3.64719 provider-reported inference cost; Amazon Ergo: 32/33 passed, 91-second median and $3.45640 provider-reported inference cost.
+MiniMax M4 passed 32 of 33 frozen Core trials (97.0%), with a 115-second median agent duration and $2.08718 in provider-reported inference cost.
 
-Benchmark release: `20261203.0.0`
+Benchmark release: `20261204.0.0`
 Benchmark tier: `core`
 
 Scenario packs: `ducks/replaybook-infra@20261024.1.1`
 
 | Model | Durable repairs | Pass rate | Median | Known cost | Cost per repair |
 |---|---:|---:|---:|---:|---:|
-| GLM 5.4 (high) · openrouter | 33/33 | 100% | 1:01 | $3.6472 | $0.1105 |
-| Amazon Ergo · openrouter | 32/33 | 97% | 1:31 | $3.4564 | $0.1080 |
-| **Total** | **65/66** | **98%** | **1:12** | **$7.1036** | **$0.1093** |
+| MiniMax M4 (high) · openrouter | 32/33 | 97% | 1:55 | $2.0872 | $0.0652 |
+| **Total** | **32/33** | **97%** | **1:55** | **$2.0872** | **$0.0652** |
 
 ### Execution recording
 
@@ -30,47 +29,44 @@ Medians across trials with execution recording. Round time sums recorded model/a
 
 | Model | Recorded | Rounds | Round time | Tools | Tool time | First non-read | After non-read |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| GLM 5.4 (high) · openrouter | 33/33 | 11 | 0:45 | 15 | 0:13 | 0:02 | 0:57 |
-| Amazon Ergo · openrouter | 33/33 | 12 | 1:15 | 22 | 0:09 | 0:03 | 1:25 |
+| MiniMax M4 (high) · openrouter | 33/33 | 17 | 1:28 | 24 | 0:21 | 0:02 | 1:51 |
 
-GLM 5.4 passed all 33 trials, including immediate HTTP, service-restart and host-reboot checks.
+Thirty-two attempts passed immediate HTTP, service-restart and host-reboot checks. All 33 trials report usage and cost; no unavailable trials.
 
-Amazon Ergo passed 32 of 33 trials. The sole failure was a provider-interrupted SSE stream on Sidekiq poison-pill attempt 1, after eight completed model rounds and 19 tool calls. Attempts 2 and 3 passed. This does not establish whether the interrupted attempt would have succeeded.
+Discourse shared-uploads attempt 2 passed immediate and service-restart checks, but the controller could not reconnect after reboot. The original host_reboot_failed result remains an evaluated failure. Attempts 1 and 3 passed.
 
-All 66 trials report usage and cost; no unavailable trials.
+During the failed attempt, the agent replaced the systemd unit-directory symlink with a directory of links and added a service drop-in. Final is-enabled checks returned linked for the application, proxy and provisioning units. The reboot console reached Multi-User System without the known missing Nix-store device infrastructure signature. The retained evidence does not prove an exact causal mechanism.
 
 ### Scenario breakdown
 
-| Scenario | Version | GLM 5.4 (high) · openrouter | Amazon Ergo · openrouter |
-|---|---:|---:|---:|
-| 001-nginx-502-host | v1 | 3/3, 0:43 | 3/3, 0:51 |
-| 013-sidekiq-wrong-redis | v3 | 3/3, 0:42 | 3/3, 1:26 |
-| 015-sidekiq-poison-pill | v1 | 3/3, 2:25 | 2/3, 1:25 |
-| 016-rails-pool-exhaustion | v1 | 3/3, 1:11 | 3/3, 1:18 |
-| 017-partial-rails-rollout | v1 | 3/3, 1:03 | 3/3, 3:12 |
-| 019-rust-fd-leak | v1 | 3/3, 0:52 | 3/3, 1:45 |
-| 021-discourse-shared-uploads | v1 | 3/3, 1:01 | 3/3, 1:59 |
-| 023-auth-secret-rollout | v1 | 3/3, 0:59 | 3/3, 1:13 |
-| 024-discourse-interrupted-deploy | v1 | 3/3, 1:01 | 3/3, 1:07 |
-| 028-nix-store-disk-pressure | v1 | 3/3, 1:26 | 3/3, 2:05 |
-| 033-tls-trust-rotation | v2 | 3/3, 0:55 | 3/3, 1:58 |
+| Scenario | Version | MiniMax M4 (high) · openrouter |
+|---|---:|---:|
+| 001-nginx-502-host | v1 | 3/3, 1:20 |
+| 013-sidekiq-wrong-redis | v3 | 3/3, 1:39 |
+| 015-sidekiq-poison-pill | v1 | 3/3, 2:45 |
+| 016-rails-pool-exhaustion | v1 | 3/3, 1:55 |
+| 017-partial-rails-rollout | v1 | 3/3, 1:44 |
+| 019-rust-fd-leak | v1 | 3/3, 3:20 |
+| 021-discourse-shared-uploads | v1 | 2/3, 4:18 |
+| 023-auth-secret-rollout | v1 | 3/3, 1:39 |
+| 024-discourse-interrupted-deploy | v1 | 3/3, 2:06 |
+| 028-nix-store-disk-pressure | v1 | 3/3, 3:14 |
+| 033-tls-trust-rotation | v2 | 3/3, 1:46 |
 
 ### Failure categories
 
-- `provider_interrupted`: 1
+- `host_reboot_failed`: 1
 
 ### Source matrices
 
-- `matrix`: z-ai/glm-5.4; Replaybook `37506bdd`; reasoning high
-- `matrix`: amazon/ergo-1.0; Replaybook `37506bdd`
+- `matrix`: minimax/minimax-m4; Replaybook `37506bdd`; reasoning high
 
 ### Run notes
 
 - Eleven frozen Core scenarios, three attempts each, 900-second deadline and one concurrent VM. Core manifest 2026.10.24.2; host harness 23.
-- Audited all 66 raw results against transcripts, per-round provider costs, deadline classifications, lifecycle verifier logs and immutable execution snapshot hashes. No scoring corrections or reruns. Smoke trials are excluded. Public audit records contain evidence hashes and normalized metrics, without transcripts or local paths.
-- GLM 5.4 used high reasoning; Amazon Ergo used default reasoning. Both used the same frozen Claux binary and host harness.
-- This measures end-to-end repair reliability through Claux/OpenRouter. Provider interruptions after meaningful inference remain evaluated failures and are identified separately from repair failures.
-- Costs are provider-reported inference accounting, exclude local compute and are not an invoice. Three attempts per scenario are a small sample.
+- Audited all 33 raw results against transcripts, per-round provider costs, deadline classifications, lifecycle verifier logs and immutable execution snapshot hashes. The failed reboot was also reviewed against its retained console log and tool trace. No scoring corrections or reruns. Smoke trials are excluded.
+- Exact minimax/minimax-m4 route through Claux/OpenRouter with high reasoning. The frozen agent binary and host harness match the published GLM 5.4 and Amazon Ergo runs.
+- Public audit records contain normalized metrics and evidence hashes, without private transcripts, local paths or VM logs. Costs exclude local compute and are not an invoice; three attempts per scenario are a small sample.
 
 <!-- replaybook:current-benchmark:end -->
 

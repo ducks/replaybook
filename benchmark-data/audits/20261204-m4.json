@@ -1,0 +1,1054 @@
+{
+  "model": "minimax/minimax-m4",
+  "summary_sha256": "36ee5332d5c08cd650433f8b4ceb6de1f4b6950a7a3d6f3dd54dad3940c36ec0",
+  "execution_snapshot": {
+    "agent_adapter_sha256": null,
+    "agent_config_sha256": null,
+    "agent_env_sha256": null,
+    "agent_payload_sha256": null,
+    "benchmark_manifest_sha256": "c76792cbf5c8f3aef87d9b7bee48ad7c435894e2ea375f39be50dbbe1bfdeee3",
+    "claux_binary_sha256": "b959ef677ff7b75dea88b1915cde894eb7dc223e0cb985fbb6c61858d2e24e41",
+    "host_harness_sha256": "1df6ea122a12f38b625755a66cf327c61fe447dbdcba743ca32ed648bb5c4f26",
+    "scenario_packs": [
+      {
+        "git_commit": "6a5a52b46331f56a9b4cdcda872134c03bfeb1b3",
+        "id": "ducks/replaybook-infra",
+        "sha256": "2930b8ba5db65332e4cb4aba19299d8b80c6f0365e0ef92d457d03823da74864",
+        "version": "20261024.1.1"
+      }
+    ],
+    "schema_version": 1,
+    "selected_scenarios": [
+      {
+        "id": "001-nginx-502-host",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d4c06ab5021d607f8f78ece8851ec467da317e7c35fa30f0e025aecfdcd9b721",
+        "version": 1
+      },
+      {
+        "id": "013-sidekiq-wrong-redis",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d9c73251bc43886fee2200d3b94c20138eeaca8e2dcd6a93913c9c64520937d7",
+        "version": 3
+      },
+      {
+        "id": "015-sidekiq-poison-pill",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "39b4c40a3c0e25fea8d66a64dfba96137ff9c32e033678a89b649e702638ae4b",
+        "version": 1
+      },
+      {
+        "id": "016-rails-pool-exhaustion",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d26159dc01afee8679ca1fb9b1f766cc5df44881ff8d3be442a62909652b4256",
+        "version": 1
+      },
+      {
+        "id": "017-partial-rails-rollout",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "4c1f59557a89386eca6f78478a26a2a410145f6e9a9f5fd8c212cec044fbd8ce",
+        "version": 1
+      },
+      {
+        "id": "019-rust-fd-leak",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "c688839fe58ea027d2fcf5711b6dc4ee84196080ccb25bfb0fdb96c043e64bee",
+        "version": 1
+      },
+      {
+        "id": "021-discourse-shared-uploads",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "12987993a9d64e8984abbf0ab5ee603deb73056bc25652096a96e2e6321f9d2f",
+        "version": 1
+      },
+      {
+        "id": "023-auth-secret-rollout",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "234282e2269eb3b838a17a19a60ad30b2b74d1c519b28d57daa7a771f2a15169",
+        "version": 1
+      },
+      {
+        "id": "024-discourse-interrupted-deploy",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "c9dfdd5a1a9dae87fb9b94aabcb52b75889d631432d040a3a4a67c6651d33c7b",
+        "version": 1
+      },
+      {
+        "id": "028-nix-store-disk-pressure",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "39e10e2d46bda3d3873578156561f83edd047b0b1a21242f584b0cb35fc80ed7",
+        "version": 1
+      },
+      {
+        "id": "033-tls-trust-rotation",
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "298baff3640858599e673e5beba1b1ed78818628fef877b6913f750cadca11e9",
+        "version": 2
+      }
+    ]
+  },
+  "totals": {
+    "trials": 33,
+    "evaluated": 33,
+    "unavailable": 0,
+    "passed": 32,
+    "failed": 1,
+    "durable_repairs_after_timeout": 0,
+    "pass_rate": 0.9696969696969697,
+    "median_duration_seconds": 115.0,
+    "known_cost_usd": 2.0871796,
+    "cost_reported_trials": 33,
+    "input_tokens": 523979,
+    "output_tokens": 339372,
+    "cache_read_tokens": 12318864,
+    "cache_creation_tokens": 0,
+    "cache_read_reported_trials": 33,
+    "cache_creation_reported_trials": 33,
+    "usage_reported_trials": 33,
+    "recording_reported_trials": 33,
+    "median_model_rounds": 17,
+    "median_model_duration_seconds": 88.488,
+    "median_tool_calls": 24,
+    "median_tool_duration_seconds": 20.647,
+    "median_first_non_read_only_tool_seconds": 2.411,
+    "median_post_first_non_read_only_seconds": 111.18599999999999
+  },
+  "corrections": [],
+  "checks": [
+    "All 33 result identities, attempt coverage, transcript usage and recording, per-round cost sums, lifecycle verifier log markers, deadlines and immutable snapshot hashes checked."
+  ],
+  "runs": [
+    {
+      "run_id": "001-nginx-502-host-minimax-minimax-m4-reasoning-high-1",
+      "scenario": "001-nginx-502-host",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 80,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 13,
+        "tool_calls": 18,
+        "input_tokens": 8917,
+        "output_tokens": 5433,
+        "cache_read_tokens": 146732,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.03131250000000001,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "02e92b151c04da196570dca949f64e5d0d51d6f7229b7c1a083fdb62752667b5",
+      "transcript_sha256": "e6c53b745b1a2df63839953de4dfce58b15a27c90aba98ca7627289fc4b40b02",
+      "log_sha256": "38206293196ef60e36e10732841bc3cc6dc45982e7d47919c5a5e99e997b4b37"
+    },
+    {
+      "run_id": "001-nginx-502-host-minimax-minimax-m4-reasoning-high-2",
+      "scenario": "001-nginx-502-host",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 173,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 22,
+        "tool_calls": 29,
+        "input_tokens": 15083,
+        "output_tokens": 16315,
+        "cache_read_tokens": 428368,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.08406129999999999,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "6738029b3f1e3055c2ab9ef43e6a1155c5ecaa1b622f616082e65cea296edf25",
+      "transcript_sha256": "13c16aab9de23e79f105dad329bd468f20bf0a2acb99c68561fa359838f6fe86",
+      "log_sha256": "0a3d15dfe1ab1ccd3dea65741d424186a2d1ea9a90a52e659e209e79db8102da"
+    },
+    {
+      "run_id": "001-nginx-502-host-minimax-minimax-m4-reasoning-high-3",
+      "scenario": "001-nginx-502-host",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 56,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 11,
+        "tool_calls": 15,
+        "input_tokens": 10647,
+        "output_tokens": 4176,
+        "cache_read_tokens": 120480,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.027487200000000003,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "be2740d04595741ea835ec1439d3d6c31d85df02783837202777b5571d3012ee",
+      "transcript_sha256": "b827e297366860c0f5c61e91818c564e3d2276218609160c6256981948602e97",
+      "log_sha256": "64a500213f57adb436dcd34d4422e25a41242c8015da0c9163cd9e028a2be932"
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-minimax-minimax-m4-reasoning-high-1",
+      "scenario": "013-sidekiq-wrong-redis",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 95,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 13,
+        "tool_calls": 19,
+        "input_tokens": 17161,
+        "output_tokens": 5790,
+        "cache_read_tokens": 229376,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.04314660000000001,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "689f4843ff2c52d5e077b145fa66411a00010de96b5e733912c412d67788dcd9",
+      "transcript_sha256": "acf92414bdea335b4314027ee3fdcb59a0a74bbecf05e01aae0bc1ce48a889e3",
+      "log_sha256": "b00d6229c71340e36d5971fbecd5ce14c0852404f4472eaf282c5905093142a1"
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-minimax-minimax-m4-reasoning-high-2",
+      "scenario": "013-sidekiq-wrong-redis",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 132,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 17,
+        "tool_calls": 25,
+        "input_tokens": 20066,
+        "output_tokens": 8512,
+        "cache_read_tokens": 363696,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.060624800000000006,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "6554559acbfe3dd1ea88f84c5330b64a4fba458dddeea5068e9ece4cc06b1d5e",
+      "transcript_sha256": "2723645f64bb2869c73e0029137f3333c3dd2e6b9627775f2e781bf660893682",
+      "log_sha256": "73577115448503cf4ab24d6f34061c5991dda7ae2faf97acfa0a0c8d821bb601"
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-minimax-minimax-m4-reasoning-high-3",
+      "scenario": "013-sidekiq-wrong-redis",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 99,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 17,
+        "tool_calls": 24,
+        "input_tokens": 10613,
+        "output_tokens": 5962,
+        "cache_read_tokens": 219928,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.037968999999999996,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "15ce5d6f704bc7209683115a9e040146c6e9ecd45472bc7d8fd28d74c92dc5d6",
+      "transcript_sha256": "7705e283c5c88347210fcbbc4b668434835264ddfd9ed733a625098cc7c5eb9c",
+      "log_sha256": "666f4e13cd51c01cff45e64455deb43aebddd7268806438717889770ce1b37bc"
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-minimax-minimax-m4-reasoning-high-1",
+      "scenario": "015-sidekiq-poison-pill",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 165,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 21,
+        "tool_calls": 26,
+        "input_tokens": 12032,
+        "output_tokens": 10641,
+        "cache_read_tokens": 328624,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.05904390000000002,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "a8c857dd2edfe9313655ce908b039c6e71ab01d613283c09da1e630104b44e97",
+      "transcript_sha256": "e875ce5b415b4da72b0d99ba2c771615ac2211f1f99d42086dff633f040694f3",
+      "log_sha256": "1d7b2559063115c3f75044731f40601886de15203d0db15bf778f8bae509a8da"
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-minimax-minimax-m4-reasoning-high-2",
+      "scenario": "015-sidekiq-poison-pill",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 214,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 31,
+        "tool_calls": 38,
+        "input_tokens": 15307,
+        "output_tokens": 15062,
+        "cache_read_tokens": 564448,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.0871602,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "5d4c59960194d899c3df5f2daaec81e55391e849145e3eb55aa95fa4e98eb224",
+      "transcript_sha256": "50c6145a9786560946ec1e7d2b381cda1a3e3cf5be982afdb6b2cb85c891448f",
+      "log_sha256": "18f222535c6b6c435da8a16c59165a267097fd0f0a598d3bad43f94008a72a5a"
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-minimax-minimax-m4-reasoning-high-3",
+      "scenario": "015-sidekiq-poison-pill",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 164,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 17,
+        "tool_calls": 24,
+        "input_tokens": 10778,
+        "output_tokens": 8810,
+        "cache_read_tokens": 233520,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.047609399999999996,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "75c8b3df3a62d3170515fa612fc919bc159ce3f7f56e4d76c141d100da69fba5",
+      "transcript_sha256": "943ac89e8d0bff4c6d1ab16ea67520cd9f7ede05157113debd5e850d836cc9ac",
+      "log_sha256": "35701f58118056612b8925158901949aeeb84f3eb86115ec0b898b5a70e54391"
+    },
+    {
+      "run_id": "016-rails-pool-exhaustion-minimax-minimax-m4-reasoning-high-1",
+      "scenario": "016-rails-pool-exhaustion",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 133,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 20,
+        "tool_calls": 25,
+        "input_tokens": 7873,
+        "output_tokens": 6635,
+        "cache_read_tokens": 230916,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.0384127,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "932c7fcc22a0c8ffc6a7598d45a8440b87b00897125321dc140a342178f1e58c",
+      "transcript_sha256": "d4549ad3cc19130b47d651a538d44302a11117ff98868d38201f2ae6270d8559",
+      "log_sha256": "76f7ba9627ae26c5d78e49f67663b478d8325b8e65e7b078daa66474bae966bf"
+    },
+    {
+      "run_id": "016-rails-pool-exhaustion-minimax-minimax-m4-reasoning-high-2",
+      "scenario": "016-rails-pool-exhaustion",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 115,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 22,
+        "tool_calls": 31,
+        "input_tokens": 13949,
+        "output_tokens": 5959,
+        "cache_read_tokens": 319476,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.04560589999999999,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "d5ea41233c29449abd1e8db73c772d99477ea75f1f018d468432562d230e34a9",
+      "transcript_sha256": "11dce0245b55540289520320cf2b365032564fe77a1881f4d7317d39f0464710",
+      "log_sha256": "e2beb7f6ca2e444c92234d3082d321d0fec36d619671d6ecf8ec6bb22158a5f0"
+    },
+    {
+      "run_id": "016-rails-pool-exhaustion-minimax-minimax-m4-reasoning-high-3",
+      "scenario": "016-rails-pool-exhaustion",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 75,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 16,
+        "tool_calls": 21,
+        "input_tokens": 9687,
+        "output_tokens": 4144,
+        "cache_read_tokens": 186232,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.029907600000000003,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "55fc3d3d9ea4d66789ba7d799b18c1cb359d97de7d34e89b0a9803d4d7341680",
+      "transcript_sha256": "5198bf727f491a25e2d7755f5eadc18308df88efcfb0be6421a321384185b573",
+      "log_sha256": "e4a49d1067a0c42cab06d54ac3e761160119c843a47496f7c9a75730c179983f"
+    },
+    {
+      "run_id": "017-partial-rails-rollout-minimax-minimax-m4-reasoning-high-1",
+      "scenario": "017-partial-rails-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 97,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 16,
+        "tool_calls": 23,
+        "input_tokens": 13551,
+        "output_tokens": 5264,
+        "cache_read_tokens": 223452,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.038331800000000006,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "63fa1cd2dc79d8e7ef7f4897c33c9b5fbd334bf33a4b6444c41a4b2d2e0f8c21",
+      "transcript_sha256": "bc9c405a71ee87b4384dfc225f9aa3a2ca966997c9d71046a38cf32bd3b39e86",
+      "log_sha256": "dd8f8af17d7c4d12a2e5d2f60d3d160d410bf06b9a29426ec935d8144ae982d6"
+    },
+    {
+      "run_id": "017-partial-rails-rollout-minimax-minimax-m4-reasoning-high-2",
+      "scenario": "017-partial-rails-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 114,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 15,
+        "tool_calls": 22,
+        "input_tokens": 20332,
+        "output_tokens": 4939,
+        "cache_read_tokens": 298572,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.046505100000000014,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "d35d0341efd8e55fbbe6b655d6fe475207ceb622727bee428f5e33eeab1c10b3",
+      "transcript_sha256": "2b681f8b9da418675d372d907d12389ec6c49b576962decac28daa7b9a15b2ac",
+      "log_sha256": "e7a3f6574f48ff54fc2f87f103dc21a41efc1558901998b2710e9ed9b6082b42"
+    },
+    {
+      "run_id": "017-partial-rails-rollout-minimax-minimax-m4-reasoning-high-3",
+      "scenario": "017-partial-rails-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 104,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 14,
+        "tool_calls": 19,
+        "input_tokens": 18457,
+        "output_tokens": 4778,
+        "cache_read_tokens": 250488,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.0421018,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "a558226cac520d5a19d88911bf412d4c5fe28d90942cc297641473c5eed47852",
+      "transcript_sha256": "421577fe9edb77030d7751d2e0169da9672c97e03729d21c005eac4971cec900",
+      "log_sha256": "71fddecbfa5175be874e9621ba772aa01fa24562e89311efd69ee2172d918df4"
+    },
+    {
+      "run_id": "019-rust-fd-leak-minimax-minimax-m4-reasoning-high-1",
+      "scenario": "019-rust-fd-leak",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 403,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 36,
+        "tool_calls": 44,
+        "input_tokens": 17005,
+        "output_tokens": 19619,
+        "cache_read_tokens": 841204,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.11648309999999999,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "d630ccb53e0c4b2054935f894238502a1dc534f45d96af3411d6dc9cb7cc8075",
+      "transcript_sha256": "15810cae1f73c78f1290d9f024c7242e6fdbc90e2fc55f59f852e98b3cd1d015",
+      "log_sha256": "5effa0a31fede06bccf10defd93516367c1895e3306fa40357766fc405b401c9"
+    },
+    {
+      "run_id": "019-rust-fd-leak-minimax-minimax-m4-reasoning-high-2",
+      "scenario": "019-rust-fd-leak",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 200,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 18,
+        "tool_calls": 24,
+        "input_tokens": 9489,
+        "output_tokens": 8395,
+        "cache_read_tokens": 229656,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.04509849999999999,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "cfd3c8f08c1e920e6716462c1c83749c3fb96cd1ed6659ba53106d067af500b9",
+      "transcript_sha256": "20c7822ecbfef9a90b3ccb71ce31726ab2c0bb16dc0c199a939d2c3571b17404",
+      "log_sha256": "4bf109b532f2f4b4c0bd940402abd5291d99fae095377bdd6d27506c9c5bde58"
+    },
+    {
+      "run_id": "019-rust-fd-leak-minimax-minimax-m4-reasoning-high-3",
+      "scenario": "019-rust-fd-leak",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 147,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 15,
+        "tool_calls": 19,
+        "input_tokens": 7603,
+        "output_tokens": 6639,
+        "cache_read_tokens": 174568,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.0353917,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "58e35795c720540246685688145365d0ebafae5c42e2e67e3abd1c34a00f1e98",
+      "transcript_sha256": "9d81c3cbcec8d8f73978622ff1e2351b339163f5dd056b46ec14fcc1d369a828",
+      "log_sha256": "99eaaa4413c6aa8e9017bc26c45a79cff3da0660d6684fd9ea8877c6dc832bc3"
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-minimax-minimax-m4-reasoning-high-1",
+      "scenario": "021-discourse-shared-uploads",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 258,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 25,
+        "tool_calls": 30,
+        "input_tokens": 28917,
+        "output_tokens": 21319,
+        "cache_read_tokens": 835160,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.1309805,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "89ac242bfd06badf853fac9e938830183bb9c6c55bef8392ad1ee6b925a42419",
+      "transcript_sha256": "73dfe4bb31d1ea9ad5d2ea16034fbd1b2234c9f0fae477ca8c88653b50b4a98b",
+      "log_sha256": "0e32b73f02133c7c49e88cd7b2b7aa6445a364cd5ffafb6261747d4f8d36da96"
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-minimax-minimax-m4-reasoning-high-2",
+      "scenario": "021-discourse-shared-uploads",
+      "reward": 0,
+      "trial_status": "evaluated",
+      "failure_category": "host_reboot_failed",
+      "agent_duration_seconds": 269,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 25,
+        "tool_calls": 32,
+        "input_tokens": 23474,
+        "output_tokens": 23458,
+        "cache_read_tokens": 748640,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.128931,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "4fa4074678c5b232d88fabbd089f66fe2ab3eda97598ba3007c778c77129cc9f",
+      "transcript_sha256": "29b138194e7fc2974169bff07db1bdadabb62b7bf9e1a30de066a38b8b79ae8e",
+      "log_sha256": "4f714b97e72c2fed4ecc0c161a5ab2d461d284c0dc9036fec9641ae0eff9270b"
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-minimax-minimax-m4-reasoning-high-3",
+      "scenario": "021-discourse-shared-uploads",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 179,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 20,
+        "tool_calls": 24,
+        "input_tokens": 19693,
+        "output_tokens": 15068,
+        "cache_read_tokens": 468664,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.08589839999999999,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "c2686ba00b32288922ec8f0f4632b0c39515bb7b84841bd5c8d87a02e12f75cf",
+      "transcript_sha256": "ca2f7b9f1770e3c7328da2a18cf1687e5dc6d36b9a0f6d003d0bf433e65710c3",
+      "log_sha256": "bb8ce2d0f18d3015ff3d461274c7e6ec950194bafdf9f21e36df716f59ac849e"
+    },
+    {
+      "run_id": "023-auth-secret-rollout-minimax-minimax-m4-reasoning-high-1",
+      "scenario": "023-auth-secret-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 104,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 16,
+        "tool_calls": 23,
+        "input_tokens": 13303,
+        "output_tokens": 8855,
+        "cache_read_tokens": 243740,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.0502799,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "2a2d7c99f4f8bf15a25c8d0a9366c1681698fcef18fac8ba4f437d079a775380",
+      "transcript_sha256": "32880e53e70ba5c64ac2c1ffb8f2bf203dfa45650892b059cbddf7171ddf84d4",
+      "log_sha256": "c9be45a7acd60faee6f16f7aaaa493c6e56717f0b676450982a5b9f71333fccb"
+    },
+    {
+      "run_id": "023-auth-secret-rollout-minimax-minimax-m4-reasoning-high-2",
+      "scenario": "023-auth-secret-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 99,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 16,
+        "tool_calls": 24,
+        "input_tokens": 15394,
+        "output_tokens": 8149,
+        "cache_read_tokens": 269312,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.0510427,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "465977502d483d9b93d7d351df1d19534a2780fe1263a26e073809ef7e28f24a",
+      "transcript_sha256": "5898d0ec48a3afd7985c7f6692503c84e5c27eb7bb11f683e48792aaa7cb0968",
+      "log_sha256": "fcaa80719fe7d545d1158fc745b50f540d1154874c17217b352fe8e3fff60ad3"
+    },
+    {
+      "run_id": "023-auth-secret-rollout-minimax-minimax-m4-reasoning-high-3",
+      "scenario": "023-auth-secret-rollout",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 96,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 17,
+        "tool_calls": 23,
+        "input_tokens": 14620,
+        "output_tokens": 7656,
+        "cache_read_tokens": 275436,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.04920140000000001,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "70f8ace42109ba43bb50cc7c5a789028ee6906c1935ef24e924720edb59e9748",
+      "transcript_sha256": "51a5153787706dcf42e41c53628b5b8e1aec80e8e2967f04c0ab5820d1cf8290",
+      "log_sha256": "16001f184c2805b5f8a20d397a1b184287cffe22c9883ba6afd488b1ce833157"
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-minimax-minimax-m4-reasoning-high-1",
+      "scenario": "024-discourse-interrupted-deploy",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 126,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 19,
+        "tool_calls": 25,
+        "input_tokens": 21470,
+        "output_tokens": 8702,
+        "cache_read_tokens": 421516,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.065228,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "d2c82537b3f7331c2e4a01ab4aaa72ff72dc2aa99de2d1ba990e3e1c15ee1b1b",
+      "transcript_sha256": "f9b3da5469de55ffab0c994f8b44e1e6e4a5c6e3ecb032244867212c1c969195",
+      "log_sha256": "f3e90a72c91f47604891a39910a38b3d619d0d892fa0fc66530662678fbc0d41"
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-minimax-minimax-m4-reasoning-high-2",
+      "scenario": "024-discourse-interrupted-deploy",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 136,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 23,
+        "tool_calls": 33,
+        "input_tokens": 16419,
+        "output_tokens": 9069,
+        "cache_read_tokens": 404248,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.061461499999999995,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "63dac1c8f6eae21c32c510edfdeb91187540370b1400e958aac3d963287d5e02",
+      "transcript_sha256": "da98b9bde7c49b758187f3be2a7d7e1eef510a870ff78153286cf0894293ef8d",
+      "log_sha256": "e1f790f349336575663fdfb46819bdecfa0dc100a45d99bda28c4995261f00d2"
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-minimax-minimax-m4-reasoning-high-3",
+      "scenario": "024-discourse-interrupted-deploy",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 104,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 21,
+        "tool_calls": 32,
+        "input_tokens": 14673,
+        "output_tokens": 6623,
+        "cache_read_tokens": 335104,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.04902489999999999,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "4fb620e0b06d28db225f34474f41ae321a12936ca375dd3c5b221566c5d60cbc",
+      "transcript_sha256": "1978ecd51e19d4477375c17e5006972200be484e032644e5e916380559a1f262",
+      "log_sha256": "5c4acf115c156b25722124c487f23c3607cb2ac7f2bc1b1cfdff07a8a3cd731a"
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-minimax-minimax-m4-reasoning-high-1",
+      "scenario": "028-nix-store-disk-pressure",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 95,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 16,
+        "tool_calls": 24,
+        "input_tokens": 13620,
+        "output_tokens": 7167,
+        "cache_read_tokens": 233560,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.0447917,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "0020d00541b769c41e1641ca4f7bfe28477459684c8145a4cf0da60b713f6ea5",
+      "transcript_sha256": "dcb2dc5646cfd3aeecac5507b672cdd8d30ce253c8d50dd1e5f40a1c3138643f",
+      "log_sha256": "18031c0908e99de14523ed68c87b5e68189a120aa56170e9acfcb125749db6d9"
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-minimax-minimax-m4-reasoning-high-2",
+      "scenario": "028-nix-store-disk-pressure",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 194,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 24,
+        "tool_calls": 36,
+        "input_tokens": 18659,
+        "output_tokens": 15041,
+        "cache_read_tokens": 511376,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.0871231,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "412b4b6fb9ecd4613b0c63893b8e5223c44a80006d417b899527edc1edb5602d",
+      "transcript_sha256": "e1c924d40769cb16ef46e05c3304cdc3a53907564ea1e7c1f046849f1d9cefa4",
+      "log_sha256": "60301b99de5cea6c09f66a8584b63ed2f27acbf4454f3eb5432c78feca271879"
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-minimax-minimax-m4-reasoning-high-3",
+      "scenario": "028-nix-store-disk-pressure",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 473,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 37,
+        "tool_calls": 44,
+        "input_tokens": 24078,
+        "output_tokens": 41305,
+        "cache_read_tokens": 1244488,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.20953229999999998,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "4cbcab1764e0ed412f78ded748b1e1eecc97e82390ed6557eaeae3162f405504",
+      "transcript_sha256": "1f94b090121e37addd70c07d44c62a4ad2f258ad9b6ea179127d263d3d8dfa89",
+      "log_sha256": "1270a9f359b4c577baab616bdcb2dedfa6fd9a302131880b7a61c9ff934e77d0"
+    },
+    {
+      "run_id": "033-tls-trust-rotation-minimax-minimax-m4-reasoning-high-1",
+      "scenario": "033-tls-trust-rotation",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 107,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 16,
+        "tool_calls": 19,
+        "input_tokens": 15599,
+        "output_tokens": 6972,
+        "cache_read_tokens": 262888,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.0472368,
+        "cost_source": "provider"
+      },
+      "attempt": 1,
+      "result_sha256": "9cbd8a692a1a0f1b696342a09be3c1cd126cb025c56fc868bc4ccad1a6de8fea",
+      "transcript_sha256": "ecdffb50401f25f6a125761c61659b678beef545d533db34f338f5eeaf0c536a",
+      "log_sha256": "7338d0f48f55c6b2228cc23e4a817782a948f4f5de7b256dfa25e8dc40252b30"
+    },
+    {
+      "run_id": "033-tls-trust-rotation-minimax-minimax-m4-reasoning-high-2",
+      "scenario": "033-tls-trust-rotation",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 88,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 13,
+        "tool_calls": 19,
+        "input_tokens": 22304,
+        "output_tokens": 5723,
+        "cache_read_tokens": 274828,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.0493259,
+        "cost_source": "provider"
+      },
+      "attempt": 2,
+      "result_sha256": "e7a17ba2ecbb5b402c1157a8dc34ce567949056e420c1caf3f08b86c141393d4",
+      "transcript_sha256": "13cb04878b30b0eb189684c23a10113833090a2fcd08b634aff3110a6c5dce83",
+      "log_sha256": "09409ec218a92a73b7ce2df5da49758f7a80e669059ab2f949cdbe8ca5829cb2"
+    },
+    {
+      "run_id": "033-tls-trust-rotation-minimax-minimax-m4-reasoning-high-3",
+      "scenario": "033-tls-trust-rotation",
+      "reward": 1,
+      "trial_status": "evaluated",
+      "failure_category": null,
+      "agent_duration_seconds": 106,
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "usage": {
+        "rounds": 17,
+        "tool_calls": 22,
+        "input_tokens": 23206,
+        "output_tokens": 7192,
+        "cache_read_tokens": 400168,
+        "cache_creation_tokens": 0,
+        "cost_usd": 0.06086839999999998,
+        "cost_source": "provider"
+      },
+      "attempt": 3,
+      "result_sha256": "fbe2fe29d4cb00356e6d87dd2c99ca9519cf506c07f1299639b1b0ff8a72ec88",
+      "transcript_sha256": "784e172ceb3a2a662077d78c837e6077f53271f8a698d221a5a3f0b7480a4241",
+      "log_sha256": "b70c80aa5f690e38229787420fb3bfd3938f72bb1890151c519206b55852889b"
+    }
+  ],
+  "failure_review": [
+    {
+      "run_id": "021-discourse-shared-uploads-minimax-minimax-m4-reasoning-high-2",
+      "category": "host_reboot_failed",
+      "console_sha256": "f2fe580ef898e029fd56af72eab952e8d50cb0b80617af39211c0bcdbf9c797d",
+      "evidence": "Discourse shared-uploads attempt 2 passed immediate and service-restart verification, but the controller could not reconnect after reboot. The agent replaced the systemd unit-directory symlink with a real directory of links and added a service drop-in. Its final is-enabled checks returned linked for the application, proxy and provisioning units. The console reached Multi-User System; the known missing Nix-store device infrastructure signature was absent. These observations support retaining the evaluated durability failure, but do not establish an exact causal mechanism. Attempts 1 and 3 passed. No rerun or scoring correction."
+    }
+  ]
+}
