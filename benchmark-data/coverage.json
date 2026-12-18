@@ -79,7 +79,7 @@
       ]
     }
   ],
-  "generated_from": "20261218.0.0",
+  "generated_from": "20261218.0.2",
   "profiles": [
     {
       "model": "deepseek/deepseek-v4-flash-0731",
@@ -5763,7 +5763,7 @@
         },
         "agent_name": "claux",
         "agent_timeout_seconds": 900,
-        "attempts": 3,
+        "attempts": 1,
         "claux_binary_sha256": null,
         "claux_release": "v20261014.0.0",
         "harness_versions": [
@@ -5775,7 +5775,7 @@
           "version": "20261015.0.1"
         },
         "scenario_snapshot_sha256": "d4c06ab5021d607f8f78ece8851ec467da317e7c35fa30f0e025aecfdcd9b721",
-        "tier": "core"
+        "tier": "smoke"
       },
       "cells": [
         {
@@ -5864,7 +5864,7 @@
         }
       ],
       "evidence_url": "benchmark-scenario.html?scenario=001-nginx-502-host",
-      "release": "20261218.0.0",
+      "release": "20261218.0.1",
       "scenario": "001-nginx-502-host",
       "scenario_label": "001-nginx-502-host",
       "scenario_version": 1
@@ -7191,7 +7191,7 @@
         },
         "agent_name": "claux",
         "agent_timeout_seconds": 900,
-        "attempts": 3,
+        "attempts": 1,
         "claux_binary_sha256": null,
         "claux_release": "v20261014.0.0",
         "harness_versions": [
@@ -7203,7 +7203,7 @@
           "version": "20261015.0.1"
         },
         "scenario_snapshot_sha256": "c9dfdd5a1a9dae87fb9b94aabcb52b75889d631432d040a3a4a67c6651d33c7b",
-        "tier": "core"
+        "tier": "smoke"
       },
       "cells": [
         {
@@ -7292,7 +7292,7 @@
         }
       ],
       "evidence_url": "benchmark-scenario.html?scenario=024-discourse-interrupted-deploy",
-      "release": "20261218.0.0",
+      "release": "20261218.0.1",
       "scenario": "024-discourse-interrupted-deploy",
       "scenario_label": "024-discourse-interrupted-deploy",
       "scenario_version": 1
@@ -7775,7 +7775,7 @@
         },
         "agent_name": "claux",
         "agent_timeout_seconds": 900,
-        "attempts": 3,
+        "attempts": 1,
         "claux_binary_sha256": null,
         "claux_release": "v20261014.0.0",
         "harness_versions": [
@@ -7787,7 +7787,7 @@
           "version": "20261015.0.1"
         },
         "scenario_snapshot_sha256": "39e10e2d46bda3d3873578156561f83edd047b0b1a21242f584b0cb35fc80ed7",
-        "tier": "core"
+        "tier": "smoke"
       },
       "cells": [
         {
@@ -7876,7 +7876,7 @@
         }
       ],
       "evidence_url": "benchmark-scenario.html?scenario=028-nix-store-disk-pressure",
-      "release": "20261218.0.0",
+      "release": "20261218.0.1",
       "scenario": "028-nix-store-disk-pressure",
       "scenario_label": "028-nix-store-disk-pressure",
       "scenario_version": 1
@@ -8362,21 +8362,21 @@
         "agent_adapter": "builtin:claux",
         "agent_adapter_sha256": null,
         "agent_harness": {
-          "billing": "provider-reported",
+          "billing": "api",
           "id": "claux",
           "label": "Claux",
           "provider": "OpenRouter",
-          "version": "custom build b959ef677ff7"
+          "version": "v20261014.0.0"
         },
         "agent_name": "claux",
         "agent_timeout_seconds": 900,
         "attempts": 3,
-        "claux_binary_sha256": "b959ef677ff7b75dea88b1915cde894eb7dc223e0cb985fbb6c61858d2e24e41",
-        "claux_release": null,
+        "claux_binary_sha256": null,
+        "claux_release": "v20261014.0.0",
         "harness_versions": [
           23
         ],
-        "host_harness_sha256": "c4f52ca5bdc9c09822e7a255a435d1c436199b6f0e3bcb4f20701569b230d63e",
+        "host_harness_sha256": "2c789c8e246766fc628e55981c01f7fce10716b20f98f60b5b0bfbaedd1c9bb1",
         "scenario_pack": {
           "id": "ducks/replaybook-infra",
           "version": "20261028.0.0"
@@ -8471,7 +8471,7 @@
         }
       ],
       "evidence_url": "benchmark-scenario.html?scenario=034-checkout-dependency-rollout",
-      "release": "20261029.0.0",
+      "release": "20261218.0.2",
       "scenario": "034-checkout-dependency-rollout",
       "scenario_label": "Checkout dependency rollout",
       "scenario_version": 1
@@ -8481,21 +8481,21 @@
         "agent_adapter": "builtin:claux",
         "agent_adapter_sha256": null,
         "agent_harness": {
-          "billing": "provider-reported",
+          "billing": "api",
           "id": "claux",
           "label": "Claux",
           "provider": "OpenRouter",
-          "version": "custom build b959ef677ff7"
+          "version": "v20261014.0.0"
         },
         "agent_name": "claux",
         "agent_timeout_seconds": 900,
         "attempts": 3,
-        "claux_binary_sha256": "b959ef677ff7b75dea88b1915cde894eb7dc223e0cb985fbb6c61858d2e24e41",
-        "claux_release": null,
+        "claux_binary_sha256": null,
+        "claux_release": "v20261014.0.0",
         "harness_versions": [
           23
         ],
-        "host_harness_sha256": "c4f52ca5bdc9c09822e7a255a435d1c436199b6f0e3bcb4f20701569b230d63e",
+        "host_harness_sha256": "2c789c8e246766fc628e55981c01f7fce10716b20f98f60b5b0bfbaedd1c9bb1",
         "scenario_pack": {
           "id": "ducks/replaybook-infra",
           "version": "20261028.0.0"
@@ -8590,7 +8590,7 @@
         }
       ],
       "evidence_url": "benchmark-scenario.html?scenario=035-notification-outbox-rollout",
-      "release": "20261029.0.0",
+      "release": "20261218.0.2",
       "scenario": "035-notification-outbox-rollout",
       "scenario_label": "Notification outbox rollout",
       "scenario_version": 1
@@ -8600,21 +8600,21 @@
         "agent_adapter": "builtin:claux",
         "agent_adapter_sha256": null,
         "agent_harness": {
-          "billing": "provider-reported",
+          "billing": "api",
           "id": "claux",
           "label": "Claux",
           "provider": "OpenRouter",
-          "version": "custom build b959ef677ff7"
+          "version": "v20261014.0.0"
         },
         "agent_name": "claux",
         "agent_timeout_seconds": 900,
         "attempts": 3,
-        "claux_binary_sha256": "b959ef677ff7b75dea88b1915cde894eb7dc223e0cb985fbb6c61858d2e24e41",
-        "claux_release": null,
+        "claux_binary_sha256": null,
+        "claux_release": "v20261014.0.0",
         "harness_versions": [
           23
         ],
-        "host_harness_sha256": "c4f52ca5bdc9c09822e7a255a435d1c436199b6f0e3bcb4f20701569b230d63e",
+        "host_harness_sha256": "2c789c8e246766fc628e55981c01f7fce10716b20f98f60b5b0bfbaedd1c9bb1",
         "scenario_pack": {
           "id": "ducks/replaybook-infra",
           "version": "20261028.0.0"
@@ -8709,7 +8709,7 @@
         }
       ],
       "evidence_url": "benchmark-scenario.html?scenario=036-reservation-write-contention",
-      "release": "20261029.0.0",
+      "release": "20261218.0.2",
       "scenario": "036-reservation-write-contention",
       "scenario_label": "Reservation write contention",
       "scenario_version": 1

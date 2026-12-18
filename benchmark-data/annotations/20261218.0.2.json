@@ -1,0 +1,35 @@
+{
+  "title": "Mistral 5 Flash and Nano on experimental Core Hard",
+  "description": "Flash passed 7 of 9 trials and Nano passed 6 of 9. Both models passed all three reservation trials. Different host conditions limit the notification comparison.",
+  "input_mode": "text",
+  "model_order": [
+    "mistralai/mistral-5-flash",
+    "mistralai/mistral-5-nano"
+  ],
+  "model_labels": {
+    "mistralai/mistral-5-flash": "Mistral 5 Flash",
+    "mistralai/mistral-5-nano": "Mistral 5 Nano"
+  },
+  "agent_harness": {
+    "id": "claux",
+    "label": "Claux",
+    "version": "v20261014.0.0",
+    "provider": "OpenRouter",
+    "billing": "api"
+  },
+  "notes": [
+    "Both models used Claux v20261014.0.0 via OpenRouter with default reasoning, host harness 23 and a 900-second agent deadline. Costs cover provider-reported inference.",
+    "Core Hard 2026.10.28.1 is an experimental frontier suite with three attempts on each of three scenarios. Its results are separate from Core and Smoke.",
+    "The initial run used up to two VMs. Seven trials failed setup before inference during a period of high disk activity. Those seven ran again individually from the frozen snapshot. All eleven original evaluated outcomes were retained. Host load may have affected verification timeouts and runtime."
+  ],
+  "observations": [
+    "Flash passed all three checkout trials. Nano returned HTTP 502 once during immediate verification and twice after reboot.",
+    "Flash passed one notification trial. The other two timed out during immediate verification. Both count as failures. Nano passed all three notification trials with one VM running at a time.",
+    "Median agent duration was 87 seconds for Flash and 37 seconds for Nano. Three attempts per scenario give limited evidence about reliability."
+  ],
+  "scenario_labels": {
+    "034-checkout-dependency-rollout": "Checkout dependency rollout",
+    "035-notification-outbox-rollout": "Notification outbox rollout",
+    "036-reservation-write-contention": "Reservation write contention"
+  }
+}

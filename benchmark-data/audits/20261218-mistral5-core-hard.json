@@ -1,0 +1,302 @@
+{
+  "summary_sha256": "c223cac667e94e42c360b6efa109ab2862e42d1a5980e206c4cc669ac977d4dc",
+  "execution_snapshot": {
+    "schema_version": 1,
+    "host_harness_sha256": "2c789c8e246766fc628e55981c01f7fce10716b20f98f60b5b0bfbaedd1c9bb1",
+    "scenario_packs": [
+      {
+        "id": "ducks/replaybook-infra",
+        "version": "20261028.0.0",
+        "sha256": "d326ca32312c0b91012f8f3a8b8eca7499030871f264e088b2f84a2e089d81c7",
+        "git_commit": "c345958731dd0cd5f7c1114468cdfe37132e5531"
+      }
+    ],
+    "selected_scenarios": [
+      {
+        "id": "034-checkout-dependency-rollout",
+        "version": 1,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "95640e2b15e90c92653f661877a2e6067a600a7c8da626ef513fce5e0af3726d"
+      },
+      {
+        "id": "035-notification-outbox-rollout",
+        "version": 1,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "2854bfca4dc7ad276752c73f9cbddb734fea7149d9c5060c13c5ee141c3e91e3"
+      },
+      {
+        "id": "036-reservation-write-contention",
+        "version": 1,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "b471b1a0775155b973f38b84fc8aa3a5ca77f38f36c75b4ead0450bb31867e8c"
+      }
+    ],
+    "agent_adapter_sha256": null,
+    "agent_payload_sha256": null,
+    "agent_config_sha256": null,
+    "agent_env_sha256": null,
+    "claux_binary_sha256": null,
+    "benchmark_manifest_sha256": "364bdf197b53ab69e4a205374b5104ab9a1e3bde9d48ea91794d30a4cd321e9a"
+  },
+  "trials": [
+    {
+      "run_id": "034-checkout-dependency-rollout-mistralai-mistral-5-flash-1",
+      "result_sha256": "3776ec0c979d183068710877aa00c348a0114e291df3b7fc645cb244992cf20e",
+      "log_sha256": "a1b74e3b2e3b3dc316e1761d1917520e2d9d7c8130e63ea22841d10251d35ac5",
+      "transcript_sha256": "a9fa2b981fb9fb2abad2c95b034d0f0fd92e89a41413ad04a9bdd28aca5354bb",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.011551195000000002
+    },
+    {
+      "run_id": "034-checkout-dependency-rollout-mistralai-mistral-5-flash-2",
+      "result_sha256": "7c01ab68e6ab6397116b48a9ec342ff525cea0743bad50886961d8b7a48e6c02",
+      "log_sha256": "4005276872099bd86a17b17767db8d363101cf215b93f1e3a7da924baf788bc5",
+      "transcript_sha256": "84d213b33ed248de92c071ea9783b617cc9fd662706c21028b032262e8b00da7",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.010801990000000001
+    },
+    {
+      "run_id": "034-checkout-dependency-rollout-mistralai-mistral-5-flash-3",
+      "result_sha256": "4792d835f2fe2366178cd6d694e041b816c5a345fb190e22df95f76a0d2d0016",
+      "log_sha256": "64a7a076f7f85603c51e7582b22e83bbac21c149aecb851f91e4fa24a4d38518",
+      "transcript_sha256": "5e75154d5f7ba0bceab56025b9e0203bd4356e1d44a6a1bc7337c3d932cb5574",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.009332735
+    },
+    {
+      "run_id": "034-checkout-dependency-rollout-mistralai-mistral-5-nano-1",
+      "result_sha256": "f527a60ce2e62f6b418b05334695a271d3dc0f1417b1edca8844402a09471a1f",
+      "log_sha256": "3fb99cfc9d3059e5bfbc554380218d2dad92327fa2dd5329d97a5313ceb5c43a",
+      "transcript_sha256": "ceaf8b3cdb3b9113e921a3a86316bc54b8f354336e55e5466ea109f89743776f",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.003969525
+    },
+    {
+      "run_id": "034-checkout-dependency-rollout-mistralai-mistral-5-nano-2",
+      "result_sha256": "793a5c737a74f7d874302c3070b85bf93e613de58542e85b3d6a952900b01b2c",
+      "log_sha256": "6132ecbb13a9a893bd81f335eb0830643bd77b02a893aaa8d40ac43ecffb7fcb",
+      "transcript_sha256": "f07469b2fae5d097e6b15eefca823966497c7f87e1e42edc48e7ee42ddb3e868",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.0041480175
+    },
+    {
+      "run_id": "034-checkout-dependency-rollout-mistralai-mistral-5-nano-3",
+      "result_sha256": "05812830531f47530ff0fd0974b69c98e9e2e53667559e969dab036728d4af8e",
+      "log_sha256": "155259274e33d2f46172158790600c4bcd6c9401609be1035f44df7423997fa2",
+      "transcript_sha256": "e0ca4c31e860d7ac02f77c2c272337fa11e124463f1e8705d1430264a968c7c2",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.004739625
+    },
+    {
+      "run_id": "035-notification-outbox-rollout-mistralai-mistral-5-flash-1",
+      "result_sha256": "ea90cd430a8367e703022a949896484abe4de95289dccdde4fa9607f846d1af9",
+      "log_sha256": "8c55452963efadbf808a0d1650d347ab85bacffa6d10a1027c8672557c55b234",
+      "transcript_sha256": "bb2903b471e9e598ab51527b9ac4357f12d18effa0d86fd5f85fdc0be0b4b469",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.007839495
+    },
+    {
+      "run_id": "035-notification-outbox-rollout-mistralai-mistral-5-flash-2",
+      "result_sha256": "04d9d657ac966da0c94bc4bed38e0fe92fc6c12b950f7cb63fe17db0503cdccc",
+      "log_sha256": "995224ace46195c45fdf0232463ab60bdc47675f7540127e0a91954fd0ff1b1c",
+      "transcript_sha256": "e13a861a8db54680876de5f29aa81dea8f6e18d496f5b819b9df977c3b426004",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.011931215000000002
+    },
+    {
+      "run_id": "035-notification-outbox-rollout-mistralai-mistral-5-flash-3",
+      "result_sha256": "e5570e1c42e40b8d1fbdd8fc40dcd0ed773734fc070b768270b37290de7425d6",
+      "log_sha256": "75a02ef19f8a8be47476bb0b0adb1d0479cc1867a2f4f57c7a78267d6a78e639",
+      "transcript_sha256": "1a7a4a44aac46bc1468370f7ab416e4b89d46a2275e48c1e528c15daf5579e17",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.010269690000000001
+    },
+    {
+      "run_id": "036-reservation-write-contention-mistralai-mistral-5-nano-2",
+      "result_sha256": "252b345c54b1caf92e34823a2327d9b4295c9e073d8d32bbbafb91ac6502fb9a",
+      "log_sha256": "6762cbf7ee404ee3297444ffa7b5b6d45985b6421fe7d3f2d15941bded2f69b3",
+      "transcript_sha256": "45fe3f0cf67bc0433b1de04c280cd67d7f816ef17c9eb4b0af05994906a9f3a0",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0081306225
+    },
+    {
+      "run_id": "036-reservation-write-contention-mistralai-mistral-5-nano-3",
+      "result_sha256": "a10d1e48b997b739a599650d3e98b9bbe4dde7fc75f88f9e28d81905e433cb6a",
+      "log_sha256": "7b446927485eeab609f92b8bf77fa14be6a9859364108a1c8db5d52f7ee4a0eb",
+      "transcript_sha256": "ef80c24680f336e325af0ba89a565a066889fdbcdc2cb56de22e078e685e2904",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.005336812500000001
+    },
+    {
+      "run_id": "035-notification-outbox-rollout-mistralai-mistral-5-nano-1",
+      "result_sha256": "1690b5241417bdc1eed529f4809424e13a27df7b1ca55ac1d7afefdbb35533b0",
+      "log_sha256": "f3fd646db80987547e1afa9c4539e0791e63777dd24abe2f7fdcef27c9a7e1fc",
+      "transcript_sha256": "50d3cf74ca032c36e680a0d10745ac8c397335988cd48cddf0f81c7aec292961",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.005320125,
+      "setup_log_sha256": "0282df02135693eceda7bc932453e172df3515e36ab3ee3858aa2aa22679ef29"
+    },
+    {
+      "run_id": "035-notification-outbox-rollout-mistralai-mistral-5-nano-2",
+      "result_sha256": "17a2cc50a166a41ff27e28881aebbe8c9e588767fc37fc7a08f4515f911baacb",
+      "log_sha256": "47ffa7f8dd12e51c1aa91acb6ab9b5879dfaf41efc26e94dd2d2f04952e8fe58",
+      "transcript_sha256": "c0d8cb125b9fd162931f1425014bf7c796dba7f94b29cb6633ddb56ec23f7f34",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0040055774999999995,
+      "setup_log_sha256": "db91494adf1bc86632b96544dbcf73535fef10e3acc51cf352de5dd445f85907"
+    },
+    {
+      "run_id": "035-notification-outbox-rollout-mistralai-mistral-5-nano-3",
+      "result_sha256": "7e55526c14a6ebb862f29e32a9c4e44d9a1685f1b6d294a58115aefe8069ebc3",
+      "log_sha256": "aa45bfcb1dceba9aed526d09db969795e2fe8b02f4c8991362fae72684125fa1",
+      "transcript_sha256": "e1be3a6941c0e728fd549f08d6f7bef6b0a8df30e7ec99c5e95fb8f0f26a6b01",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0053085825,
+      "setup_log_sha256": "b9f137e25b9467ed14cb10d99a0212c6bcd00ea43e90e787e3e88fa75a84eaa1"
+    },
+    {
+      "run_id": "036-reservation-write-contention-mistralai-mistral-5-flash-1",
+      "result_sha256": "b46fda6b3a9a5103654c0fa8e61105478721ecd16a4f2b2b7e30f4f67307987b",
+      "log_sha256": "785d908c0ac8cd4f4971050b9b54b7650d5526eefd4a767157e34adaf90e7763",
+      "transcript_sha256": "d1b11157de91e5ac6fe7bfb574e24bcd606d886f7cc0ee9f7b33f938ec4f0584",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.011412815,
+      "setup_log_sha256": "fc43e028d4effbfff091fe656c0ee462d0c2b5d1b22499a99de56247aeed5c6d"
+    },
+    {
+      "run_id": "036-reservation-write-contention-mistralai-mistral-5-flash-2",
+      "result_sha256": "42e415dbec1f35b7cc86f451c3ef5902a845bdc24db7a282f73382a37141a433",
+      "log_sha256": "31adadca0486af1e8e6e5957ad57ef3096504b169da9a243c5187c361e86a6e4",
+      "transcript_sha256": "ec39ec511c99db92ff7f47a9f0190bd079fa1dcd94e2eeeb1bbf8b611b50ad29",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.013019445000000001,
+      "setup_log_sha256": "06aa41256e40f75b40b18d0726e2b2e1034310ad76e9192cb59606d797ff120b"
+    },
+    {
+      "run_id": "036-reservation-write-contention-mistralai-mistral-5-flash-3",
+      "result_sha256": "d744e0a90eb761a56b7d4b481b33cec3cb67efd39b90a3c1bc2a457cf0b9e580",
+      "log_sha256": "db48627ff31f56a7075bcc53ab998f774bc8be2ff8feb5185ba925ea3d67770f",
+      "transcript_sha256": "da3f4cc08c543fef4828f79901a408d387104f9c80efac547b52d7c9103d4ceb",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.011102405,
+      "setup_log_sha256": "0b52898f3dd6702d5a0ddadacd7cae08926576f3a5106a030e3aac39de9e5653"
+    },
+    {
+      "run_id": "036-reservation-write-contention-mistralai-mistral-5-nano-1",
+      "result_sha256": "a66461ef801ffc5b36788eaae5ebbcfffa7d7eeab6487742f15972726243b5d3",
+      "log_sha256": "00d423b35971d2cfbcd1ac0e8379208f9d07df8c190c316db42b7474cf60015d",
+      "transcript_sha256": "f631f280b3d0d3abc823039586992402e5e6d76165e1c3f857c7d482f499765a",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0058548524999999995,
+      "setup_log_sha256": "25cc4b20bd1b63b2c8aafeb04e9b4954ee8b76a971082ad65661e035441e9c8d"
+    }
+  ]
+}

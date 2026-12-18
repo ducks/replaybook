@@ -25,7 +25,7 @@
       "reasoning_effort": "high"
     }
   ],
-  "current_version": "20261218.0.0",
+  "current_version": "20261218.0.2",
   "lanes": [
     {
       "cost_per_repair_usd": 0.012245537769230767,
@@ -6203,6 +6203,114 @@
       "subscription_usage_usd": 0,
       "tier": "core",
       "trials": 24,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.012354576666666665,
+      "cost_reported_trials": 3,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 138186,
+      "known_cost_usd": 0.037063729999999996,
+      "median_duration_seconds": 71,
+      "model": "mistralai/mistral-5-flash",
+      "model_label": "Mistral 5 Flash",
+      "output_tokens": 22850,
+      "pass_rate": 1.0,
+      "pass_rate_95_high": 1.0,
+      "pass_rate_95_low": 0.4385029682449546,
+      "passed": 3,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.1",
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "smoke",
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.0059959275000000005,
+      "cost_reported_trials": 3,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 156573,
+      "known_cost_usd": 0.0179877825,
+      "median_duration_seconds": 42,
+      "model": "mistralai/mistral-5-nano",
+      "model_label": "Mistral 5 Nano",
+      "output_tokens": 15230,
+      "pass_rate": 1.0,
+      "pass_rate_95_high": 1.0,
+      "pass_rate_95_low": 0.4385029682449546,
+      "passed": 3,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.1",
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "smoke",
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.01389442642857143,
+      "cost_reported_trials": 9,
+      "evaluated": 9,
+      "failed": 2,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 343857,
+      "known_cost_usd": 0.09726098500000001,
+      "median_duration_seconds": 87,
+      "model": "mistralai/mistral-5-flash",
+      "model_label": "Mistral 5 Flash",
+      "output_tokens": 80312,
+      "pass_rate": 0.7777777777777778,
+      "pass_rate_95_high": 0.9367748928821533,
+      "pass_rate_95_low": 0.45258896910698887,
+      "passed": 7,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.2",
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "frontier",
+      "trials": 9,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.00780229,
+      "cost_reported_trials": 9,
+      "evaluated": 9,
+      "failed": 3,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 345976,
+      "known_cost_usd": 0.04681374,
+      "median_duration_seconds": 37,
+      "model": "mistralai/mistral-5-nano",
+      "model_label": "Mistral 5 Nano",
+      "output_tokens": 78488,
+      "pass_rate": 0.6666666666666666,
+      "pass_rate_95_high": 0.879416181613089,
+      "pass_rate_95_low": 0.3542021355803963,
+      "passed": 6,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.2",
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "frontier",
+      "trials": 9,
       "unavailable": 0,
       "unavailable_categories": {}
     }
@@ -69957,6 +70065,534 @@
       "trials": 3,
       "unavailable": 0,
       "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.01051025,
+      "cost_reported_trials": 1,
+      "evaluated": 1,
+      "failed": 0,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 56890,
+      "known_cost_usd": 0.01051025,
+      "median_duration_seconds": 48,
+      "model": "mistralai/mistral-5-flash",
+      "model_label": "Mistral 5 Flash",
+      "outcomes": [
+        {
+          "attempt": 1,
+          "duration_seconds": 48,
+          "reward": 1,
+          "trial_status": "evaluated"
+        }
+      ],
+      "output_tokens": 4520,
+      "pass_rate": 1.0,
+      "pass_rate_95_high": 1.0,
+      "pass_rate_95_low": 0.20654931437723745,
+      "passed": 1,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.1",
+      "scenario": "001-nginx-502-host",
+      "scenario_label": "001-nginx-502-host",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "smoke",
+      "trials": 1,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.0050316225,
+      "cost_reported_trials": 1,
+      "evaluated": 1,
+      "failed": 0,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 47089,
+      "known_cost_usd": 0.0050316225,
+      "median_duration_seconds": 28,
+      "model": "mistralai/mistral-5-nano",
+      "model_label": "Mistral 5 Nano",
+      "outcomes": [
+        {
+          "attempt": 1,
+          "duration_seconds": 28,
+          "reward": 1,
+          "trial_status": "evaluated"
+        }
+      ],
+      "output_tokens": 3335,
+      "pass_rate": 1.0,
+      "pass_rate_95_high": 1.0,
+      "pass_rate_95_low": 0.20654931437723745,
+      "passed": 1,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.1",
+      "scenario": "001-nginx-502-host",
+      "scenario_label": "001-nginx-502-host",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "smoke",
+      "trials": 1,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.015960674999999997,
+      "cost_reported_trials": 1,
+      "evaluated": 1,
+      "failed": 0,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 46675,
+      "known_cost_usd": 0.015960674999999997,
+      "median_duration_seconds": 71,
+      "model": "mistralai/mistral-5-flash",
+      "model_label": "Mistral 5 Flash",
+      "outcomes": [
+        {
+          "attempt": 1,
+          "duration_seconds": 71,
+          "reward": 1,
+          "trial_status": "evaluated"
+        }
+      ],
+      "output_tokens": 8514,
+      "pass_rate": 1.0,
+      "pass_rate_95_high": 1.0,
+      "pass_rate_95_low": 0.20654931437723745,
+      "passed": 1,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.1",
+      "scenario": "024-discourse-interrupted-deploy",
+      "scenario_label": "024-discourse-interrupted-deploy",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "smoke",
+      "trials": 1,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.004121385,
+      "cost_reported_trials": 1,
+      "evaluated": 1,
+      "failed": 0,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 36494,
+      "known_cost_usd": 0.004121385,
+      "median_duration_seconds": 42,
+      "model": "mistralai/mistral-5-nano",
+      "model_label": "Mistral 5 Nano",
+      "outcomes": [
+        {
+          "attempt": 1,
+          "duration_seconds": 42,
+          "reward": 1,
+          "trial_status": "evaluated"
+        }
+      ],
+      "output_tokens": 4271,
+      "pass_rate": 1.0,
+      "pass_rate_95_high": 1.0,
+      "pass_rate_95_low": 0.20654931437723745,
+      "passed": 1,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.1",
+      "scenario": "024-discourse-interrupted-deploy",
+      "scenario_label": "024-discourse-interrupted-deploy",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "smoke",
+      "trials": 1,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.010592805,
+      "cost_reported_trials": 1,
+      "evaluated": 1,
+      "failed": 0,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 34621,
+      "known_cost_usd": 0.010592805,
+      "median_duration_seconds": 160,
+      "model": "mistralai/mistral-5-flash",
+      "model_label": "Mistral 5 Flash",
+      "outcomes": [
+        {
+          "attempt": 1,
+          "duration_seconds": 160,
+          "reward": 1,
+          "trial_status": "evaluated"
+        }
+      ],
+      "output_tokens": 9816,
+      "pass_rate": 1.0,
+      "pass_rate_95_high": 1.0,
+      "pass_rate_95_low": 0.20654931437723745,
+      "passed": 1,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.1",
+      "scenario": "028-nix-store-disk-pressure",
+      "scenario_label": "028-nix-store-disk-pressure",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "smoke",
+      "trials": 1,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.008834775,
+      "cost_reported_trials": 1,
+      "evaluated": 1,
+      "failed": 0,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 72990,
+      "known_cost_usd": 0.008834775,
+      "median_duration_seconds": 60,
+      "model": "mistralai/mistral-5-nano",
+      "model_label": "Mistral 5 Nano",
+      "outcomes": [
+        {
+          "attempt": 1,
+          "duration_seconds": 60,
+          "reward": 1,
+          "trial_status": "evaluated"
+        }
+      ],
+      "output_tokens": 7624,
+      "pass_rate": 1.0,
+      "pass_rate_95_high": 1.0,
+      "pass_rate_95_low": 0.20654931437723745,
+      "passed": 1,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.1",
+      "scenario": "028-nix-store-disk-pressure",
+      "scenario_label": "028-nix-store-disk-pressure",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "smoke",
+      "trials": 1,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.010561973333333335,
+      "cost_reported_trials": 3,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 129884,
+      "known_cost_usd": 0.031685920000000006,
+      "median_duration_seconds": 50,
+      "model": "mistralai/mistral-5-flash",
+      "model_label": "Mistral 5 Flash",
+      "outcomes": [
+        {
+          "attempt": 1,
+          "duration_seconds": 50,
+          "reward": 1,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 2,
+          "duration_seconds": 72,
+          "reward": 1,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 3,
+          "duration_seconds": 47,
+          "reward": 1,
+          "trial_status": "evaluated"
+        }
+      ],
+      "output_tokens": 17515,
+      "pass_rate": 1.0,
+      "pass_rate_95_high": 1.0,
+      "pass_rate_95_low": 0.4385029682449546,
+      "passed": 3,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.2",
+      "scenario": "034-checkout-dependency-rollout",
+      "scenario_label": "Checkout dependency rollout",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "frontier",
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": null,
+      "cost_reported_trials": 3,
+      "evaluated": 3,
+      "failed": 3,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 114987,
+      "known_cost_usd": 0.012857167499999999,
+      "median_duration_seconds": 30,
+      "model": "mistralai/mistral-5-nano",
+      "model_label": "Mistral 5 Nano",
+      "outcomes": [
+        {
+          "attempt": 1,
+          "duration_seconds": 29,
+          "reward": 0,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 2,
+          "duration_seconds": 30,
+          "reward": 0,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 3,
+          "duration_seconds": 42,
+          "reward": 0,
+          "trial_status": "evaluated"
+        }
+      ],
+      "output_tokens": 19773,
+      "pass_rate": 0.0,
+      "pass_rate_95_high": 0.5614970317550454,
+      "pass_rate_95_low": 5.551115123125783e-17,
+      "passed": 0,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.2",
+      "scenario": "034-checkout-dependency-rollout",
+      "scenario_label": "Checkout dependency rollout",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "frontier",
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.030040400000000002,
+      "cost_reported_trials": 3,
+      "evaluated": 3,
+      "failed": 2,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 99960,
+      "known_cost_usd": 0.030040400000000002,
+      "median_duration_seconds": 97,
+      "model": "mistralai/mistral-5-flash",
+      "model_label": "Mistral 5 Flash",
+      "outcomes": [
+        {
+          "attempt": 1,
+          "duration_seconds": 65,
+          "reward": 0,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 2,
+          "duration_seconds": 121,
+          "reward": 0,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 3,
+          "duration_seconds": 97,
+          "reward": 1,
+          "trial_status": "evaluated"
+        }
+      ],
+      "output_tokens": 26834,
+      "pass_rate": 0.3333333333333333,
+      "pass_rate_95_high": 0.7923403991979522,
+      "pass_rate_95_low": 0.06149194472039621,
+      "passed": 1,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.2",
+      "scenario": "035-notification-outbox-rollout",
+      "scenario_label": "Notification outbox rollout",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "frontier",
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.004878095,
+      "cost_reported_trials": 3,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 117574,
+      "known_cost_usd": 0.014634285,
+      "median_duration_seconds": 33,
+      "model": "mistralai/mistral-5-nano",
+      "model_label": "Mistral 5 Nano",
+      "outcomes": [
+        {
+          "attempt": 1,
+          "duration_seconds": 37,
+          "reward": 1,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 2,
+          "duration_seconds": 28,
+          "reward": 1,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 3,
+          "duration_seconds": 33,
+          "reward": 1,
+          "trial_status": "evaluated"
+        }
+      ],
+      "output_tokens": 20219,
+      "pass_rate": 1.0,
+      "pass_rate_95_high": 1.0,
+      "pass_rate_95_low": 0.4385029682449546,
+      "passed": 3,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.2",
+      "scenario": "035-notification-outbox-rollout",
+      "scenario_label": "Notification outbox rollout",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "frontier",
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.011844888333333333,
+      "cost_reported_trials": 3,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 114013,
+      "known_cost_usd": 0.035534665,
+      "median_duration_seconds": 88,
+      "model": "mistralai/mistral-5-flash",
+      "model_label": "Mistral 5 Flash",
+      "outcomes": [
+        {
+          "attempt": 1,
+          "duration_seconds": 87,
+          "reward": 1,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 2,
+          "duration_seconds": 95,
+          "reward": 1,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 3,
+          "duration_seconds": 88,
+          "reward": 1,
+          "trial_status": "evaluated"
+        }
+      ],
+      "output_tokens": 35963,
+      "pass_rate": 1.0,
+      "pass_rate_95_high": 1.0,
+      "pass_rate_95_low": 0.4385029682449546,
+      "passed": 3,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.2",
+      "scenario": "036-reservation-write-contention",
+      "scenario_label": "Reservation write contention",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "frontier",
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.0064407625,
+      "cost_reported_trials": 3,
+      "evaluated": 3,
+      "failed": 0,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 113415,
+      "known_cost_usd": 0.0193222875,
+      "median_duration_seconds": 76,
+      "model": "mistralai/mistral-5-nano",
+      "model_label": "Mistral 5 Nano",
+      "outcomes": [
+        {
+          "attempt": 1,
+          "duration_seconds": 62,
+          "reward": 1,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 2,
+          "duration_seconds": 85,
+          "reward": 1,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 3,
+          "duration_seconds": 76,
+          "reward": 1,
+          "trial_status": "evaluated"
+        }
+      ],
+      "output_tokens": 38496,
+      "pass_rate": 1.0,
+      "pass_rate_95_high": 1.0,
+      "pass_rate_95_low": 0.4385029682449546,
+      "passed": 3,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261218.0.2",
+      "scenario": "036-reservation-write-contention",
+      "scenario_label": "Reservation write contention",
+      "scenario_version": 1,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "frontier",
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {}
     }
   ],
   "releases": [
@@ -78553,7 +79189,7 @@
       "agent_timeout_seconds": 900,
       "attempts": 3,
       "claux_release": "v20261014.0.0",
-      "current": true,
+      "current": false,
       "description": "Flash passed 24 of 24 attempts and Nano passed 23 of 24 on Core 2026.10.15. Nano had a lower median runtime and lower reported inference cost.",
       "harness_versions": [
         23
@@ -78562,7 +79198,7 @@
       "providers": [
         "openrouter"
       ],
-      "role": "canonical",
+      "role": "historical",
       "scenario_packs": [
         {
           "id": "ducks/replaybook-infra",
@@ -78676,6 +79312,192 @@
         "usage_reported_trials": 48
       },
       "version": "20261218.0.0"
+    },
+    {
+      "agent_harness": {
+        "billing": "api",
+        "id": "claux",
+        "label": "Claux",
+        "provider": "OpenRouter",
+        "version": "v20261014.0.0"
+      },
+      "agent_timeout_seconds": 900,
+      "attempts": 1,
+      "claux_release": "v20261014.0.0",
+      "current": false,
+      "description": "Both models passed all three Smoke scenarios. Each model made one attempt per scenario.",
+      "harness_versions": [
+        23
+      ],
+      "input_mode": "text",
+      "providers": [
+        "openrouter"
+      ],
+      "role": "historical",
+      "scenario_packs": [
+        {
+          "id": "ducks/replaybook-infra",
+          "version": "20261015.0.1"
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "001-nginx-502-host",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261015.0.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "024-discourse-interrupted-deploy",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261015.0.1"
+          },
+          "version": 1
+        },
+        {
+          "id": "028-nix-store-disk-pressure",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261015.0.1"
+          },
+          "version": 1
+        }
+      ],
+      "source_digests": [
+        {
+          "source": "mistral5-smoke-20261218",
+          "summary_sha256": "04849b644717d0f85a666130efeeaac443732a740453d813454ca23a91985d91"
+        }
+      ],
+      "tier": "smoke",
+      "title": "Mistral 5 Flash and Nano on Smoke",
+      "totals": {
+        "cache_creation_reported_trials": 6,
+        "cache_creation_tokens": 0,
+        "cache_read_reported_trials": 6,
+        "cache_read_tokens": 2453248,
+        "cost_reported_trials": 6,
+        "durable_repairs_after_timeout": 0,
+        "evaluated": 6,
+        "failed": 0,
+        "failure_categories": {},
+        "input_tokens": 294759,
+        "known_cost_usd": 0.0550515125,
+        "median_duration_seconds": 54.0,
+        "median_first_non_read_only_tool_seconds": 7.7285,
+        "median_model_duration_seconds": 40.7245,
+        "median_model_rounds": 16.0,
+        "median_post_first_non_read_only_seconds": 47.604,
+        "median_tool_calls": 29.0,
+        "median_tool_duration_seconds": 2.882,
+        "output_tokens": 38080,
+        "pass_rate": 1.0,
+        "passed": 6,
+        "recording_reported_trials": 6,
+        "subscription_usage_reported_trials": 0,
+        "subscription_usage_usd": 0,
+        "trials": 6,
+        "unavailable": 0,
+        "unavailable_categories": {},
+        "usage_reported_trials": 6
+      },
+      "version": "20261218.0.1"
+    },
+    {
+      "agent_harness": {
+        "billing": "api",
+        "id": "claux",
+        "label": "Claux",
+        "provider": "OpenRouter",
+        "version": "v20261014.0.0"
+      },
+      "agent_timeout_seconds": 900,
+      "attempts": 3,
+      "claux_release": "v20261014.0.0",
+      "current": true,
+      "description": "Flash passed 7 of 9 trials and Nano passed 6 of 9. Both models passed all three reservation trials. Different host conditions limit the notification comparison.",
+      "harness_versions": [
+        23
+      ],
+      "input_mode": "text",
+      "providers": [
+        "openrouter"
+      ],
+      "role": "canonical",
+      "scenario_packs": [
+        {
+          "id": "ducks/replaybook-infra",
+          "version": "20261028.0.0"
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "034-checkout-dependency-rollout",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261028.0.0"
+          },
+          "version": 1
+        },
+        {
+          "id": "035-notification-outbox-rollout",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261028.0.0"
+          },
+          "version": 1
+        },
+        {
+          "id": "036-reservation-write-contention",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261028.0.0"
+          },
+          "version": 1
+        }
+      ],
+      "source_digests": [
+        {
+          "source": "mistral5-core-hard-20261218",
+          "summary_sha256": "c223cac667e94e42c360b6efa109ab2862e42d1a5980e206c4cc669ac977d4dc"
+        }
+      ],
+      "tier": "frontier",
+      "title": "Mistral 5 Flash and Nano on experimental Core Hard",
+      "totals": {
+        "cache_creation_reported_trials": 18,
+        "cache_creation_tokens": 0,
+        "cache_read_reported_trials": 18,
+        "cache_read_tokens": 5665280,
+        "cost_reported_trials": 18,
+        "durable_repairs_after_timeout": 0,
+        "evaluated": 18,
+        "failed": 5,
+        "failure_categories": {},
+        "input_tokens": 689833,
+        "known_cost_usd": 0.14407472500000001,
+        "median_duration_seconds": 63.5,
+        "median_first_non_read_only_tool_seconds": 3.045,
+        "median_model_duration_seconds": 45.6795,
+        "median_model_rounds": 15.0,
+        "median_post_first_non_read_only_seconds": 58.3485,
+        "median_tool_calls": 26.5,
+        "median_tool_duration_seconds": 8.655,
+        "output_tokens": 158800,
+        "pass_rate": 0.7222222222222222,
+        "passed": 13,
+        "recording_reported_trials": 18,
+        "subscription_usage_reported_trials": 0,
+        "subscription_usage_usd": 0,
+        "trials": 18,
+        "unavailable": 0,
+        "unavailable_categories": {},
+        "usage_reported_trials": 18
+      },
+      "version": "20261218.0.2"
     }
   ],
   "schema_version": 1
