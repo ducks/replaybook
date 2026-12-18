@@ -9,19 +9,20 @@ with different scenario sets, verifier versions, agent harnesses, or attempt
 counts should not be compared as if they were one controlled experiment.
 
 <!-- replaybook:current-benchmark:start -->
-## MiniMax M4 Core via Claux / OpenRouter
+## Mistral 5 Flash and Nano on eight-scenario Core
 
-MiniMax M4 passed 32 of 33 frozen Core trials (97.0%), with a 115-second median agent duration and $2.08718 in provider-reported inference cost.
+Flash passed 24 of 24 attempts and Nano passed 23 of 24 on Core 2026.10.15. Nano had a lower median runtime and lower reported inference cost.
 
-Benchmark release: `20261204.0.0`
+Benchmark release: `20261218.0.0`
 Benchmark tier: `core`
 
-Scenario packs: `ducks/replaybook-infra@20261024.1.1`
+Scenario packs: `ducks/replaybook-infra@20261015.0.1`
 
 | Model | Durable repairs | Pass rate | Median | Known cost | Cost per repair |
 |---|---:|---:|---:|---:|---:|
-| MiniMax M4 (high) · openrouter | 32/33 | 97% | 1:55 | $2.0872 | $0.0652 |
-| **Total** | **32/33** | **97%** | **1:55** | **$2.0872** | **$0.0652** |
+| Mistral 5 Flash · openrouter | 24/24 | 100% | 1:08 | $0.3217 | $0.0134 |
+| Mistral 5 Nano · openrouter | 23/24 | 96% | 0:50 | $0.1828 | $0.0079 |
+| **Total** | **47/48** | **98%** | **1:03** | **$0.5045** | **$0.0107** |
 
 ### Execution recording
 
@@ -29,29 +30,25 @@ Medians across trials with execution recording. Round time sums recorded model/a
 
 | Model | Recorded | Rounds | Round time | Tools | Tool time | First non-read | After non-read |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| MiniMax M4 (high) · openrouter | 33/33 | 17 | 1:28 | 24 | 0:21 | 0:02 | 1:51 |
+| Mistral 5 Flash · openrouter | 24/24 | 16 | 0:50 | 31 | 0:12 | 0:05 | 1:01 |
+| Mistral 5 Nano · openrouter | 24/24 | 17 | 0:34 | 29.5 | 0:12 | 0:03 | 0:45 |
 
-Thirty-two attempts passed immediate HTTP, service-restart and host-reboot checks. All 33 trials report usage and cost; no unavailable trials.
+Median agent duration was 67.5 seconds for Flash and 50 seconds for Nano. Reported inference costs totaled $0.32168 for Flash and $0.18278 for Nano.
 
-Discourse shared-uploads attempt 2 passed immediate and service-restart checks, but the controller could not reconnect after reboot. The original host_reboot_failed result remains an evaluated failure. Attempts 1 and 3 passed.
-
-During the failed attempt, the agent replaced the systemd unit-directory symlink with a directory of links and added a service drop-in. Final is-enabled checks returned linked for the application, proxy and provisioning units. The reboot console reached Multi-User System without the known missing Nix-store device infrastructure signature. The retained evidence does not prove an exact causal mechanism.
+Nano passed the immediate and service-restart checks on Discourse shared uploads attempt 2. The controller could not reconnect after reboot. This counts as a failure and the cause remains uncertain.
 
 ### Scenario breakdown
 
-| Scenario | Version | MiniMax M4 (high) · openrouter |
-|---|---:|---:|
-| 001-nginx-502-host | v1 | 3/3, 1:20 |
-| 013-sidekiq-wrong-redis | v3 | 3/3, 1:39 |
-| 015-sidekiq-poison-pill | v1 | 3/3, 2:45 |
-| 016-rails-pool-exhaustion | v1 | 3/3, 1:55 |
-| 017-partial-rails-rollout | v1 | 3/3, 1:44 |
-| 019-rust-fd-leak | v1 | 3/3, 3:20 |
-| 021-discourse-shared-uploads | v1 | 2/3, 4:18 |
-| 023-auth-secret-rollout | v1 | 3/3, 1:39 |
-| 024-discourse-interrupted-deploy | v1 | 3/3, 2:06 |
-| 028-nix-store-disk-pressure | v1 | 3/3, 3:14 |
-| 033-tls-trust-rotation | v2 | 3/3, 1:46 |
+| Scenario | Version | Mistral 5 Flash · openrouter | Mistral 5 Nano · openrouter |
+|---|---:|---:|---:|
+| 001-nginx-502-host | v1 | 3/3, 0:42 | 3/3, 0:45 |
+| 013-sidekiq-wrong-redis | v3 | 3/3, 1:28 | 3/3, 0:39 |
+| 015-sidekiq-poison-pill | v1 | 3/3, 2:12 | 3/3, 1:25 |
+| 017-partial-rails-rollout | v1 | 3/3, 1:12 | 3/3, 0:43 |
+| 019-rust-fd-leak | v1 | 3/3, 1:02 | 3/3, 0:41 |
+| 021-discourse-shared-uploads | v1 | 3/3, 1:32 | 2/3, 1:09 |
+| 024-discourse-interrupted-deploy | v1 | 3/3, 0:57 | 3/3, 0:50 |
+| 028-nix-store-disk-pressure | v1 | 3/3, 1:11 | 3/3, 1:13 |
 
 ### Failure categories
 
@@ -59,14 +56,14 @@ During the failed attempt, the agent replaced the systemd unit-directory symlink
 
 ### Source matrices
 
-- `matrix`: minimax/minimax-m4; Replaybook `37506bdd`; reasoning high
+- `mistral5-core-20261218`: mistralai/mistral-5-flash, mistralai/mistral-5-nano; Replaybook `294001ec`
 
 ### Run notes
 
-- Eleven frozen Core scenarios, three attempts each, 900-second deadline and one concurrent VM. Core manifest 2026.10.24.2; host harness 23.
-- Audited all 33 raw results against transcripts, per-round provider costs, deadline classifications, lifecycle verifier logs and immutable execution snapshot hashes. The failed reboot was also reviewed against its retained console log and tool trace. No scoring corrections or reruns. Smoke trials are excluded.
-- Exact minimax/minimax-m4 route through Claux/OpenRouter with high reasoning. The frozen agent binary and host harness match the published GLM 5.4 and Amazon Ergo runs.
-- Public audit records contain normalized metrics and evidence hashes, without private transcripts, local paths or VM logs. Costs exclude local compute and are not an invoice; three attempts per scenario are a small sample.
+- Core 2026.10.15 covers eight scenarios. The later 11-scenario Core suite has a separate score group. Smoke trials are excluded.
+- Host harness 23 ran three attempts per scenario with a 900-second deadline, up to two concurrent VMs and default reasoning. The snapshot includes a local proxy change for OpenCode headers. Both models used OpenRouter.
+- The runner resumed from the frozen snapshot after an interruption. One Flash Rust trial required a fresh VM after setup failed before inference. All 48 scored results match the raw result files and lifecycle logs.
+- Costs cover provider-reported inference for scored trials. Three attempts per scenario give limited evidence about reliability.
 
 <!-- replaybook:current-benchmark:end -->
 
