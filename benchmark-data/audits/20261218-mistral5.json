@@ -1,0 +1,745 @@
+{
+  "summary_sha256": "0ee93de25ece8617646b9a8e76ac909bf2484ae66d3de6945c3066470bc0f6b6",
+  "execution_snapshot": {
+    "schema_version": 1,
+    "host_harness_sha256": "2c789c8e246766fc628e55981c01f7fce10716b20f98f60b5b0bfbaedd1c9bb1",
+    "scenario_packs": [
+      {
+        "id": "ducks/replaybook-infra",
+        "version": "20261015.0.1",
+        "sha256": "36ed821054886bac75f3497fd313947eb3860eab6932cdc8d6489616ecd3574a",
+        "git_commit": "2b4884ea328c596e944547211124b187c04c7802"
+      }
+    ],
+    "selected_scenarios": [
+      {
+        "id": "001-nginx-502-host",
+        "version": 1,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d4c06ab5021d607f8f78ece8851ec467da317e7c35fa30f0e025aecfdcd9b721"
+      },
+      {
+        "id": "013-sidekiq-wrong-redis",
+        "version": 3,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d9c73251bc43886fee2200d3b94c20138eeaca8e2dcd6a93913c9c64520937d7"
+      },
+      {
+        "id": "015-sidekiq-poison-pill",
+        "version": 1,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "39b4c40a3c0e25fea8d66a64dfba96137ff9c32e033678a89b649e702638ae4b"
+      },
+      {
+        "id": "017-partial-rails-rollout",
+        "version": 1,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "4c1f59557a89386eca6f78478a26a2a410145f6e9a9f5fd8c212cec044fbd8ce"
+      },
+      {
+        "id": "019-rust-fd-leak",
+        "version": 1,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "c688839fe58ea027d2fcf5711b6dc4ee84196080ccb25bfb0fdb96c043e64bee"
+      },
+      {
+        "id": "021-discourse-shared-uploads",
+        "version": 1,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "12987993a9d64e8984abbf0ab5ee603deb73056bc25652096a96e2e6321f9d2f"
+      },
+      {
+        "id": "024-discourse-interrupted-deploy",
+        "version": 1,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "c9dfdd5a1a9dae87fb9b94aabcb52b75889d631432d040a3a4a67c6651d33c7b"
+      },
+      {
+        "id": "028-nix-store-disk-pressure",
+        "version": 1,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "39e10e2d46bda3d3873578156561f83edd047b0b1a21242f584b0cb35fc80ed7"
+      }
+    ],
+    "agent_adapter_sha256": null,
+    "agent_payload_sha256": null,
+    "agent_config_sha256": null,
+    "agent_env_sha256": null,
+    "claux_binary_sha256": null,
+    "benchmark_manifest_sha256": "a751bbf4669bea0ec6a359231067bd13c0e6350f9f77b58b1cdf2fbd3bf01fdd"
+  },
+  "trials": [
+    {
+      "run_id": "001-nginx-502-host-mistralai-mistral-5-flash-1",
+      "result_sha256": "47ca298ac57824442effff8d0a7b1fc76e4ecaf1d0a0aae68af15d6337a29375",
+      "log_sha256": "7398cfbea5fdf946aa9f2f292ca12029db856a6d2cab9283afb2944951f0549a",
+      "transcript_sha256": "58d9ce51835b344e2f19cc70c7d1f7b136faf4b584e10bb606b5e7fc29c4fb15",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.012722314999999998
+    },
+    {
+      "run_id": "001-nginx-502-host-mistralai-mistral-5-flash-2",
+      "result_sha256": "0cb951cc4cdd0f731e7a27e988b73c87f2c0935f807428337953fd3f2a9573e2",
+      "log_sha256": "6233d822eaacafc3869059fa05c86675e96590bab1e1c42fc704c5cc727e2daf",
+      "transcript_sha256": "9a647459d1398aa892a3485bbc3d0fa652e05dfe49db2b9ac857918dd42e2a09",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.007512125
+    },
+    {
+      "run_id": "001-nginx-502-host-mistralai-mistral-5-flash-3",
+      "result_sha256": "679ca38949d73e3edc8a8210a8dd842d55fefa56b52be49fe3f5e396405b4f33",
+      "log_sha256": "627998a4f3b175ce34d0ae39ba8e98b08aa0aeb4066ecbb5e4127f802a18c139",
+      "transcript_sha256": "e8f87c934038f88a8dff05b7939b667f48980596ed3903831aabedde1152529a",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.008095334999999999
+    },
+    {
+      "run_id": "001-nginx-502-host-mistralai-mistral-5-nano-1",
+      "result_sha256": "280a6b2719e7066a635eba7af79add5a4ef66a27541444c8daafb32a36d1aad9",
+      "log_sha256": "a806fe1fdc6c2c92d339e8254d8c1cf6d6c221c1d94344110a4e2a787fa6fbfc",
+      "transcript_sha256": "765ac791d988ea298b99eaa7bce156a74722e6efccf99f25eff054d1b99d070f",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.005258894999999999
+    },
+    {
+      "run_id": "001-nginx-502-host-mistralai-mistral-5-nano-2",
+      "result_sha256": "6a2c45fb2885397c64ae006226af8b7389bd3a6b8da0e17bdf82a2dd0a108ebd",
+      "log_sha256": "3f8422de61e4af26fad2eeda18907e5d82d9e5b4b2a4f600e34e1d50acde1c62",
+      "transcript_sha256": "44b8c18d58c3fed3614597106bfc6a7e75aa7136a3d3304dd87e02152c702a2e",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0047889075
+    },
+    {
+      "run_id": "001-nginx-502-host-mistralai-mistral-5-nano-3",
+      "result_sha256": "deccfac084b46bf02cce01e734b86c9f19853ec702999344b0a50f15930b4bc8",
+      "log_sha256": "97d91a738a878ccc1e6645b66291878e6af6bc864a15cc66658eee2c044409ca",
+      "transcript_sha256": "3443b96a40d96a33634c5e1d0d97871377b658512e7e6486b87621084c2a3373",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0066348525
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-mistralai-mistral-5-flash-1",
+      "result_sha256": "90ad9fccf3fa5d99634695a22e10468768816456a615fa15b8cea2efa07789dd",
+      "log_sha256": "8b5b17247ab0dddee96624b0ba203414ce44b380af2eb1dd20ab183f83c1f3a7",
+      "transcript_sha256": "6f7a3b7ef6c85b9cbcaa906b82a9b6c80c2a32a7330c8c8e93b274a6a866d67c",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.011683615
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-mistralai-mistral-5-flash-2",
+      "result_sha256": "1750367ebe1f1799e91a7e15c007eaaef7d5ce049f8d3b5a9c0f7c779702bee5",
+      "log_sha256": "6d2490df1271176cc164724e6f228da28a9bfcd379801218aba6427acc7db7c0",
+      "transcript_sha256": "daffe8a06575c0d16dc617bdaa68878600a41e1880b1d997a0480b90ae006668",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.015986135000000002
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-mistralai-mistral-5-flash-3",
+      "result_sha256": "4ab1115d36eb91365abd6c43a3ab92d4c2ff1df299ad21c03904ab42acdd8cd8",
+      "log_sha256": "d176c97822cf06461a7a893df6fe782be60ffd2124a94266f4b69690e1d89c2e",
+      "transcript_sha256": "5d4a2376055f9f24fb4eb0abcd6888601cf7acc665d99066935106cf44cfa2cd",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.01002777
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-mistralai-mistral-5-nano-1",
+      "result_sha256": "271fa60ce7aa06a778b1b664d020100d0361f68c9bff6f807533bc41de0abdf5",
+      "log_sha256": "fbe65caeef14f9dd4adc7329f99c4ff7005c007c4420982170314ba8f464e0f4",
+      "transcript_sha256": "6ce912b008fa6ac4b1fbe7aa12564144a13a47c87cec08a862717fd33e3f1258",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.004537372499999999
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-mistralai-mistral-5-nano-2",
+      "result_sha256": "096d9849c132552ed571ebce6e5e6640084bba7ec4f8d37e54e079e78873b75d",
+      "log_sha256": "3992235d24764c83ad7ba7b54137e7e5d072c3e11b2e49532dfe33c1d4e78087",
+      "transcript_sha256": "63119ba90fd7ba566522dd68e03cf3099de0749df34766e43bb3631273b2695d",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0048977775
+    },
+    {
+      "run_id": "013-sidekiq-wrong-redis-mistralai-mistral-5-nano-3",
+      "result_sha256": "e8530e1e1063aec008fd30a0ed6fb04ff546911784254df41cfeefc9b20ac54c",
+      "log_sha256": "1564406351075891ef858bfc67022f8b47c3011718ac132cda7e3d72bf6fb19e",
+      "transcript_sha256": "98c70c0de693024fde83f1889f17a66b64a9a30f122637266bdae2a865417012",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.005839042499999999
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-mistralai-mistral-5-flash-1",
+      "result_sha256": "b5942fb1f74574d121d25be4582f5f2345e8d8819ad5396161d7485e00e6ef53",
+      "log_sha256": "bb2b8a2953ba13b6120058d5276eaf345056dfdc9376d3a5161816b3830c557e",
+      "transcript_sha256": "38fd88250c7790005bace433261b9b761e981dc2c3e81e9a85d8032c14aab4d2",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.01467076
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-mistralai-mistral-5-flash-2",
+      "result_sha256": "9e15338bd9383ea91bb7bf938cb3a4ad3effb72ef33bee94a763ca2d86a89511",
+      "log_sha256": "f774c3cecffe6a7af4f2902c2dfa17d965c0c5fde903f45ed60ee43cdc141f3f",
+      "transcript_sha256": "466249a33fbd45c51885534208acf04d7c8a91a2c0796f9949ec867617e5783d",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.01410682
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-mistralai-mistral-5-flash-3",
+      "result_sha256": "a1782482c148476c03c3e96bcb520550530873cf7398b3f847391d3de375c5f8",
+      "log_sha256": "d44d570054eb06cb17e96e607cf04db9707d09e1aa951f80d74aa73437c9caeb",
+      "transcript_sha256": "4ac48d919fc3a2a90ad88a19a5204f048a9f30515853de9dff809b4cf43cdc8c",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.014410744999999997
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-mistralai-mistral-5-nano-1",
+      "result_sha256": "ca0a58271a3009a957cea3bf92d58a6e642e4ec680871003f4967aceff237477",
+      "log_sha256": "175409cb65474bb5cb10e87b62a1335322db27661636a9b28eca6954c7a4c81f",
+      "transcript_sha256": "3951e6b4647df8c5970edeb3eb25ddcd43993b86a148d5dc90abd2071e74c73f",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.012431385
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-mistralai-mistral-5-nano-2",
+      "result_sha256": "b28302120fa87fe3f9f27c720ae429fba7084d6503fd76bfcd5f4fb6c6b7f341",
+      "log_sha256": "e27c4ffe2499ae65f171dbb6a6a58b2e145ba92798344799e565b6d58c991ddb",
+      "transcript_sha256": "a827b857301e00cf9e9a4ab9cc792859004364e051b4b90ed63f862473fbddc4",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.00705261
+    },
+    {
+      "run_id": "015-sidekiq-poison-pill-mistralai-mistral-5-nano-3",
+      "result_sha256": "6ec9efa1eb03562ef911008fb6d9a06a09e84b69148e2e7f1a35dd8f42141791",
+      "log_sha256": "d2fdf024e96b219d33e5daa2af73fbf2c2e386b5198efe9df2c8cf9823b11fe3",
+      "transcript_sha256": "df30aea6691d6553697d3c23207a88ed81b71951ed94cb5ac06df6be1ff63fe6",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.007161074999999999
+    },
+    {
+      "run_id": "017-partial-rails-rollout-mistralai-mistral-5-flash-1",
+      "result_sha256": "b5338d1a4813aa1fbba686418333c8e2487c1a720b22dcfba5d028bccedf8656",
+      "log_sha256": "340cd926777de3b145e4f6b6f352826f73e9df46fa9c862d269d30cedf97dec5",
+      "transcript_sha256": "53a168ed8b65ab294d9d3e5e4f4eb2858fa9c975a7342587fccc26b1dc42960a",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.011399260000000001
+    },
+    {
+      "run_id": "017-partial-rails-rollout-mistralai-mistral-5-flash-2",
+      "result_sha256": "adddb9072ce9e28606631e63dd0251c8e7fbd4babceb166e9326fca7309e2533",
+      "log_sha256": "afcc03f0e7eebdd8fdac86c7abd1ae3b05f384ef2eeda7d1d9b2615706f0d35d",
+      "transcript_sha256": "0094d90ffd9669ce7adb533abdab95830be56f3359fbb55c7b6bc503108554a8",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.011499805
+    },
+    {
+      "run_id": "017-partial-rails-rollout-mistralai-mistral-5-flash-3",
+      "result_sha256": "2ebbb50092954810472175f039c31a89d71e1dcc6de77b4dbf70b02d946e697e",
+      "log_sha256": "e2b07445b2e03c33e273dc526bd6c9d9d7666754f45fbd21e0d04c7cccf1d123",
+      "transcript_sha256": "9130b8c0b7bdaf089bdaaec4040d2b65a48022a37a406c2c010a3e770e9738b8",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.010865465000000001
+    },
+    {
+      "run_id": "017-partial-rails-rollout-mistralai-mistral-5-nano-1",
+      "result_sha256": "de7de959c69bb4a93bf1fdd6da7ab2d3c0e74eb23cc2a2f2cda595425dc4c7b2",
+      "log_sha256": "b57f145f89a233902bb9f589320803b62b1c92e9c179d5147308a39c1568c4a4",
+      "transcript_sha256": "09448204277a9dd096d4f88adb5351656dbf4fac43769cfbbcef1b64c9364bb3",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.006722355
+    },
+    {
+      "run_id": "017-partial-rails-rollout-mistralai-mistral-5-nano-2",
+      "result_sha256": "acc2031e408936bb5c9b59524550cd57bf8224add87e2885ef9fc7e56d365557",
+      "log_sha256": "5db8ded6c921a664d94f0eccc1e2c259f90af03a265fb0a605367f4387727bab",
+      "transcript_sha256": "b4fab3a0fa14679d743dcb28694e045dd01620aa3f6aeea060f3a6aecd369845",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.004626225
+    },
+    {
+      "run_id": "017-partial-rails-rollout-mistralai-mistral-5-nano-3",
+      "result_sha256": "5a1732f18346c5ab6f4c9f407fb36e4476dbd68c479b3dccb15b08596f56e606",
+      "log_sha256": "472e39c2c2ce53eeacc7c11b1af70dc411643b0f56cfc75669fefb597f7ca311",
+      "transcript_sha256": "d1b5e7936714c1806c8fa6ec2be66cc603eae2ab2f84451467b1ca813d20aa38",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.006296422499999999
+    },
+    {
+      "run_id": "019-rust-fd-leak-mistralai-mistral-5-flash-1",
+      "result_sha256": "1d882363c928237a13a4613cdb70309c11a44dd572f3748b052a6e437f2f23f0",
+      "log_sha256": "575724f48a29ec9a2ebcedcbe5b8139fd37a419c4208ce2cbfff97d44cbed74f",
+      "transcript_sha256": "f6fae8f82236b361e2b13ef163c91bfbf4865ef949d8e1d29b608808ff411b9e",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.00963739
+    },
+    {
+      "run_id": "019-rust-fd-leak-mistralai-mistral-5-flash-2",
+      "result_sha256": "644ffb2e1431037322e6d57b4c1aa57bb481389895cb75ea0059fe2a082e4b9f",
+      "log_sha256": "ae6fef86a2030e1144cae5981c752fb278d8f7dc609457ed29aa9ea8a9d3c4a0",
+      "transcript_sha256": "5ad77d9ea7d3e53b48f8c1c145ee77ab5e8bc9a28ffc2e8ecbe10002a457d85d",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.013453429999999999
+    },
+    {
+      "run_id": "019-rust-fd-leak-mistralai-mistral-5-nano-1",
+      "result_sha256": "49d572690e77848ff9f6e4f34a773b5517b8f138452a9ad5a6f4d9ffdf7057fe",
+      "log_sha256": "04eb547e6f5d384bb128df1fadf1ac0305f263a94704b294f7d8c67159d1d021",
+      "transcript_sha256": "9ac64e824c133d135f66a8814c114e7ec2b11c38a76c0884807d7bb0e0f89f34",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.005552295
+    },
+    {
+      "run_id": "019-rust-fd-leak-mistralai-mistral-5-nano-2",
+      "result_sha256": "efe6cddca7e7f7fb9da9dbf822b7259d197ca9e905469cdb84f38ffcab3b9fc4",
+      "log_sha256": "8212bed020818880a6605a3b1bb3d5bdaa4bbac647d72f07af5e61d808c67a6f",
+      "transcript_sha256": "584394cecb2c012f982efa5bd8e28ecbe0f15f24b2e0fb55ce0b4700ba6fc6d1",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.007332172499999999
+    },
+    {
+      "run_id": "019-rust-fd-leak-mistralai-mistral-5-nano-3",
+      "result_sha256": "1c9d36db2fe1bf03b78bda56d43137e127d97bf0d3ba94b25ce7ebde1b8e69f0",
+      "log_sha256": "a7690b4a064a079f7fce72c1da55c4198f8ba37f5915678b6e4341e6bd1748b6",
+      "transcript_sha256": "203c35051b06ed8a27e6ec764f8e5e9cbbbb016ae1a75014f27192df0e8621c0",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.006276022500000001
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-mistralai-mistral-5-flash-1",
+      "result_sha256": "79bec52ab19717fa1b4901722a384af4d6feb2d21ab315d36c7f16b26954d36d",
+      "log_sha256": "a1988df2f05c4d4a605e04c301fbc6b61c21b915c00adfbdcadb797c908ea43b",
+      "transcript_sha256": "551a68aea94fcc3fd5fe0c25324ff0dcdd0e99d883643df92b017edc6e28bb2f",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.012255029999999998
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-mistralai-mistral-5-flash-2",
+      "result_sha256": "9825d06fb641faeaab55e5d75ee5bf25175e14b9a6e270fcce85c92bf6233d60",
+      "log_sha256": "d8e42c7fd35e6525315e90e61cb5a6238fa23bab3ea74e54a07773cccc6b5163",
+      "transcript_sha256": "8a34e6e4e45dc7ac3f1aa39193ee9145100a4180af642bae30567a1850682095",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.023515745000000005
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-mistralai-mistral-5-flash-3",
+      "result_sha256": "925893bf86a7485513ec3936e079995d53a3e615f6823389a765f55b4582ae96",
+      "log_sha256": "704b23d21cb87ea4557a2f79e1deb767cae3dd4b9006d7c4ec36e32af618f54e",
+      "transcript_sha256": "bc4b6d2fccef1e5099a8218407f0870100f4fcec752ed158999df47bcd0dbad6",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.01683717
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-mistralai-mistral-5-nano-1",
+      "result_sha256": "b89106771d3032a44ef47d5dd585ffa1cf41a1e2a70678e1848725cab99f9d86",
+      "log_sha256": "ff02935138b448e80880054f7d29ca4483dbb3b7252769a72f01a9a110744726",
+      "transcript_sha256": "8c3f5fba85e52c86f082cbbb19120146b3ea983d01ae939d9af8872efbf9ca50",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.009548865
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-mistralai-mistral-5-nano-2",
+      "result_sha256": "519769e62d66b2340a5f654dc4546159a276ee3e2a8a8929f6caff1cb3befc74",
+      "log_sha256": "2b3ab7fc7229d54feecc598d1a2d474a04cc4792b9f7e0282fcaeefd205c0055",
+      "transcript_sha256": "e42a530d6aa6cc136f534a17af49d3cc08b1cc6dda9461fe1a22e34deae11089",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.015288075
+    },
+    {
+      "run_id": "021-discourse-shared-uploads-mistralai-mistral-5-nano-3",
+      "result_sha256": "699c69afb38a2016c4da566b8291867a2fc3c2436c90cdcdb2e238f51d7c25c7",
+      "log_sha256": "cc98e613018669afbf6c46f5ad021789a2bce7c9f50a36c459d596cd5759cd42",
+      "transcript_sha256": "146c6ac71f815107bd8ca97546b9c88d09a1715067786600680939f918d490d7",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.013676752500000002
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-mistralai-mistral-5-flash-1",
+      "result_sha256": "d0e352c62044ab24a54e18bacc7abf66907b05507d9f8e363adbab4e798f5319",
+      "log_sha256": "1c2928054563744e4721b0cb6062125076a543b82cc57d7fd414e4ab218843aa",
+      "transcript_sha256": "8d326be9a24ed2f033abf1fcd010788159fc80b133098d69b84d6fab70b94da5",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.014904395000000003
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-mistralai-mistral-5-flash-2",
+      "result_sha256": "96ee76e601a5eeec1b0ce6cd69ce3f71fefec7b1c2e1d6bb2e1fba9c8c4f900e",
+      "log_sha256": "bf69560240363b39c336feace3df55e2c5afb3e513fe9bec0292e628800de508",
+      "transcript_sha256": "b4b8d92bde9262dc68f5f2d8808973b705b7c1d8b06b5bd830534c87fa3e8e07",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.010860934999999999
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-mistralai-mistral-5-flash-3",
+      "result_sha256": "c2d99b344be15dec79777511e17cfd5d66b9de63de58874e971e71b472d6893c",
+      "log_sha256": "7fab8ab9c7b5df529c9cf6fd08974574004b65a10c8b4d82900ae6bd61705f6c",
+      "transcript_sha256": "5730cd02b5b435fda29c5093a97e2aaa5ec38be7cc07afb91793cd5d029c969a",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.008983855
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-mistralai-mistral-5-nano-1",
+      "result_sha256": "c62cadce574c5d6682b05c857094d2e4f8a12c1a8a63af1d0b6e32c988de3142",
+      "log_sha256": "b393c1dd53336c2035bc14fe2437a87788a0e0776fd21b7caccbfbcb0fa944e5",
+      "transcript_sha256": "472a27dec6a0e24b1dbbfcf7c2b463c155967e69e8145ae9fa8343bf9b14aa4c",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.006440249999999999
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-mistralai-mistral-5-nano-2",
+      "result_sha256": "2ad2f58cb4388d2c12e4618b59a25c2bf67327f9444736dda2d5d13505bebbef",
+      "log_sha256": "269969989bd5a23c5f960db3d8d17316ad684d7fac441fe38397a92c2a3f2430",
+      "transcript_sha256": "a7520e7f9dcae63b529230eac0637f43848c4176aadb26fdb234cfc3f3865b47",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0046051425
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-mistralai-mistral-5-nano-3",
+      "result_sha256": "d0f45e9c3821cf7d610b1eaa5e6e61e3d15cc6eb2eb4be09b66096ef8639c8ad",
+      "log_sha256": "b4fb43a74dba0a61b8238cfd8a6043962e3d409bc70cdd126b56d85382e1048b",
+      "transcript_sha256": "0c54237cba05cbb6b27e167454081d3ad374ea85c18b7736646bbb57d24bbe73",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.00573324
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-mistralai-mistral-5-flash-1",
+      "result_sha256": "21ea1e31d115673e4b173ea814a54b1ee077cc422515e2541f820609ceaaac9c",
+      "log_sha256": "fc4737d31c48b315f451bd002f046a75b01dbfccfb3d2d74ac40359623a70420",
+      "transcript_sha256": "b8b290273c20e3d74eb985b48e0ca9b7929c0c06fd0453ffe148957c2f33ef38",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.012351445
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-mistralai-mistral-5-flash-2",
+      "result_sha256": "0a619b9d63abc836d954a96d8c46ad1b9173a7fc303eaa087bb7e5c94c26f961",
+      "log_sha256": "e67b0007264f65e7b21ce4580c9f461c42a20f33a6c18216636e5d9e2abda5d5",
+      "transcript_sha256": "7c7c5b35fdcef55fd0b0f6d623e213d67ac1209c83ac1ec119f5674a9f8e5017",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.034354745
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-mistralai-mistral-5-flash-3",
+      "result_sha256": "d21622f083ddb3c35602c151aba37768b28e16bb769ddb9fab7814217e87f5f5",
+      "log_sha256": "d16a149cde9be299cdaf16231b4b790c1461f3fa632b68d9537710a1b45f7445",
+      "transcript_sha256": "3db684a4b9be7e619055531f486ab0784958696292dabb3873bf6a1d212341ec",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.008932409999999998
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-mistralai-mistral-5-nano-1",
+      "result_sha256": "7559d16d2554320b537f49110a9d14d51ebe16467b5b4561560b5aed294d10f2",
+      "log_sha256": "54580933dc5bbcb3bf58bfca463cdb8efc1fce33ea978bd6e76c3b0eaac97722",
+      "transcript_sha256": "8e8985df11a6f217c6773809cdced8bd5d19d8dcd9dd7ba8cb45c64edd654105",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.008835187499999998
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-mistralai-mistral-5-nano-2",
+      "result_sha256": "4e0e6094da56c61972da706d8368cf9105c3f25a429f1ab832fba2260edf5fc9",
+      "log_sha256": "5662bf1fa39ea6002d70bc36e331f2492ae50d9829107ff040c2d465112e8fca",
+      "transcript_sha256": "75580943810b154d88263d5e6e2222823d62b0897c9ab2351bb7f7a2062acd1c",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0172639875
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-mistralai-mistral-5-nano-3",
+      "result_sha256": "a1634fd1c7e46a58c82235fdd93d537916bd4bff728851f81394342b1a8784bc",
+      "log_sha256": "1a73d4a45662e4f3c69a8c647abf6b3f449ab69f5811ed7a619f6999a563d05b",
+      "transcript_sha256": "05d8b26424bad3fb15893a4d5979b89e729d0239ea10d2984545f55600bef6c4",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.00597972
+    },
+    {
+      "run_id": "019-rust-fd-leak-mistralai-mistral-5-flash-3",
+      "result_sha256": "d5a2f4ff5ae9a1b06756c540beff6094292697dfabf0aadb852fd110a45d71c3",
+      "log_sha256": "4bb057d2627ee96101e845e63f65f3dfbaa633c8c72d220cb86c489c696a3d41",
+      "transcript_sha256": "b6ec7096c07e2cd08e3745d3b9128d6f8e0c958931ef9dca0ef18c46d43294a0",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.012614954999999999
+    }
+  ]
+}

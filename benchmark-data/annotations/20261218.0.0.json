@@ -1,0 +1,27 @@
+{
+  "title": "Mistral 5 Flash and Nano on eight-scenario Core",
+  "description": "Flash passed 24 of 24 attempts and Nano passed 23 of 24 on Core 2026.10.15. Nano had a lower median runtime and lower reported inference cost.",
+  "input_mode": "text",
+  "model_order": ["mistralai/mistral-5-flash", "mistralai/mistral-5-nano"],
+  "model_labels": {
+    "mistralai/mistral-5-flash": "Mistral 5 Flash",
+    "mistralai/mistral-5-nano": "Mistral 5 Nano"
+  },
+  "agent_harness": {
+    "id": "claux",
+    "label": "Claux",
+    "version": "v20261014.0.0",
+    "provider": "OpenRouter",
+    "billing": "api"
+  },
+  "notes": [
+    "Core 2026.10.15 covers eight scenarios. The later 11-scenario Core suite has a separate score group. Smoke trials are excluded.",
+    "Host harness 23 ran three attempts per scenario with a 900-second deadline, up to two concurrent VMs and default reasoning. The snapshot includes a local proxy change for OpenCode headers. Both models used OpenRouter.",
+    "The runner resumed from the frozen snapshot after an interruption. One Flash Rust trial required a fresh VM after setup failed before inference. All 48 scored results match the raw result files and lifecycle logs.",
+    "Costs cover provider-reported inference for scored trials. Three attempts per scenario give limited evidence about reliability."
+  ],
+  "observations": [
+    "Median agent duration was 67.5 seconds for Flash and 50 seconds for Nano. Reported inference costs totaled $0.32168 for Flash and $0.18278 for Nano.",
+    "Nano passed the immediate and service-restart checks on Discourse shared uploads attempt 2. The controller could not reconnect after reboot. This counts as a failure and the cause remains uncertain."
+  ]
+}
