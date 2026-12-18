@@ -1,0 +1,27 @@
+{
+  "title": "Mistral 5 Flash and Nano on Smoke",
+  "description": "Both models passed all three Smoke scenarios. Each model made one attempt per scenario.",
+  "input_mode": "text",
+  "model_order": [
+    "mistralai/mistral-5-flash",
+    "mistralai/mistral-5-nano"
+  ],
+  "model_labels": {
+    "mistralai/mistral-5-flash": "Mistral 5 Flash",
+    "mistralai/mistral-5-nano": "Mistral 5 Nano"
+  },
+  "agent_harness": {
+    "id": "claux",
+    "label": "Claux",
+    "version": "v20261014.0.0",
+    "provider": "OpenRouter",
+    "billing": "api"
+  },
+  "notes": [
+    "Both models used Claux v20261014.0.0 via OpenRouter with default reasoning, host harness 23 and a 900-second agent deadline. Costs cover provider-reported inference.",
+    "Smoke 20260821.0.0 ran with up to two concurrent VMs. All six repairs passed immediate, service-restart and reboot checks."
+  ],
+  "observations": [
+    "Median agent duration was 71 seconds for Flash and 42 seconds for Nano. This preview uses a single attempt per scenario and is separate from Core and Core Hard."
+  ]
+}

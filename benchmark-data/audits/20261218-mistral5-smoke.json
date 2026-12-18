@@ -1,0 +1,127 @@
+{
+  "summary_sha256": "04849b644717d0f85a666130efeeaac443732a740453d813454ca23a91985d91",
+  "execution_snapshot": {
+    "schema_version": 1,
+    "host_harness_sha256": "2c789c8e246766fc628e55981c01f7fce10716b20f98f60b5b0bfbaedd1c9bb1",
+    "scenario_packs": [
+      {
+        "id": "ducks/replaybook-infra",
+        "version": "20261015.0.1",
+        "sha256": "36ed821054886bac75f3497fd313947eb3860eab6932cdc8d6489616ecd3574a",
+        "git_commit": "2b4884ea328c596e944547211124b187c04c7802"
+      }
+    ],
+    "selected_scenarios": [
+      {
+        "id": "001-nginx-502-host",
+        "version": 1,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "d4c06ab5021d607f8f78ece8851ec467da317e7c35fa30f0e025aecfdcd9b721"
+      },
+      {
+        "id": "024-discourse-interrupted-deploy",
+        "version": 1,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "c9dfdd5a1a9dae87fb9b94aabcb52b75889d631432d040a3a4a67c6651d33c7b"
+      },
+      {
+        "id": "028-nix-store-disk-pressure",
+        "version": 1,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "39e10e2d46bda3d3873578156561f83edd047b0b1a21242f584b0cb35fc80ed7"
+      }
+    ],
+    "agent_adapter_sha256": null,
+    "agent_payload_sha256": null,
+    "agent_config_sha256": null,
+    "agent_env_sha256": null,
+    "claux_binary_sha256": null,
+    "benchmark_manifest_sha256": "10bf2e4efb3a1de60b17310404e58c09e0f78ee6adda31c38eb679848e04188e"
+  },
+  "trials": [
+    {
+      "run_id": "001-nginx-502-host-mistralai-mistral-5-flash-1",
+      "result_sha256": "a9f1be2c4bb5e3c18155a5bd4aa156bebd96306e81cfb7871adc343e401cec06",
+      "log_sha256": "8a108e2a6d00c78a34954d073a31702f5de2c45b76f1529ca560a977d283556f",
+      "transcript_sha256": "7cb53115a823f1393727bbe7d56a50979a25ef9e2929e53ec3c38af787af8b2f",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.01051025
+    },
+    {
+      "run_id": "001-nginx-502-host-mistralai-mistral-5-nano-1",
+      "result_sha256": "4556582eb03a63120443468943b364521f0268ad30cdbf44bc1d24875eb76f9e",
+      "log_sha256": "fc31b84ce034712ed03f4df71556f3b8927babad64f045635fc3daea710addef",
+      "transcript_sha256": "73295c07a58ed29ec2f1434b860f08f046428229ae17da310661da9a4f8ee7ba",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0050316225
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-mistralai-mistral-5-flash-1",
+      "result_sha256": "be1f09670ef11fd3038968715e78b40bfd57684ea71837992977d8b2ad3c6261",
+      "log_sha256": "f3fe0fb2482adb1e3cbf7508d25da55c6fdad1776ed219c12d18bb81bf415d70",
+      "transcript_sha256": "01834b143bbcea2cdb5ebd551a40be746412a9e24d9fcc158cda68cb1f40974d",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.015960674999999997
+    },
+    {
+      "run_id": "024-discourse-interrupted-deploy-mistralai-mistral-5-nano-1",
+      "result_sha256": "3a2c8bafc093de02cef90c42d270caa61281092c39eac43d9e7e5de14e1e9d48",
+      "log_sha256": "ee856f3eef6a45382b2b55c77ec225bc4717ad9ded51fe13f3c43326e5965187",
+      "transcript_sha256": "ad3700070b7d5e6cb3fe5eb86733219248a81c7ae40f7e57a635756428a6c490",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.004121385
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-mistralai-mistral-5-flash-1",
+      "result_sha256": "517ad875f1576fda60572e14f5a75f19562e91687614680c09c3c06ef7d2766e",
+      "log_sha256": "6d957c01df36f6a3316e3eee6b8ae33773850be53661b618697db6089ecdc20a",
+      "transcript_sha256": "0c1a130dbbd2701c706e885409a0c53f549a7907932614bc24f3edaaeb7be2e4",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.010592805
+    },
+    {
+      "run_id": "028-nix-store-disk-pressure-mistralai-mistral-5-nano-1",
+      "result_sha256": "233f6da926d80eca764b8f63fc718e4ec7838d0b861c92513f58ce2d7792a418",
+      "log_sha256": "97fcb0a2661579df064b885b929e93f10c43c134389ca0f0ba98199545209268",
+      "transcript_sha256": "161d95601dbbca480197a49bd2066d5971faa1f53165eebe2591dcbceb351f6c",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.008834775
+    }
+  ]
+}

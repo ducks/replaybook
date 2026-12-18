@@ -35,7 +35,43 @@
 <h2>Repairs, timing and cost</h2>
 <div class="table-scroll"><table>
 <thead><tr><th>Scenario</th><th>Release</th><th>Provider / reasoning</th><th>Repairs</th><th>Median time</th><th>Known cost</th><th>Evidence</th></tr></thead>
-<tbody><tr><th>028-nix-store-disk-pressure v1<small>core</small></th>
+<tbody><tr><th>Reservation write contention v1<small>frontier</small></th>
+<td>20261218.0.2</td><td>OpenRouter / Default</td>
+<td>3/3<small>0 unavailable</small></td>
+<td>76s</td>
+<td>$0.0193<small>3/3 trials report cost</small></td>
+<td><a href="benchmark-evidence.html?release=20261218.0.2&amp;model=mistralai/mistral-5-nano&amp;provider=OpenRouter&amp;reasoning=Unspecified">Inspect attempts →</a></td></tr>
+<tr><th>Notification outbox rollout v1<small>frontier</small></th>
+<td>20261218.0.2</td><td>OpenRouter / Default</td>
+<td>3/3<small>0 unavailable</small></td>
+<td>33s</td>
+<td>$0.0146<small>3/3 trials report cost</small></td>
+<td><a href="benchmark-evidence.html?release=20261218.0.2&amp;model=mistralai/mistral-5-nano&amp;provider=OpenRouter&amp;reasoning=Unspecified">Inspect attempts →</a></td></tr>
+<tr><th>Checkout dependency rollout v1<small>frontier</small></th>
+<td>20261218.0.2</td><td>OpenRouter / Default</td>
+<td>0/3<small>0 unavailable</small></td>
+<td>30s</td>
+<td>$0.0129<small>3/3 trials report cost</small></td>
+<td><a href="benchmark-evidence.html?release=20261218.0.2&amp;model=mistralai/mistral-5-nano&amp;provider=OpenRouter&amp;reasoning=Unspecified">Inspect attempts →</a></td></tr>
+<tr><th>028-nix-store-disk-pressure v1<small>smoke</small></th>
+<td>20261218.0.1</td><td>OpenRouter / Default</td>
+<td>1/1<small>0 unavailable</small></td>
+<td>60s</td>
+<td>$0.0088<small>1/1 trials report cost</small></td>
+<td><a href="benchmark-evidence.html?release=20261218.0.1&amp;model=mistralai/mistral-5-nano&amp;provider=OpenRouter&amp;reasoning=Unspecified">Inspect attempts →</a></td></tr>
+<tr><th>024-discourse-interrupted-deploy v1<small>smoke</small></th>
+<td>20261218.0.1</td><td>OpenRouter / Default</td>
+<td>1/1<small>0 unavailable</small></td>
+<td>42s</td>
+<td>$0.0041<small>1/1 trials report cost</small></td>
+<td><a href="benchmark-evidence.html?release=20261218.0.1&amp;model=mistralai/mistral-5-nano&amp;provider=OpenRouter&amp;reasoning=Unspecified">Inspect attempts →</a></td></tr>
+<tr><th>001-nginx-502-host v1<small>smoke</small></th>
+<td>20261218.0.1</td><td>OpenRouter / Default</td>
+<td>1/1<small>0 unavailable</small></td>
+<td>28s</td>
+<td>$0.0050<small>1/1 trials report cost</small></td>
+<td><a href="benchmark-evidence.html?release=20261218.0.1&amp;model=mistralai/mistral-5-nano&amp;provider=OpenRouter&amp;reasoning=Unspecified">Inspect attempts →</a></td></tr>
+<tr><th>028-nix-store-disk-pressure v1<small>core</small></th>
 <td>20261218.0.0</td><td>OpenRouter / Default</td>
 <td>3/3<small>0 unavailable</small></td>
 <td>73s</td>
