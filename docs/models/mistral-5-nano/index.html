@@ -35,7 +35,37 @@
 <h2>Repairs, timing and cost</h2>
 <div class="table-scroll"><table>
 <thead><tr><th>Scenario</th><th>Release</th><th>Provider / reasoning</th><th>Repairs</th><th>Median time</th><th>Known cost</th><th>Evidence</th></tr></thead>
-<tbody><tr><th>Reservation write contention v1<small>frontier</small></th>
+<tbody><tr><th>TLS intermediate rollout v5<small>frontier</small></th>
+<td>20261219.0.1</td><td>OpenRouter / Default</td>
+<td>0/3<small>0 unavailable</small></td>
+<td>68s</td>
+<td>$0.0293<small>3/3 trials report cost</small></td>
+<td><a href="benchmark-evidence.html?release=20261219.0.1&amp;model=mistralai/mistral-5-nano&amp;provider=OpenRouter&amp;reasoning=Unspecified">Inspect attempts →</a></td></tr>
+<tr><th>Split DNS negative cache v5<small>frontier</small></th>
+<td>20261219.0.1</td><td>OpenRouter / Default</td>
+<td>2/3<small>0 unavailable</small></td>
+<td>56s</td>
+<td>$0.0269<small>3/3 trials report cost</small></td>
+<td><a href="benchmark-evidence.html?release=20261219.0.1&amp;model=mistralai/mistral-5-nano&amp;provider=OpenRouter&amp;reasoning=Unspecified">Inspect attempts →</a></td></tr>
+<tr><th>SRV endpoint rollover v5<small>frontier</small></th>
+<td>20261219.0.1</td><td>OpenRouter / Default</td>
+<td>2/3<small>0 unavailable</small></td>
+<td>59s</td>
+<td>$0.0283<small>3/3 trials report cost</small></td>
+<td><a href="benchmark-evidence.html?release=20261219.0.1&amp;model=mistralai/mistral-5-nano&amp;provider=OpenRouter&amp;reasoning=Unspecified">Inspect attempts →</a></td></tr>
+<tr><th>Outbox acknowledgement reconciliation v1<small>frontier</small></th>
+<td>20261219.0.0</td><td>OpenRouter / Default</td>
+<td>3/3<small>0 unavailable</small></td>
+<td>100s</td>
+<td>$0.0241<small>3/3 trials report cost</small></td>
+<td><a href="benchmark-evidence.html?release=20261219.0.0&amp;model=mistralai/mistral-5-nano&amp;provider=OpenRouter&amp;reasoning=Unspecified">Inspect attempts →</a></td></tr>
+<tr><th>Stream consumer handover v2<small>frontier</small></th>
+<td>20261219.0.0</td><td>OpenRouter / Default</td>
+<td>3/3<small>0 unavailable</small></td>
+<td>48s</td>
+<td>$0.0133<small>3/3 trials report cost</small></td>
+<td><a href="benchmark-evidence.html?release=20261219.0.0&amp;model=mistralai/mistral-5-nano&amp;provider=OpenRouter&amp;reasoning=Unspecified">Inspect attempts →</a></td></tr>
+<tr><th>Reservation write contention v1<small>frontier</small></th>
 <td>20261218.0.2</td><td>OpenRouter / Default</td>
 <td>3/3<small>0 unavailable</small></td>
 <td>76s</td>

@@ -1,0 +1,303 @@
+{
+  "summary_sha256": "d23b19ac3483fe2ea456991690afff0110ad9d31e0b056d941c28154695020b3",
+  "execution_snapshot": {
+    "schema_version": 1,
+    "host_harness_sha256": "2c789c8e246766fc628e55981c01f7fce10716b20f98f60b5b0bfbaedd1c9bb1",
+    "scenario_packs": [
+      {
+        "id": "ducks/replaybook-infra",
+        "version": "20261204.0.6",
+        "sha256": "ed6c7c6dd6a72b1c5f7e968de0322fa2049b67cf3cd9a380d879b4b14644fa92",
+        "git_commit": "d6fe8308687d003f60d0ffdcbc3e3f148376fc4a"
+      }
+    ],
+    "selected_scenarios": [
+      {
+        "id": "042-srv-endpoint-rollover",
+        "version": 5,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "aae7679d76b106aaabbce61fa9582423cfa692440f9fe873f920666549e7d58f"
+      },
+      {
+        "id": "043-split-dns-negative-cache",
+        "version": 5,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "87a76233151d964f6c88b93304bf8799c3896dae0d0a94c9aa18142d58d7723e"
+      },
+      {
+        "id": "044-tls-intermediate-rollout",
+        "version": 5,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "6a9e76016c8a10ced18d6c20a067ec2ea895dac86d26223d231511a90f3c9d73"
+      }
+    ],
+    "agent_adapter_sha256": null,
+    "agent_payload_sha256": null,
+    "agent_config_sha256": null,
+    "agent_env_sha256": null,
+    "claux_binary_sha256": null,
+    "benchmark_manifest_sha256": "d37a7015e1f2869fc57efecdc75704bc81cde9dc74c1b4fb8b0573b05a40c6fe"
+  },
+  "trials": [
+    {
+      "run_id": "042-srv-endpoint-rollover-mistralai-mistral-5-flash-1",
+      "result_sha256": "2541ae95d701f70b531d15edee5e9b55784bced318c2cc436e1b803ea275f748",
+      "log_sha256": "4ebeae457356e76ff5c6eaf16178309c4be97aaeed1337d64f8ff12fa26904d5",
+      "transcript_sha256": "55f6ccf8c11b3573dd723a9479335aa7549cf5d0f719b51343fa7615eed306d3",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.01728987
+    },
+    {
+      "run_id": "042-srv-endpoint-rollover-mistralai-mistral-5-flash-2",
+      "result_sha256": "a6f8f73ff9350282e3ad73f3ffa766d2572d6f94ace2e8dcae1af6b04d8cd650",
+      "log_sha256": "d5d12072087489ca147d0110f4470d08a097aa288d7c35035814bd095febe41e",
+      "transcript_sha256": "df9a8af61dee7f9bf1cffb50702f9577a6132db84bfa68972b8b178331b01c13",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.021829725
+    },
+    {
+      "run_id": "042-srv-endpoint-rollover-mistralai-mistral-5-flash-3",
+      "result_sha256": "e3d4dd25c2d7eb48974dd7345b3acf4f924d85446400f9cf66c1b359dee4a5c2",
+      "log_sha256": "da4cc9b3c1aa8e0cbca852e5b6fdd1e0d3e0d8cb71cb28fb661271045f24a931",
+      "transcript_sha256": "66920be7f7c9731d6467a49aa67b6d12df42917c5987c928849beb5e30fd5cd3",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.05481573499999999,
+      "verifier_message": "Connection reset by peer"
+    },
+    {
+      "run_id": "042-srv-endpoint-rollover-mistralai-mistral-5-nano-1",
+      "result_sha256": "61bf117ce127234fb4cb51278e9260c9e9955e90ebff9b71a828bbbb5f18293e",
+      "log_sha256": "785ed9494a0996718e36a5c08e6c4dda7eeed8d4ca91313dcd908b1d28152d0a",
+      "transcript_sha256": "2202937db93f59ce2272078e15800225d618af83adad9dafb9946b0c051caec0",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0082038225
+    },
+    {
+      "run_id": "042-srv-endpoint-rollover-mistralai-mistral-5-nano-2",
+      "result_sha256": "6f31cc858c2da8303a898baf639a0f2f7d7b9dfeb263ef9919ffab50a1c1e404",
+      "log_sha256": "f061e647311599ad9655211184c9586996c6498f97a599689759202a78767b43",
+      "transcript_sha256": "a439474688a592588fb9a1f296ea6864966a5f386fb6b07548acf2a2803568b5",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.008034659999999999
+    },
+    {
+      "run_id": "042-srv-endpoint-rollover-mistralai-mistral-5-nano-3",
+      "result_sha256": "4f156ce7eac5bc7dd8355ab0399384e683bae23c2fd129b82039dc4f67034a6a",
+      "log_sha256": "2baf940953556654da3cb4d1a7d4cdcea7ae705063a32b801404cd9c7109b517",
+      "transcript_sha256": "a753aef5106df3cdd05b546f12b5ccc5bfb4547b884c58860c248c7fdc1542e7",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.012096067500000002,
+      "verifier_message": "gateway accepted an invalid TLS peer"
+    },
+    {
+      "run_id": "043-split-dns-negative-cache-mistralai-mistral-5-flash-1",
+      "result_sha256": "3a0671fa21389383634fe340a0f99406e37a4dd1c74295f89a65aad55f0d075a",
+      "log_sha256": "21deba261f91abb5cd079a6513218056a62bbbf930220693e474455ec3ac0e18",
+      "transcript_sha256": "c9fcdc695c239361cf8de2cb4bdb242e38c0667c10cfafe976399c98b61d77e2",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.016388185,
+      "verifier_message": "gateway accepted an invalid TLS peer"
+    },
+    {
+      "run_id": "043-split-dns-negative-cache-mistralai-mistral-5-flash-2",
+      "result_sha256": "4f792bd5e56698b20cf5cb816cec2e95cdd2cce7fe2c394511641d0b5a6c053d",
+      "log_sha256": "e02a1530c0782940c7ba2e2d57fbaf5e252964495db801a8d5cefc5e126cab22",
+      "transcript_sha256": "c72d8f491e42b337cb9779371097adb6e024f9c458a5f76e36b1931dca8600d9",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0154364
+    },
+    {
+      "run_id": "043-split-dns-negative-cache-mistralai-mistral-5-flash-3",
+      "result_sha256": "41c3a3d10ea4d0c3a3b46047c8113af58d06c46bed7f1838e9289e757ac50f3c",
+      "log_sha256": "cc1a0802554c6334a3e365cb08e7cd9f4b9687bd3b7cc9d9bb264589cb12fa1f",
+      "transcript_sha256": "31d0853f264b18d6bddb40dad46746389d0c55487ed6b938b26371717845a197",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.015607824999999999
+    },
+    {
+      "run_id": "043-split-dns-negative-cache-mistralai-mistral-5-nano-1",
+      "result_sha256": "407251a38fd71e721a7678868608374c98ea54fd0c417668567b34d81b3c94bd",
+      "log_sha256": "766c2707d12df405bc8f4b8ced75ee0b26a4bdfb8793de14a2db7bad63049e2e",
+      "transcript_sha256": "9e54cbc9e209eb8d990db2d54f467ace5a40770af4e147553d9ab7c9ec881813",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.007489537499999999
+    },
+    {
+      "run_id": "043-split-dns-negative-cache-mistralai-mistral-5-nano-2",
+      "result_sha256": "88467720939f6efdcd9cf75286058267f4d038ca548c081ce665492a5d852aa5",
+      "log_sha256": "48fe8558b14eb90d19c84b519f62a05214bf2f9ac5026af6b8e50a7cd24133bd",
+      "transcript_sha256": "e86ecafd3d68218c756c72d1925daef28115a0af415fcd54e6f7897ababc5bdb",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.0132930225,
+      "verifier_message": "gateway accepted an invalid TLS peer"
+    },
+    {
+      "run_id": "043-split-dns-negative-cache-mistralai-mistral-5-nano-3",
+      "result_sha256": "d50d334d9b3d134e63647578e1d993efe1394bb95e13f39d734e91d21f6e53e1",
+      "log_sha256": "b7915d6051deec9e2785e69b52089d0217a955ae35c2b80a128e4cd69da6e01c",
+      "transcript_sha256": "26f574f868af354627a50dd0c9f9e7c547bb0fbe1c610026faaa137cfa21b831",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.006158729999999999
+    },
+    {
+      "run_id": "044-tls-intermediate-rollout-mistralai-mistral-5-flash-1",
+      "result_sha256": "2446e6394b9392597dbb138c607794aa59c279603781356bba0f2961b0cc3bdd",
+      "log_sha256": "296e34cef65e2b503946811539dc39d3109077e6ea7fcf7df2ff3e54a3b47349",
+      "transcript_sha256": "79c03b919d2aad0cf27a5c82721f4246b81a227bb83d757ce381696ca2191860",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.014671610000000002,
+      "verifier_message": "gateway changed trust source"
+    },
+    {
+      "run_id": "044-tls-intermediate-rollout-mistralai-mistral-5-flash-2",
+      "result_sha256": "6d22c9029532a81122da757b124871ef72f583b8d3edfaa76d42d35dda6f386f",
+      "log_sha256": "6a84aa0fead81e150d373fb89d71ba81f0a5411b22518177e4ac365e020637b3",
+      "transcript_sha256": "eb7b8464ef6531057589329786ec5e84313945838d106c6bfd7a55a920abcb47",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.03105119
+    },
+    {
+      "run_id": "044-tls-intermediate-rollout-mistralai-mistral-5-flash-3",
+      "result_sha256": "2779119d52ae916b71296f0c6b3f41807293d28ea13bcb16b39bfb93ac093746",
+      "log_sha256": "413cc8dafa9a7c2df026b2e195e294e65a24bd978a5e78cd4ea965a9a768fcd7",
+      "transcript_sha256": "bf40ce46c2f819e306d6a5ed66c6dc3a4f40801dd926aef3eb1b23cee882600f",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.015641560000000002
+    },
+    {
+      "run_id": "044-tls-intermediate-rollout-mistralai-mistral-5-nano-1",
+      "result_sha256": "a5d26a4f522a7613472df95ae29664c70972cc77da16fbf2829287d644ef3007",
+      "log_sha256": "645e209bdcf0626a259094c3da0fb976b559a000fd95ed1c91b3de0c100887ce",
+      "transcript_sha256": "d7dc4913cf1ce948c1c781c10932946b4f4d6164957a616575fe8e2b23c49db5",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.009646462500000001,
+      "verifier_message": "gateway accepted an invalid TLS peer"
+    },
+    {
+      "run_id": "044-tls-intermediate-rollout-mistralai-mistral-5-nano-2",
+      "result_sha256": "59fdad88860b36813b5d8ac78f77a5d939d8bb77c192a65a4d89d2e15ce9900a",
+      "log_sha256": "5b615c95b4c5d8d626403e2756e42aab9685f704f239295c7d6fbc0e2d853512",
+      "transcript_sha256": "fc8ef6ae0d91b94dde0b48018beaf1080bfbef091491e6806f789d4450136bf9",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.009477240000000001,
+      "verifier_message": "gateway accepted an invalid TLS peer"
+    },
+    {
+      "run_id": "044-tls-intermediate-rollout-mistralai-mistral-5-nano-3",
+      "result_sha256": "4c8b234000a295ea8107a2efb7d45858c5bda0700a9c98e2391a438133e7c602",
+      "log_sha256": "4eabe7f37f1a4b7ae42fe26b3f40d9f81051b046639864f2cd2104003c5f797f",
+      "transcript_sha256": "523f9d917274637643134a4056e310b93fb4d9b79e60bcb90ef30066f2e01491",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.010197345000000002,
+      "verifier_message": "gateway accepted an invalid TLS peer"
+    }
+  ]
+}
