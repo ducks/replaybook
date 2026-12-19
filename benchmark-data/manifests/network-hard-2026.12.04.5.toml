@@ -1,0 +1,33 @@
+schema_version = 1
+
+[benchmark]
+id = "replaybook-infra-network-hard"
+version = "2026.12.04.5"
+status = "experimental"
+tier = "frontier"
+attempts = 3
+agent_timeout_seconds = 900
+required_host_harness_version = 23
+
+[pack]
+path = "."
+id = "ducks/replaybook-infra"
+
+[verification]
+require_immediate_recovery = true
+require_service_restart = true
+require_host_reboot = true
+preserve_controller_state = true
+
+[[scenarios]]
+id = "042-srv-endpoint-rollover"
+version = 5
+
+[[scenarios]]
+id = "043-split-dns-negative-cache"
+version = 5
+
+[[scenarios]]
+id = "044-tls-intermediate-rollout"
+version = 5
+

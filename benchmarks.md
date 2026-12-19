@@ -9,20 +9,20 @@ with different scenario sets, verifier versions, agent harnesses, or attempt
 counts should not be compared as if they were one controlled experiment.
 
 <!-- replaybook:current-benchmark:start -->
-## Mistral 5 Flash and Nano on experimental Core Hard
+## Mistral 5 Flash and Nano on Network Hard
 
-Flash passed 7 of 9 trials and Nano passed 6 of 9. Both models passed all three reservation trials. Different host conditions limit the notification comparison.
+Flash passed 6 of 9 trials and Nano passed 4 of 9. The TLS intermediate rollout accounted for the two-trial difference.
 
-Benchmark release: `20261218.0.2`
+Benchmark release: `20261219.0.1`
 Benchmark tier: `frontier`
 
-Scenario packs: `ducks/replaybook-infra@20261028.0.0`
+Scenario packs: `ducks/replaybook-infra@20261204.0.6`
 
 | Model | Durable repairs | Pass rate | Median | Known cost | Cost per repair |
 |---|---:|---:|---:|---:|---:|
-| Mistral 5 Flash · openrouter | 7/9 | 78% | 1:27 | $0.0973 | $0.0139 |
-| Mistral 5 Nano · openrouter | 6/9 | 67% | 0:37 | $0.0468 | $0.0078 |
-| **Total** | **13/18** | **72%** | **1:04** | **$0.1441** | **$0.0111** |
+| Mistral 5 Flash · openrouter | 6/9 | 67% | 2:11 | $0.2027 | $0.0338 |
+| Mistral 5 Nano · openrouter | 4/9 | 44% | 0:59 | $0.0846 | $0.0211 |
+| **Total** | **10/18** | **56%** | **1:16** | **$0.2873** | **$0.0287** |
 
 ### Execution recording
 
@@ -30,35 +30,36 @@ Medians across trials with execution recording. Round time sums recorded model/a
 
 | Model | Recorded | Rounds | Round time | Tools | Tool time | First non-read | After non-read |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Mistral 5 Flash · openrouter | 9/9 | 16 | 1:07 | 27 | 0:10 | 0:04 | 1:22 |
-| Mistral 5 Nano · openrouter | 9/9 | 15 | 0:27 | 26 | 0:05 | 0:03 | 0:33 |
+| Mistral 5 Flash · openrouter | 9/9 | 22 | 1:54 | 44 | 0:08 | 0:05 | 2:04 |
+| Mistral 5 Nano · openrouter | 9/9 | 20 | 0:50 | 40 | 0:05 | 0:03 | 0:55 |
 
-Flash passed all three checkout trials. Nano returned HTTP 502 once during immediate verification and twice after reboot.
+Both models passed two of three trials each on SRV rollover and split DNS. Flash passed two TLS intermediate rollouts. Nano failed all three.
 
-Flash passed one notification trial. The other two timed out during immediate verification. Both count as failures. Nano passed all three notification trials with one VM running at a time.
+In all five Nano failures and one Flash failure, the gateway returned HTTP 200 during an invalid TLS peer check. This observation alone does not identify the cause.
 
-Median agent duration was 87 seconds for Flash and 37 seconds for Nano. Three attempts per scenario give limited evidence about reliability.
+The other Flash failures involved a changed gateway trust source and a connection reset. All eight failed trials count toward the scores.
+
+Median agent runtime was 131 seconds for Flash and 59 seconds for Nano. Reported inference costs totaled $0.2027 for Flash and $0.0846 for Nano.
 
 ### Scenario breakdown
 
 | Scenario | Version | Mistral 5 Flash · openrouter | Mistral 5 Nano · openrouter |
 |---|---:|---:|---:|
-| Checkout dependency rollout | v1 | 3/3, 0:50 | 0/3, 0:30 |
-| Notification outbox rollout | v1 | 1/3, 1:37 | 3/3, 0:33 |
-| Reservation write contention | v1 | 3/3, 1:28 | 3/3, 1:16 |
+| SRV endpoint rollover | v5 | 2/3, 2:11 | 2/3, 0:59 |
+| Split DNS negative cache | v5 | 2/3, 2:07 | 2/3, 0:56 |
+| TLS intermediate rollout | v5 | 2/3, 2:21 | 0/3, 1:08 |
 
 ### Failure categories
 
 
 ### Source matrices
 
-- `mistral5-core-hard-20261218`: mistralai/mistral-5-flash, mistralai/mistral-5-nano; Replaybook `294001ec`
+- `mistral5-network-hard-20261218`: mistralai/mistral-5-flash, mistralai/mistral-5-nano; Replaybook `294001ec`
 
 ### Run notes
 
-- Both models used Claux v20261014.0.0 via OpenRouter with default reasoning, host harness 23 and a 900-second agent deadline. Costs cover provider-reported inference.
-- Core Hard 2026.10.28.1 is an experimental frontier suite with three attempts on each of three scenarios. Its results are separate from Core and Smoke.
-- The initial run used up to two VMs. Seven trials failed setup before inference during a period of high disk activity. Those seven ran again individually from the frozen snapshot. All eleven original evaluated outcomes were retained. Host load may have affected verification timeouts and runtime.
+- Three attempts per model and scenario ran one VM at a time with a 900-second agent deadline, host harness 23 and default reasoning. The frozen controller includes a local header change for OpenCode. Both models used OpenRouter.
+- All trials were evaluated on the first run. Costs cover provider-reported inference. These small samples describe this experimental suite only.
 
 <!-- replaybook:current-benchmark:end -->
 

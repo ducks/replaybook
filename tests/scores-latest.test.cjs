@@ -39,4 +39,12 @@ assert.equal(old.hidden, false); // explicit historical conditions remain availa
 assert.equal(sections[1].hidden, true);
 assert.equal(combined.hidden, true);
 assert.equal(grid.children.length, 0);
+const network = card('same-model', '20261219.0.1');
+sections.push(section('replaybook-infra-network-hard', 'network', [network]));
+selector.value = 'all-hard';
+context.showCohort();
+assert.deepEqual(grid.children.map(c => c.dataset.release), [hard.dataset.release]);
+selector.value = 'all-replaybook-infra-network-hard';
+context.showCohort();
+assert.deepEqual(grid.children.map(c => c.dataset.release), [network.dataset.release]);
 console.log('Latest-per-model score selection passed');

@@ -1,0 +1,35 @@
+{
+  "title": "Mistral 5 Flash and Nano on Network Hard",
+  "description": "Flash passed 6 of 9 trials and Nano passed 4 of 9. The TLS intermediate rollout accounted for the two-trial difference.",
+  "input_mode": "text",
+  "model_order": [
+    "mistralai/mistral-5-flash",
+    "mistralai/mistral-5-nano"
+  ],
+  "model_labels": {
+    "mistralai/mistral-5-flash": "Mistral 5 Flash",
+    "mistralai/mistral-5-nano": "Mistral 5 Nano"
+  },
+  "agent_harness": {
+    "id": "claux",
+    "label": "Claux",
+    "version": "v20261014.0.0",
+    "provider": "OpenRouter",
+    "billing": "api"
+  },
+  "notes": [
+    "Three attempts per model and scenario ran one VM at a time with a 900-second agent deadline, host harness 23 and default reasoning. The frozen controller includes a local header change for OpenCode. Both models used OpenRouter.",
+    "All trials were evaluated on the first run. Costs cover provider-reported inference. These small samples describe this experimental suite only."
+  ],
+  "observations": [
+    "Both models passed two of three trials each on SRV rollover and split DNS. Flash passed two TLS intermediate rollouts. Nano failed all three.",
+    "In all five Nano failures and one Flash failure, the gateway returned HTTP 200 during an invalid TLS peer check. This observation alone does not identify the cause.",
+    "The other Flash failures involved a changed gateway trust source and a connection reset. All eight failed trials count toward the scores.",
+    "Median agent runtime was 131 seconds for Flash and 59 seconds for Nano. Reported inference costs totaled $0.2027 for Flash and $0.0846 for Nano."
+  ],
+  "scenario_labels": {
+    "042-srv-endpoint-rollover": "SRV endpoint rollover",
+    "043-split-dns-negative-cache": "Split DNS negative cache",
+    "044-tls-intermediate-rollout": "TLS intermediate rollout"
+  }
+}

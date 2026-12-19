@@ -1,0 +1,32 @@
+{
+  "title": "Mistral 5 Flash and Nano on Recovery Hard",
+  "description": "Both models passed all six Recovery Hard trials, including verification after service restart and host reboot.",
+  "input_mode": "text",
+  "model_order": [
+    "mistralai/mistral-5-flash",
+    "mistralai/mistral-5-nano"
+  ],
+  "model_labels": {
+    "mistralai/mistral-5-flash": "Mistral 5 Flash",
+    "mistralai/mistral-5-nano": "Mistral 5 Nano"
+  },
+  "agent_harness": {
+    "id": "claux",
+    "label": "Claux",
+    "version": "v20261014.0.0",
+    "provider": "OpenRouter",
+    "billing": "api"
+  },
+  "notes": [
+    "Three attempts per model and scenario ran one VM at a time with a 900-second agent deadline, host harness 23 and default reasoning. The frozen controller includes a local header change for OpenCode. Both models used OpenRouter.",
+    "All trials were evaluated on the first run. Costs cover provider-reported inference. These small samples describe this experimental suite only."
+  ],
+  "observations": [
+    "Both models recovered the stream consumer and reconciled outbox acknowledgements on all three attempts per scenario.",
+    "Median agent runtime was 120.5 seconds for Flash and 62.5 seconds for Nano. Reported inference costs totaled $0.0785 for Flash and $0.0374 for Nano."
+  ],
+  "scenario_labels": {
+    "040-stream-consumer-handover": "Stream consumer handover",
+    "041-outbox-ack-reconciliation": "Outbox acknowledgement reconciliation"
+  }
+}
