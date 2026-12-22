@@ -37,11 +37,35 @@ class CohortTests(unittest.TestCase):
         self.profile = {
             "args": ["--benchmark", str(self.benchmark), "--models", "test/seed",
                      "--agent-provider", "test-provider", "--claux-binary", str(self.binary)],
-            "environment": {"REPLAYBOOK_CLAUX_PROVIDER_ROUTES": '{"*":"openrouter"}'},
+            "environment": {"REPLAYBOOK_PROVIDER_ROUTES": '{"*":"openrouter"}'},
         }
 
     def freeze(self):
         return cohorts.freeze_cohort("test-core", self.profile, self.root / "cohorts", host_dir=self.host)
+
+    @patch.dict("os.environ", {}, clear=True)
+    def test_new_openrouter_cohort_freezes_default_or_explicit_opt_out(self):
+        args = self.profile["args"]
+        args[args.index("test-provider")] = "openrouter"
+        key = "REPLAYBOOK_PROVIDER_ROUTES"
+        for name, environment, expected in (
+            ("auto", {}, {"*": "openrouter"}),
+            ("legacy", {key: "{}"}, {}),
+            ("alternate", {"REPLAYBOOK_OPENAI_UPSTREAM": "https://other.test"}, {}),
+        ):
+            with self.subTest(name=name):
+                self.profile["environment"] = environment
+                root = cohorts.freeze_cohort(name, self.profile, self.root / "cohorts", host_dir=self.host)
+                self.assertEqual(json.loads(cohorts.load_cohort(root)["environment"][key]), expected)
+
+    @patch.dict("os.environ", {}, clear=True)
+    def test_custom_adapter_uses_same_openrouter_transport(self):
+        self.profile["args"] = ["--benchmark", str(self.benchmark), "--models", "vendor/model",
+                                "--agent-provider", "openrouter", "--agent-adapter", str(self.binary)]
+        self.profile["environment"] = {}
+        root = self.freeze()
+        settings = cohorts.load_cohort(root)["environment"]
+        self.assertEqual(json.loads(settings["REPLAYBOOK_PROVIDER_ROUTES"]), {"*": "openrouter"})
 
     def test_live_source_updates_do_not_change_frozen_execution(self):
         root = self.freeze()
@@ -74,7 +98,7 @@ class CohortTests(unittest.TestCase):
                 agent_adapter=None, agent_payload=None, agent_env_file=None,
                 claux_binary=args.claux_binary, benchmark_manifest=manifest.path,
                 host_dir=runner.parent,
-                claux_provider_routes=environment["REPLAYBOOK_CLAUX_PROVIDER_ROUTES"],
+                routes=json.loads(environment["REPLAYBOOK_PROVIDER_ROUTES"]),
             )
             snapshots.append(snapshot.metadata)
         self.assertEqual(snapshots[0], snapshots[1])
@@ -95,16 +119,16 @@ class CohortTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "identity changed"):
             cohorts.load_cohort(root, "wrong")
         record = json.loads((root / "cohort.json").read_text())
-        record["environment"]["REPLAYBOOK_CLAUX_PROVIDER_ROUTES"] = '{}'
+        record["environment"]["REPLAYBOOK_PROVIDER_ROUTES"] = '{}'
         (root / "cohort.json").write_text(json.dumps(record))
         with self.assertRaisesRegex(ValueError, "cohort changed"):
             cohorts.load_cohort(root)
 
     def test_freeze_rejects_model_specific_protocol_map_and_overwrite(self):
-        self.profile["environment"]["REPLAYBOOK_CLAUX_PROVIDER_ROUTES"] = '{"test/seed":"openrouter"}'
+        self.profile["environment"]["REPLAYBOOK_PROVIDER_ROUTES"] = '{"test/seed":"openrouter"}'
         with self.assertRaisesRegex(ValueError, "protocol must be shared"):
             self.freeze()
-        self.profile["environment"]["REPLAYBOOK_CLAUX_PROVIDER_ROUTES"] = '{"*":"openrouter"}'
+        self.profile["environment"]["REPLAYBOOK_PROVIDER_ROUTES"] = '{"*":"openrouter"}'
         self.freeze()
         with self.assertRaisesRegex(ValueError, "already exists"):
             self.freeze()

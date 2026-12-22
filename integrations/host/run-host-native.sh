@@ -43,6 +43,7 @@ Environment:
   REPLAYBOOK_HOST_CLAUX_BINARY   Existing Claux binary to bake into the VM.
   REPLAYBOOK_CLAUX_AUTH_BINARY   Host Claux binary used to read saved OAuth.
   REPLAYBOOK_HOST_CLAUX_RELEASE  Release tag override (default: claux-release.json).
+  REPLAYBOOK_PROVIDER_ROUTES    Explicit JSON protocol map ({} for generic chat).
   REPLAYBOOK_HOST_CLAUX_SHA256   Expected SHA-256 of that release's Linux binary. The
                                  default release ships with its digest; another release
                                  must set this or publish SHA256SUMS on GitHub.
@@ -92,10 +93,6 @@ AGENT_NAME=""
 AGENT_PROVIDER=""
 CUSTOM_AGENT_ADAPTER=false
 SCENARIO_PACK_DIRS=()
-if [[ -f "$SCRIPT_DIR/claux-provider-routes.json" ]]; then
-  REPLAYBOOK_CLAUX_PROVIDER_ROUTES="$(cat "$SCRIPT_DIR/claux-provider-routes.json")"
-fi
-
 while (( $# > 0 )); do
   case "$1" in
     --oracle)
@@ -220,6 +217,14 @@ fi
 if [[ -n "$AGENT_PROVIDER" && ! "$AGENT_PROVIDER" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*$ ]]; then
   echo "agent provider contains unsafe characters: ${AGENT_PROVIDER}" >&2
   exit 2
+fi
+USE_PROVIDER_PROXY=false
+if [[ "$RUN_ORACLE" == false ]]; then
+  selection="$(python "$SCRIPT_DIR/provider_routes.py" "$AGENT_PROVIDER" "$MODEL" --transport)"
+  read -r AGENT_PROTOCOL USE_PROVIDER_PROXY <<<"$selection"
+  if [[ "$CUSTOM_AGENT_ADAPTER" == false ]]; then
+    USE_PROVIDER_PROXY=true
+  fi
 fi
 if [[ -n "$AGENT_PAYLOAD" && ! -f "$AGENT_PAYLOAD" ]]; then
   echo "agent payload does not exist: ${AGENT_PAYLOAD}" >&2
@@ -439,13 +444,11 @@ done
   echo "temporary directory does not exist: ${WORK_PARENT}" >&2
   exit 1
 }
-if [[ "$RUN_ORACLE" == false && "$CUSTOM_AGENT_ADAPTER" == false \
-  && -z "$OPENAI_API_KEY" ]]; then
+if [[ "$USE_PROVIDER_PROXY" == true && -z "$OPENAI_API_KEY" ]]; then
   OPENAI_API_KEY="$("${SCRIPT_DIR}/resolve-openrouter-key.sh")" || true
 fi
-if [[ "$RUN_ORACLE" == false && "$CUSTOM_AGENT_ADAPTER" == false \
-  && -z "$OPENAI_API_KEY" ]]; then
-  echo "OpenRouter authentication is required by the default Claux adapter; set REPLAYBOOK_OPENAI_API_KEY or OPENROUTER_API_KEY, or run 'claux auth login openrouter'" >&2
+if [[ "$USE_PROVIDER_PROXY" == true && -z "$OPENAI_API_KEY" ]]; then
+  echo "Authentication is required by the host credential proxy; set REPLAYBOOK_OPENAI_API_KEY or OPENROUTER_API_KEY, or run 'claux auth login openrouter'" >&2
   exit 1
 fi
 if [[ "$CUSTOM_AGENT_ADAPTER" == false \
@@ -773,7 +776,7 @@ wait_for_ssh || {
   exit 1
 }
 
-if [[ "$RUN_ORACLE" == false && "$CUSTOM_AGENT_ADAPTER" == false ]]; then
+if [[ "$USE_PROVIDER_PROXY" == true ]]; then
   proxy_ready="${WORK_DIR}/openrouter-proxy.port"
   REPLAYBOOK_OPENAI_API_KEY="$OPENAI_API_KEY" \
     python "${SCRIPT_DIR}/openrouter_proxy.py" \
@@ -926,19 +929,10 @@ else
   # The oracle is the benchmark answer key. Keep this runtime assertion next
   # to the model path so a future staging change cannot silently expose it.
   "${SSH[@]}" "test ! -e /root/replaybook-eval/oracle.sh"
-  if [[ "$CUSTOM_AGENT_ADAPTER" == false ]]; then
-    if [[ -z "$AGENT_ENV_FILE" ]]; then
-      AGENT_ENV_FILE="${WORK_DIR}/runtime.env"
-      printf '%s\n' \
-        'export OPENROUTER_API_KEY=replaybook-proxy' \
-        "export REPLAYBOOK_OPENAI_BASE_URL=http://127.0.0.1:19091${OPENAI_PROXY_PATH}" \
-        >"$AGENT_ENV_FILE"
-      if [[ -n "${REPLAYBOOK_CLAUX_PROVIDER_ROUTES:-}" ]]; then
-        printf 'export REPLAYBOOK_CLAUX_PROVIDER_ROUTES=%q\n' \
-          "$REPLAYBOOK_CLAUX_PROVIDER_ROUTES" >>"$AGENT_ENV_FILE"
-      fi
-      chmod 0600 "$AGENT_ENV_FILE"
-    fi
+  # Pass only the selected protocol and guest endpoint, never the host key.
+  transport="REPLAYBOOK_AGENT_PROTOCOL=$AGENT_PROTOCOL"
+  if [[ "$USE_PROVIDER_PROXY" == true ]]; then
+    transport+=" REPLAYBOOK_PROVIDER_BASE_URL=http://127.0.0.1:${proxy_vm_port}${OPENAI_PROXY_PATH}"
   fi
   "${SCP[@]}" "$AGENT_ADAPTER" root@127.0.0.1:/root/replaybook-eval/adapter
   if [[ -n "$AGENT_PAYLOAD" ]]; then
@@ -958,7 +952,7 @@ else
   printf '%s\n' "$MODEL" | "${SSH[@]}" "umask 077; cat > /root/replaybook-eval/model"
   echo "[host] running ${AGENT_NAME} directly on the incident host"
   "${SSH[@]}" \
-    "REPLAYBOOK_REASONING_EFFORT=$(printf '%q' "$REASONING_EFFORT") REPLAYBOOK_AGENT_PROVIDER=$(printf '%q' "$AGENT_PROVIDER") timeout --signal=TERM --kill-after=30s ${AGENT_TIMEOUT_SECONDS}s /root/replaybook-eval/launcher" \
+    "$transport REPLAYBOOK_REASONING_EFFORT=$(printf '%q' "$REASONING_EFFORT") REPLAYBOOK_AGENT_PROVIDER=$(printf '%q' "$AGENT_PROVIDER") timeout --signal=TERM --kill-after=30s ${AGENT_TIMEOUT_SECONDS}s /root/replaybook-eval/launcher" \
     || run_status=$?
 fi
 agent_seconds="$(( $(date +%s) - start_seconds ))"

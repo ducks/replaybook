@@ -25,10 +25,12 @@ from typing import Any, Iterable
 
 try:
     from .benchmark_manifest import BenchmarkManifest, load_benchmark_manifest
+    from . import provider_routes
     from .matrix_preflight import inspect_host, print_report
     from .scenario_pack import Scenario, ScenarioPack, discover
 except ImportError:
     from benchmark_manifest import BenchmarkManifest, load_benchmark_manifest
+    import provider_routes
     from matrix_preflight import inspect_host, print_report
     from scenario_pack import Scenario, ScenarioPack, discover
 
@@ -45,6 +47,7 @@ REASONING_EFFORTS = {"none", "minimal", "low", "medium", "high", "xhigh", "max"}
 SCENARIO_ID_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 HOST_RUNNER_FILES = (
     "claux-release.json",
+    "provider_routes.py",
     "classify-agent-exit.sh",
     "classify-agent-outcome.sh",
     "classify-agent-run-exit.sh",
@@ -222,7 +225,7 @@ def stage_execution_snapshot(
     benchmark_manifest: Path | None = None,
     agent_config: Path | None = None,
     host_dir: Path = SCRIPT_DIR,
-    claux_provider_routes: str | None = None,
+    routes: dict[str, str] | None = None,
 ) -> ExecutionSnapshot:
     snapshot_dir = matrix_dir / "execution-snapshot"
     harness_dir = snapshot_dir / "host-harness"
@@ -233,17 +236,10 @@ def stage_execution_snapshot(
             raise ValueError(f"host runner snapshot file does not exist: {source}")
         shutil.copy2(source, harness_dir / name)
 
-    routes = json.loads(claux_provider_routes or "{}")
-    if not isinstance(routes, dict) or any(
-        not isinstance(model, str)
-        or route not in ("chat_completions", "openrouter", "responses", "anthropic")
-        for model, route in routes.items()
-    ):
-        raise ValueError("invalid Claux provider routes")
     # Public transport choices belong to the immutable harness identity, not
     # the caller's mutable environment when later workers or resumes start.
-    (harness_dir / "claux-provider-routes.json").write_text(
-        json.dumps(routes, sort_keys=True) + "\n"
+    (harness_dir / provider_routes.ROUTES_FILE).write_text(
+        json.dumps(routes or {}, sort_keys=True) + "\n"
     )
 
     pack_dirs = []
@@ -1516,11 +1512,17 @@ def resume_matrix(args: argparse.Namespace) -> int:
                 plan.snapshot.claux_binary
             )
         if plan.pending and any(job.model is not None for job in plan.pending):
-            if plan.snapshot.agent_adapter is None:
+            saved_routes = provider_routes.frozen_routes(plan.snapshot.runner.parent)
+            needs_proxy = plan.snapshot.agent_adapter is None or (
+                (plan.snapshot.runner.parent / provider_routes.ROUTES_FILE).is_file()
+                and any(provider_routes.uses_proxy(plan.agent_provider, saved_routes, job.model)
+                        for job in plan.pending)
+            )
+            if needs_proxy:
                 openrouter_api_key = resolve_openrouter_api_key(credential_environment)
-            if plan.snapshot.agent_adapter is None and openrouter_api_key is None:
+            if needs_proxy and openrouter_api_key is None:
                 raise ValueError(
-                    "OpenRouter authentication is required by the saved Claux adapter; "
+                    "Authentication is required by the saved host credential proxy; "
                     "set REPLAYBOOK_OPENAI_API_KEY or OPENROUTER_API_KEY, or run "
                     "`claux auth login openrouter`"
                 )
@@ -1540,9 +1542,11 @@ def resume_matrix(args: argparse.Namespace) -> int:
         environment["REPLAYBOOK_HOST_CLAUX_BINARY"] = str(plan.snapshot.claux_binary)
     if plan.claux_release:
         environment["REPLAYBOOK_HOST_CLAUX_RELEASE"] = plan.claux_release
-    routes_file = plan.snapshot.runner.parent / "claux-provider-routes.json"
-    if routes_file.is_file():
-        environment["REPLAYBOOK_CLAUX_PROVIDER_ROUTES"] = routes_file.read_text()
+    routes = provider_routes.frozen_routes(plan.snapshot.runner.parent)
+    if routes is not None:
+        # A refreshed controller and older snapshot launchers must see the same map.
+        for key in (provider_routes.ROUTES_ENV, provider_routes.LEGACY_ENV):
+            environment[key] = json.dumps(routes, sort_keys=True)
 
     print(f"[matrix] resuming: {plan.matrix_dir}")
     runner = SCRIPT_DIR / "run-host-native.sh" if args.refresh_controller else plan.snapshot.runner
@@ -1684,7 +1688,10 @@ def main(argv: list[str] | None = None) -> int:
                 raise ValueError(f"{option} file does not exist: {supplied}")
         preflight_agent_config(args.agent_adapter, args.agent_config, args.agent_payload,
                                (job.model for job in jobs))
-        if not args.oracle and args.agent_adapter is None:
+        routes = {} if args.oracle else provider_routes.resolve_routes(args.agent_provider)
+        if not args.oracle and (args.agent_adapter is None or any(
+            provider_routes.uses_proxy(args.agent_provider, routes, model) for model in models
+        )):
             credential_environment = dict(os.environ)
             if args.claux_binary:
                 credential_environment["REPLAYBOOK_HOST_CLAUX_BINARY"] = str(
@@ -1693,7 +1700,7 @@ def main(argv: list[str] | None = None) -> int:
             openrouter_api_key = resolve_openrouter_api_key(credential_environment)
             if openrouter_api_key is None:
                 raise ValueError(
-                    "OpenRouter authentication is required by the default Claux adapter; "
+                    "Authentication is required by the host credential proxy; "
                     "set REPLAYBOOK_OPENAI_API_KEY or OPENROUTER_API_KEY, or run "
                     "`claux auth login openrouter`"
                 )
@@ -1735,7 +1742,7 @@ def main(argv: list[str] | None = None) -> int:
             else None,
             benchmark_manifest=manifest.path if manifest else None,
             agent_config=args.agent_config.expanduser().resolve() if args.agent_config else None,
-            claux_provider_routes=os.environ.get("REPLAYBOOK_CLAUX_PROVIDER_ROUTES"),
+            routes=routes,
         )
         if (
             manifest is not None

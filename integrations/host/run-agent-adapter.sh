@@ -18,12 +18,24 @@ adapter="${eval_root}/adapter"
   exit 2
 }
 
+# Keep the public, scheduled transport separate from adapter-owned credentials.
+scheduled_protocol="${REPLAYBOOK_AGENT_PROTOCOL:-}"
+scheduled_endpoint="${REPLAYBOOK_PROVIDER_BASE_URL:-}"
 if [[ -f "$runtime_env" ]]; then
   set -a
   # shellcheck source=/dev/null
   source "$runtime_env"
   set +a
   rm -f -- "$runtime_env"
+fi
+
+if [[ -n "$scheduled_protocol" ]]; then
+  export REPLAYBOOK_AGENT_PROTOCOL="$scheduled_protocol"
+fi
+if [[ -n "$scheduled_endpoint" ]]; then
+  export REPLAYBOOK_PROVIDER_BASE_URL="$scheduled_endpoint"
+  export REPLAYBOOK_OPENAI_BASE_URL="$scheduled_endpoint" OPENAI_BASE_URL="$scheduled_endpoint"
+  export OPENROUTER_API_KEY=replaybook-proxy OPENAI_API_KEY=replaybook-proxy
 fi
 
 export REPLAYBOOK_EVAL_ROOT="$eval_root"
