@@ -46,7 +46,7 @@ Arguments are passed directly to the existing matrix runner without a shell;
 relative matrix paths are resolved from the repository. Credentials stay in
 the shell environment or the existing authentication store. The optional
 profile `environment` accepts only public transport settings:
-`REPLAYBOOK_CLAUX_AUTH_BINARY`, `REPLAYBOOK_CLAUX_PROVIDER_ROUTES`,
+`REPLAYBOOK_CLAUX_AUTH_BINARY`, `REPLAYBOOK_PROVIDER_ROUTES`,
 `REPLAYBOOK_OPENAI_UPSTREAM`, and `REPLAYBOOK_OPENAI_PROXY_PATH`.
 
 Queue another profile after a session or matrix completes:
@@ -105,8 +105,7 @@ and credential-file paths remain per-run options. Scenario subsets still have
 their own result coverage; freezing does not relax publication compatibility.
 Keep reasoning configurations visible when reporting comparisons.
 
-For a shared OpenRouter transport, set the source profile's
-`REPLAYBOOK_CLAUX_PROVIDER_ROUTES` to `{"*":"openrouter"}`. Frozen cohorts reject
+New cohorts freeze the provider protocol for every adapter. Frozen cohorts reject
 model-keyed route maps so adding a model does not change the hashed harness.
 An explicit model route still takes precedence in development runs. Credentials
 and authentication helpers remain outside the frozen artifacts. Custom Claux
@@ -287,7 +286,7 @@ filesystem. The controller remains outside the incident host and verifies the
 HTTP endpoint after the repair, after restarting both services, and after
 rebooting the entire VM. The VM itself is the disposable security boundary.
 
-The bundled Claux adapter does not receive the real provider credential.
+The host credential proxy works across adapters.
 Replaybook keeps the key in a host-side forwarding proxy and exposes only a
 localhost endpoint plus a non-secret placeholder token inside the VM. The
 proxy replaces the placeholder authorization header before forwarding each
@@ -304,13 +303,22 @@ snapshots buffered up to 64 KiB, which could trigger a client's idle timeout
 even while its upstream was active. Keep those results separate from corrected
 snapshots when investigating provider interruptions or timing.
 
-Claux builds supporting the explicit `openrouter` protocol can preserve
-OpenRouter reasoning replay, effort, and caching through the localhost proxy.
-For those builds, set a model's `REPLAYBOOK_CLAUX_PROVIDER_ROUTES` value to
-`openrouter`. The currently pinned release predates this option; use an
-explicit `--claux-binary` for these diagnostic runs. The generic default
-remains `chat_completions` for compatibility with the pinned release and
-other OpenAI-compatible upstreams.
+For any host adapter, `--agent-provider openrouter` with the default
+`openrouter.ai` upstream selects the OpenRouter route. Replaybook resolves
+the route before starting the agent. It passes the protocol, a loopback
+endpoint and a placeholder token through the common launcher. Claux preserves
+OpenRouter reasoning history, effort and caching. Codex uses the Responses
+endpoint. OpenCode uses its provider SDK with the local base URL. Supply the
+pinned OpenCode definition for models outside its catalog. Support for a given
+model and API still depends on the provider and client.
+
+An explicit `REPLAYBOOK_PROVIDER_ROUTES` replaces the default map. The legacy
+`REPLAYBOOK_CLAUX_PROVIDER_ROUTES` name is accepted when the new one is unset.
+Set the map to `{}` for generic chat with older clients. A model entry takes
+precedence over the wildcard in development runs. Other providers and
+alternate upstream hosts keep their existing protocol defaults. Selecting
+OpenRouter keeps the host proxy active even with a protocol override.
+Direct runs without a provider label keep the generic protocol.
 Matrices freeze the public route map in the hashed host-harness snapshot, so
 later workers and resumes retain the same protocol even if the shell changes.
 
@@ -345,6 +353,7 @@ With `OPENROUTER_API_KEY` set:
 ```sh
 integrations/host/run-host-native.sh \
   --scenario 013-sidekiq-wrong-redis \
+  --agent-provider openrouter \
   --model deepseek/deepseek-v4-flash
 ```
 
@@ -380,11 +389,11 @@ integrations/host/run-host-native.sh \
 
 Gateways that expose different wire protocols per model can declare those
 routes as a JSON object. Unlisted models continue to use Chat Completions; the
-other supported values are `responses` and `anthropic`. This keeps endpoint
+other supported values are `openrouter`, `responses` and `anthropic`. This keeps endpoint
 routing in benchmark configuration rather than model-specific engine code:
 
 ```sh
-REPLAYBOOK_CLAUX_PROVIDER_ROUTES='{
+REPLAYBOOK_PROVIDER_ROUTES='{
   "gpt-5.6-luna": "responses",
   "minimax-m3": "anthropic",
   "qwen3.8-max": "anthropic"
@@ -453,7 +462,11 @@ exports:
 - `REPLAYBOOK_TRANSCRIPT_FILE`: optional transcript path.
 - `REPLAYBOOK_AGENT_PAYLOAD`: optional staged payload path.
 - `REPLAYBOOK_EVAL_ROOT`: private evaluation directory inside the VM.
-- `REPLAYBOOK_AGENT_PROVIDER`: optional invocation-level upstream provider label.
+- `REPLAYBOOK_AGENT_PROVIDER` identifies the invocation's upstream provider.
+- `REPLAYBOOK_AGENT_PROTOCOL` contains the resolved provider protocol for this model.
+- `REPLAYBOOK_PROVIDER_BASE_URL` points to the local credential proxy when active.
+  The launcher also sets `OPENAI_BASE_URL` and `REPLAYBOOK_OPENAI_BASE_URL`
+  plus placeholder `OPENAI_API_KEY` and `OPENROUTER_API_KEY` values.
 
 The adapter must write a JSON object to `REPLAYBOOK_RESULT_FILE` containing
 `schema_version: 1`, the configured harness name, and the scheduled `model`.
@@ -466,16 +479,17 @@ invocation's upstream provider or gateway, such as `openrouter`, `opencode-go`,
 or `vercel-ai-gateway`. The flag is required for model runs (oracle runs are
 the only exception). The label is recorded on every trial and included in
 summary and release grouping, so the same model routed through different
-providers remains in separate lanes. It is metadata only; it does not select
-or authenticate a provider.
+providers remains in separate lanes. The provider and upstream determine
+the default route for every adapter.
 
 The environment file is copied with mode 0600, sourced, and unlinked before the
 adapter starts. It should contain shell assignments required by that harness.
 The resulting values remain in the adapter process environment, so custom
 adapters are responsible for preventing their tools from exposing secrets.
-Replaybook does not require an OpenRouter key for custom adapters. The bundled
-Claux adapter instead uses the host-side credential proxy and remains the
-default when `--agent-adapter` is omitted.
+For OpenRouter, keep credentials on the host and omit the agent environment
+file unless the adapter needs other settings. Custom adapters using other
+routes keep their native authentication. The built-in adapter continues to
+use the host proxy for alternate OpenAI-compatible endpoints.
 
 Credential helpers place disposable OpenCode and Codex environment files in
 `XDG_RUNTIME_DIR` when it is available, rather than a shared temporary

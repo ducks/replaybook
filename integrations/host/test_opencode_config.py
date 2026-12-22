@@ -84,6 +84,11 @@ config = json.loads(os.environ["OPENCODE_CONFIG_CONTENT"])
 assert config["model"] == "test-provider/test-model"
 assert config["provider"]["test-provider"]["models"]["test-model"]["provider"]["npm"] == "@ai-sdk/google"
 assert os.environ["OPENCODE_DISABLE_MODELS_FETCH"] == "true"
+if "REPLAYBOOK_PROVIDER_BASE_URL" in os.environ:
+    assert config["provider"]["test-provider"]["options"] == {
+        "baseURL": os.environ["REPLAYBOOK_PROVIDER_BASE_URL"], "apiKey": "replaybook-proxy"
+    }
+print(json.dumps({"type":"step_finish", "part":{"cost":1.23}}))
 print(json.dumps({"type":"text", "part":{"text":"ok"}}))
 ''')
         payload.chmod(0o755)
@@ -97,3 +102,9 @@ print(json.dumps({"type":"text", "part":{"text":"ok"}}))
         run = subprocess.run(["bash", str(ADAPTER)], env=env, capture_output=True, text=True)
         self.assertEqual(run.returncode, 0, run.stderr)
         self.assertEqual(json.loads((results / "agent.json").read_text())["result"], "ok")
+        env.pop("OPENCODE_AUTH_JSON_B64")
+        env["REPLAYBOOK_PROVIDER_BASE_URL"] = "http://127.0.0.1:19091/api/v1"
+        run = subprocess.run(["bash", str(ADAPTER)], env=env, capture_output=True, text=True)
+        self.assertEqual(run.returncode, 0, run.stderr)
+        agent = json.loads((results / "agent.json").read_text())
+        self.assertIsNone(agent["usage"]["subscription_usage_usd"])

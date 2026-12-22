@@ -62,7 +62,6 @@ fi
 : "${REPLAYBOOK_RESULT_FILE:?missing result path}"
 : "${REPLAYBOOK_TRANSCRIPT_FILE:?missing transcript path}"
 : "${REPLAYBOOK_WORKSPACE:?missing workspace path}"
-: "${OPENCODE_AUTH_JSON_B64:?OpenCode adapter requires OPENCODE_AUTH_JSON_B64}"
 
 opencode="$REPLAYBOOK_AGENT_PAYLOAD"
 eval_root="${REPLAYBOOK_EVAL_ROOT:-/root/replaybook-eval}"
@@ -74,20 +73,37 @@ stderr_log="${eval_root}/results/opencode-stderr.log"
 reasoning_effort="${REPLAYBOOK_REASONING_EFFORT:-}"
 scheduled_model="$REPLAYBOOK_MODEL"
 provider_model="$scheduled_model"
-if [[ "$provider_model" != */* ]]; then
-  provider_model="opencode-go/${provider_model}"
-fi
+mkdir -m 0700 -p "$config_home" "$data_home/opencode" "$cache_home"
 if [[ -n "${REPLAYBOOK_AGENT_CONFIG:-}" ]]; then
   OPENCODE_CONFIG_CONTENT="$(model_config "$REPLAYBOOK_AGENT_CONFIG" "$provider_model")"
   export OPENCODE_CONFIG_CONTENT
   export OPENCODE_DISABLE_MODELS_FETCH=true OPENCODE_DISABLE_AUTOUPDATE=true
   unset OPENCODE_CONFIG OPENCODE_CONFIG_DIR
 fi
-
-mkdir -m 0700 -p "$config_home" "$data_home/opencode" "$cache_home"
-printf '%s' "$OPENCODE_AUTH_JSON_B64" | base64 --decode \
-  >"$data_home/opencode/auth.json"
-chmod 0600 "$data_home/opencode/auth.json"
+if [[ -n "${REPLAYBOOK_PROVIDER_BASE_URL:-}" ]]; then
+  # Keep the configured SDK and model definition. Only the transport is local.
+  if [[ -n "${REPLAYBOOK_AGENT_CONFIG:-}" ]]; then
+    provider="${provider_model%%/*}"
+  else
+    provider="${REPLAYBOOK_AGENT_PROVIDER,,}"
+    [[ "$provider_model" == "$provider/"* ]] || provider_model="$provider/$provider_model"
+    OPENCODE_CONFIG_CONTENT='{}'
+  fi
+  OPENCODE_CONFIG_CONTENT="$(jq -ce --arg provider "$provider" --arg url "$REPLAYBOOK_PROVIDER_BASE_URL" '
+    .provider[$provider].options.baseURL = $url |
+    .provider[$provider].options.apiKey = "replaybook-proxy" |
+    .enabled_providers = [$provider]
+  ' <<<"$OPENCODE_CONFIG_CONTENT")"
+  export OPENCODE_CONFIG_CONTENT OPENCODE_DISABLE_MODELS_FETCH=true OPENCODE_DISABLE_AUTOUPDATE=true
+  unset OPENCODE_CONFIG OPENCODE_CONFIG_DIR
+else
+  : "${OPENCODE_AUTH_JSON_B64:?OpenCode adapter requires OPENCODE_AUTH_JSON_B64}"
+  if [[ "$provider_model" != */* ]]; then
+    provider_model="opencode-go/${provider_model}"
+  fi
+  printf '%s' "$OPENCODE_AUTH_JSON_B64" | base64 --decode >"$data_home/opencode/auth.json"
+  chmod 0600 "$data_home/opencode/auth.json"
+fi
 export XDG_CONFIG_HOME="$config_home"
 export XDG_DATA_HOME="$data_home"
 export XDG_CACHE_HOME="$cache_home"
@@ -155,7 +171,7 @@ usage="$(
       cache_read_tokens: ([$steps[].tokens.cache.read // 0] | add),
       cache_creation_tokens: ([$steps[].tokens.cache.write // 0] | add),
       cost_usd: null,
-      subscription_usage_usd: ([$steps[].cost // 0] | add)
+      subscription_usage_usd: (if env.REPLAYBOOK_PROVIDER_BASE_URL then null else ([$steps[].cost // 0] | add) end)
     } end
   ' "$events" 2>/dev/null || printf 'null'
 )"
@@ -199,7 +215,7 @@ if ! recording="$(
               cache_read_tokens: ($event.part.tokens.cache.read // 0),
               cache_creation_tokens: ($event.part.tokens.cache.write // 0),
               cost_usd: null,
-              subscription_usage_usd: ($event.part.cost // 0)
+              subscription_usage_usd: (if env.REPLAYBOOK_PROVIDER_BASE_URL then null else ($event.part.cost // 0) end)
             }
           }] |
           .started_at = null

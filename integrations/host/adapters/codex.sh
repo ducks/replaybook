@@ -32,7 +32,17 @@ if [[ -n "${REPLAYBOOK_IMAGE_ARTIFACTS_FILE:-}" ]]; then
     "$REPLAYBOOK_IMAGE_ARTIFACTS_FILE")
 fi
 
-if [[ -n "${CODEX_AUTH_JSON_B64:-}" ]]; then
+provider_args=()
+if [[ -n "${REPLAYBOOK_PROVIDER_BASE_URL:-}" ]]; then
+  # Codex speaks Responses. Point that native client at the shared proxy.
+  provider_args=(
+    -c 'model_provider="replaybook"'
+    -c 'model_providers.replaybook.name="Replaybook"'
+    -c "model_providers.replaybook.base_url=$(jq -Rn --arg url "$REPLAYBOOK_PROVIDER_BASE_URL" '$url')"
+    -c 'model_providers.replaybook.wire_api="responses"'
+    -c 'model_providers.replaybook.env_key="OPENAI_API_KEY"'
+  )
+elif [[ -n "${CODEX_AUTH_JSON_B64:-}" ]]; then
   printf '%s' "$CODEX_AUTH_JSON_B64" | base64 --decode >"$codex_home/auth.json"
   chmod 0600 "$codex_home/auth.json"
 elif [[ -n "${CODEX_ACCESS_TOKEN:-}" ]]; then
@@ -54,7 +64,7 @@ trap forward_termination TERM INT
 
 set +e
 "$codex" exec \
-  "${image_args[@]}" \
+  "${provider_args[@]}" "${image_args[@]}" \
   --model "$REPLAYBOOK_MODEL" \
   --cd "$REPLAYBOOK_WORKSPACE" \
   --dangerously-bypass-approvals-and-sandbox \

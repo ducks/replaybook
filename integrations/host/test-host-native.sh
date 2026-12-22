@@ -118,7 +118,7 @@ grep -q 'tunnel_deadline=' "$script_dir/run-host-native.sh"
 grep -q 'credential tunnel disconnected; retrying' "$script_dir/run-host-native.sh"
 grep -q 'ServerAliveInterval=2' "$script_dir/run-host-native.sh"
 grep -q 'rm -f -- "$runtime_env"' "$script_dir/run-agent-adapter.sh"
-grep -q 'OPENROUTER_API_KEY=replaybook-proxy' "$script_dir/run-host-native.sh"
+grep -q 'OPENROUTER_API_KEY=replaybook-proxy' "$script_dir/run-agent-adapter.sh"
 credential_test_root="$(mktemp -d)"
 credential_test_claux="$credential_test_root/claux"
 printf '%s\n' '#!/usr/bin/env bash' 'printf "%s\\n" oauth-secret' >"$credential_test_claux"
@@ -142,10 +142,10 @@ chmod 700 "$credential_test_claux"
     "$script_dir/resolve-openrouter-key.sh"
 )" == "oauth-secret" ]]
 rm -rf -- "$credential_test_root"
-grep -Fq 'REPLAYBOOK_OPENAI_BASE_URL=http://127.0.0.1:19091${OPENAI_PROXY_PATH}' \
+grep -Fq 'REPLAYBOOK_PROVIDER_BASE_URL=http://127.0.0.1:${proxy_vm_port}${OPENAI_PROXY_PATH}' \
   "$script_dir/run-host-native.sh"
-grep -q 'REPLAYBOOK_CLAUX_PROVIDER_ROUTES' "$script_dir/run-host-native.sh"
-grep -q 'chat_completions.*responses.*anthropic' "$script_dir/run-claux.sh"
+grep -q 'REPLAYBOOK_AGENT_PROTOCOL' "$script_dir/run-host-native.sh"
+grep -q 'chat_completions.*responses.*anthropic' "$script_dir/provider_routes.py"
 if grep -q "printf .*OPENROUTER_API_KEY.*\$OPENROUTER_API_KEY" \
   "$script_dir/run-host-native.sh"; then
   echo "host-native runner writes the real OpenRouter key into the VM" >&2
@@ -686,6 +686,9 @@ EOF
 #!/usr/bin/env bash
 set -euo pipefail
 [[ "$CUSTOM_SECRET" == "present" ]]
+[[ "$REPLAYBOOK_AGENT_PROTOCOL" == openrouter ]]
+[[ "$OPENAI_BASE_URL" == "http://127.0.0.1:19091/api/v1" ]]
+[[ "$OPENAI_API_KEY" == replaybook-proxy && "$OPENROUTER_API_KEY" == replaybook-proxy ]]
 [[ ! -e "$REPLAYBOOK_EVAL_ROOT/runtime.env" ]]
 [[ "$(< "$REPLAYBOOK_INSTRUCTION_FILE")" == "repair the service" ]]
 [[ "$(< "$REPLAYBOOK_AGENT_PAYLOAD")" == "payload-data" ]]
@@ -700,14 +703,56 @@ EOF
   chmod 0755 "$eval_root/adapter"
 
   REPLAYBOOK_EVAL_ROOT="$eval_root" REPLAYBOOK_WORKSPACE="$smoke_root" \
+    REPLAYBOOK_AGENT_PROTOCOL=openrouter REPLAYBOOK_PROVIDER_BASE_URL=http://127.0.0.1:19091/api/v1 \
     bash "$script_dir/run-agent-adapter.sh"
   jq -e '.harness == "custom-agent" and .model == "vendor/model"' \
     "$eval_root/results/agent.json" >/dev/null
   jq -e '.events == []' "$eval_root/results/transcript.json" >/dev/null
 )
 
-# Claux provider routing is declarative per model and defaults to Chat
-# Completions when a model is absent from the route map.
+# Both external clients use the same host proxy without personal credentials.
+(
+  smoke_root="$(mktemp -d)"
+  trap 'rm -rf -- "$smoke_root"' EXIT
+  for client in codex opencode; do
+    eval_root="$smoke_root/$client"
+    mkdir -p "$eval_root/results"
+    cp "$script_dir/adapters/$client.sh" "$eval_root/adapter"
+    printf 'fixture' >"$eval_root/instruction.md"
+    printf 'vendor/model' >"$eval_root/model"
+    cat >"$eval_root/payload" <<'EOF'
+#!/usr/bin/env bash
+set -euo pipefail
+[[ "$OPENAI_API_KEY" == replaybook-proxy ]]
+[[ "$REPLAYBOOK_AGENT_PROTOCOL" == openrouter ]]
+case "$1" in
+  exec)
+    [[ "$*" == *'model_providers.replaybook.base_url="http://127.0.0.1:19091/api/v1"'* ]]
+    [[ "$*" == *'model_providers.replaybook.wire_api="responses"'* ]]
+    [[ "$*" == *'model_providers.replaybook.env_key="OPENAI_API_KEY"'* ]]
+    printf 'fixture' >"$REPLAYBOOK_EVAL_ROOT/results/codex-final.txt"
+    printf '%s\n' '{"type":"turn.completed","usage":{"input_tokens":1}}'
+    ;;
+  run)
+    [[ "$*" == *'--model openrouter/vendor/model'* ]]
+    jq -e '.provider.openrouter.options == {
+      "baseURL":"http://127.0.0.1:19091/api/v1","apiKey":"replaybook-proxy"
+    }' <<<"$OPENCODE_CONFIG_CONTENT" >/dev/null
+    printf '%s\n' '{"type":"text","part":{"text":"fixture"}}'
+    ;;
+  *) exit 1 ;;
+esac
+EOF
+    chmod 0755 "$eval_root/payload"
+    env -i PATH="$PATH" HOME="$smoke_root" REPLAYBOOK_WORKSPACE="$smoke_root" \
+      REPLAYBOOK_EVAL_ROOT="$eval_root" REPLAYBOOK_AGENT_PROVIDER=openrouter \
+      REPLAYBOOK_AGENT_PROTOCOL=openrouter REPLAYBOOK_PROVIDER_BASE_URL=http://127.0.0.1:19091/api/v1 \
+      bash "$script_dir/run-agent-adapter.sh" >/dev/null
+    jq -e '.model == "vendor/model" and .result == "fixture"' "$eval_root/results/agent.json" >/dev/null
+  done
+)
+
+# Shared provider routes select the adapter protocol before guest startup.
 (
   smoke_root="$(mktemp -d)"
   trap 'rm -rf -- "$smoke_root"' EXIT
@@ -775,7 +820,7 @@ EOF
       REPLAYBOOK_EVAL_ROOT="$eval_root" \
       REPLAYBOOK_AGENT_PAYLOAD="$eval_root/fake-claux" \
       REPLAYBOOK_MODEL="$model" \
-      REPLAYBOOK_CLAUX_PROVIDER_ROUTES="$routes" \
+      REPLAYBOOK_AGENT_PROTOCOL="$(REPLAYBOOK_PROVIDER_ROUTES="$routes" python "$script_dir/provider_routes.py" openrouter "$model")" \
       REPLAYBOOK_OPENAI_BASE_URL="http://127.0.0.1:19091/v1" \
       REPLAYBOOK_IMAGE_ARTIFACTS_FILE="$eval_root/image-artifacts.json" \
       EXPECTED_IMAGE="$eval_root/topology.png" \

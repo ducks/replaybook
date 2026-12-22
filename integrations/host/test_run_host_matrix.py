@@ -11,7 +11,9 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+from integrations.host.provider_routes import resolve_routes, frozen_routes, protocol, uses_proxy
 from integrations.host.run_host_matrix import (
+    DEFAULT_CLAUX_RELEASE,
     DEFAULT_SCENARIO_PACK,
     Job,
     HOST_RUNNER_FILES,
@@ -37,6 +39,78 @@ from integrations.host.scenario_pack import discover, load_pack
 
 
 class HostMatrixTests(unittest.TestCase):
+    def test_provider_route_defaults_respect_transport_and_overrides(self) -> None:
+        for provider in ("openrouter", "OpenRouter"):
+            self.assertEqual(resolve_routes(provider, env={}), {"*": "openrouter"})
+        for key in ("REPLAYBOOK_OPENAI_UPSTREAM", "REPLAYBOOK_OPENROUTER_UPSTREAM"):
+            for url in ("https://other.test", "https://openrouter.ai.other.test"):
+                self.assertEqual(resolve_routes("openrouter", env={key: url}), {})
+        self.assertEqual(resolve_routes("other", env={}), {})
+        for key in ("REPLAYBOOK_HOST_CLAUX_RELEASE", "REPLAYBOOK_HOST_CLAUX_BINARY"):
+            self.assertEqual(resolve_routes("openrouter", env={key: "other"}),
+                             {"*": "openrouter"})
+        for routes in ("{}", '{"*":"chat_completions"}', '{"vendor/model":"responses"}'):
+            self.assertEqual(resolve_routes("openrouter", env={
+                "REPLAYBOOK_CLAUX_PROVIDER_ROUTES": routes,
+            }), json.loads(routes))
+
+    def test_proxy_is_independent_of_protocol_overrides(self):
+        for routes in ({}, {"*": "responses"}, {"vendor/model": "chat_completions"}):
+            self.assertTrue(uses_proxy("OpenRouter", routes, "vendor/model"))
+            self.assertFalse(uses_proxy("opencode-go", routes, "vendor/model"))
+        self.assertTrue(uses_proxy("gateway", {"*": "openrouter"}, "vendor/model"))
+        self.assertFalse(uses_proxy("", resolve_routes("", env={}), "vendor/model"))
+
+    def test_provider_routes_support_explicit_and_legacy_settings(self):
+        routes = resolve_routes("openrouter", env={
+            "REPLAYBOOK_PROVIDER_ROUTES": '{"*":"responses","test/model":"anthropic"}',
+            "REPLAYBOOK_CLAUX_PROVIDER_ROUTES": '{}',
+        })
+        self.assertEqual(protocol(routes, "test/model"), "anthropic")
+        self.assertEqual(protocol(routes, "another"), "responses")
+        with self.assertRaisesRegex(ValueError, "invalid provider routes"):
+            resolve_routes("openrouter", env={"REPLAYBOOK_PROVIDER_ROUTES": '{"*":"unknown"}'})
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)
+            (path / "claux-provider-routes.json").write_text("{}")
+            self.assertEqual(frozen_routes(path), {})
+            self.assertEqual(protocol(frozen_routes(path), "test/model"), "chat_completions")
+
+    def test_matrix_freezes_openrouter_route_for_all_adapters(self) -> None:
+        module = "integrations.host.run_host_matrix"
+        preflight = {
+            "schema_version": 1, "healthy": True, "checked_at": "2026-12-20T00:00:00Z",
+            "checks": [], "summary": {"passed": 0, "warnings": 0, "failed": 0},
+        }
+        with (
+            tempfile.TemporaryDirectory() as temp,
+            patch.dict(os.environ, {}, clear=True),
+            patch(module + ".resolve_openrouter_api_key", return_value="fake"),
+            patch(module + ".inspect_host", return_value=preflight),
+            patch(module + ".run_jobs", side_effect=KeyboardInterrupt),
+            contextlib.redirect_stdout(io.StringIO()),
+            contextlib.redirect_stderr(io.StringIO()),
+        ):
+            binary = Path(temp) / "claux"
+            binary.write_text("fixture")
+            for name, options, release in (
+                ("pinned", [], DEFAULT_CLAUX_RELEASE),
+                ("adapter", ["--agent-adapter", str(binary)], DEFAULT_CLAUX_RELEASE),
+                ("custom", ["--claux-binary", str(binary)], None),
+                ("override", ["--claux-release", "v20261209.0.0"], "v20261209.0.0"),
+            ):
+                with self.subTest(name=name):
+                    root = Path(temp) / name
+                    status = main(["--models", "vendor/model", "--agent-provider", "openrouter",
+                                   "--attempts", "1", "--output-dir", str(root), *options])
+                    self.assertEqual(status, 130)
+                    record = json.loads((root / "benchmark.json").read_text())
+                    self.assertEqual(record["claux_release"], release)
+                    with patch.dict(os.environ, REPLAYBOOK_CLAUX_PROVIDER_ROUTES="{}"):
+                        snapshot = load_execution_snapshot(root)
+                        routes = snapshot.runner.parent / "provider-routes.json"
+                        self.assertEqual(json.loads(routes.read_text()), {"*": "openrouter"})
+
     def test_model_runs_require_provider_metadata(self) -> None:
         output = io.StringIO()
         with contextlib.redirect_stderr(output):
@@ -177,9 +251,9 @@ class HostMatrixTests(unittest.TestCase):
                 claux_binary=None,
                 benchmark_manifest=benchmark_manifest,
                 host_dir=host,
-                claux_provider_routes='{"test/model":"openrouter"}',
+                routes={"test/model": "openrouter"},
             )
-            frozen_routes = snapshot.runner.parent / "claux-provider-routes.json"
+            frozen_routes = snapshot.runner.parent / "provider-routes.json"
             self.assertEqual(json.loads(frozen_routes.read_text()), {"test/model": "openrouter"})
             original_routes = frozen_routes.read_text()
             frozen_routes.write_text('{}\n')

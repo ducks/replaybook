@@ -16,6 +16,7 @@ import tempfile
 from typing import Any
 
 from integrations.host.benchmark_manifest import load_benchmark_manifest
+from integrations.host.provider_routes import LEGACY_ENV, ROUTES_ENV, resolve_routes
 from integrations.host.run_host_matrix import (
     HOST_HARNESS_VERSION, HOST_RUNNER_FILES, REPO_DIR, SCRIPT_DIR,
     apply_benchmark_manifest, git_commit, parse_args, sha256_file,
@@ -25,7 +26,6 @@ from integrations.host.scenario_pack import discover
 
 CONTROLLER_FILES = (*HOST_RUNNER_FILES, "run_host_matrix.py", "benchmark_manifest.py", "matrix_preflight.py")
 TRANSPORT_DEFAULTS = {
-    "REPLAYBOOK_CLAUX_PROVIDER_ROUTES": "{}",
     "REPLAYBOOK_OPENAI_UPSTREAM": "https://openrouter.ai",
     "REPLAYBOOK_OPENAI_PROXY_PATH": "/api/v1",
 }
@@ -105,12 +105,13 @@ def freeze_cohort(name: str, profile: dict[str, Any], destination: Path,
         key: profile.get("environment", {}).get(key, os.environ.get(key, default))
         for key, default in TRANSPORT_DEFAULTS.items()
     }
-    routes = json.loads(transport["REPLAYBOOK_CLAUX_PROVIDER_ROUTES"])
+    profile_env = profile.get("environment", {})
+    transport[ROUTES_ENV] = (profile_env.get(ROUTES_ENV) or profile_env.get(LEGACY_ENV)
+                             or os.environ.get(ROUTES_ENV) or os.environ.get(LEGACY_ENV) or "")
+    routes = resolve_routes(args.agent_provider, env=transport)
     if not isinstance(routes, dict) or set(routes) - {"*"}:
         raise ValueError('cohort protocol must be shared, e.g. {"*":"openrouter"}, rather than keyed by model')
-    if any(value not in ("chat_completions", "openrouter", "responses", "anthropic") for value in routes.values()):
-        raise ValueError("invalid shared cohort protocol")
-    transport["REPLAYBOOK_CLAUX_PROVIDER_ROUTES"] = json.dumps(routes, sort_keys=True)
+    transport[ROUTES_ENV] = json.dumps(routes, sort_keys=True)
     destination = destination.expanduser().resolve()
     if destination.is_relative_to(manifest.pack_path):
         raise ValueError("cohort storage must be outside the source scenario pack")
@@ -166,6 +167,8 @@ def execution(profile: dict[str, Any], expected_identity: str | None = None) -> 
     if options - RUN_OPTIONS:
         raise ValueError("a frozen-cohort run may select models/effort, scenarios, ports, concurrency, and credentials only")
     for key, value in profile.get("environment", {}).items():
+        if key in (LEGACY_ENV, ROUTES_ENV):
+            key = ROUTES_ENV if ROUTES_ENV in cohort["environment"] else LEGACY_ENV
         if key in cohort["environment"] and value != cohort["environment"][key]:
             raise ValueError(f"profile cannot override frozen transport setting {key}")
     frozen_args = [value.replace("{cohort}", str(root)) for value in cohort["args"]]

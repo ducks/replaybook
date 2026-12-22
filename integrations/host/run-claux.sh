@@ -11,7 +11,7 @@ transcript="${REPLAYBOOK_TRANSCRIPT_FILE:-$eval_root/results/transcript.json}"
 native_output="${output}.native"
 reasoning_effort="${REPLAYBOOK_REASONING_EFFORT:-}"
 base_url="${REPLAYBOOK_OPENAI_BASE_URL:-}"
-provider_routes="${REPLAYBOOK_CLAUX_PROVIDER_ROUTES:-}"
+route="${REPLAYBOOK_AGENT_PROTOCOL:-chat_completions}"
 image_args=()
 if [[ -n "${REPLAYBOOK_IMAGE_ARTIFACTS_FILE:-}" ]]; then
   jq -e 'type == "array" and all(.[]; type == "object" and (.path | type == "string"))' \
@@ -28,21 +28,6 @@ if [[ -n "${REPLAYBOOK_IMAGE_ARTIFACTS_FILE:-}" ]]; then
   done < <(jq -r '.[].path' \
     "$REPLAYBOOK_IMAGE_ARTIFACTS_FILE")
 fi
-if [[ -z "$provider_routes" ]]; then
-  provider_routes='{}'
-fi
-
-route="$(
-  printf '%s' "$provider_routes" | jq -er --arg model "$model" '
-    (.[$model] // .["*"] // "chat_completions") as $route
-    | select($route == "chat_completions" or $route == "openrouter" or $route == "responses" or $route == "anthropic")
-    | $route
-  '
-)" || {
-  echo "REPLAYBOOK_CLAUX_PROVIDER_ROUTES must be a JSON object whose values are chat_completions, openrouter, responses, or anthropic" >&2
-  exit 2
-}
-
 "$claux" config init --provider openrouter --model "$model" >/dev/null
 config="$HOME/.config/claux/config.toml"
 if [[ -n "$base_url" ]]; then
@@ -54,9 +39,11 @@ case "$route" in
     sed -i 's/^protocol = .*/protocol = "chat_completions"/' "$config"
     ;;
   openrouter)
-    # Requires a Claux build supporting the explicit OpenRouter wire protocol.
-    # Unlike endpoint guessing, this preserves reasoning through a local proxy.
     sed -i 's/^protocol = .*/protocol = "openrouter"/' "$config"
+    grep -qx 'protocol = "openrouter"' "$config" || {
+      echo "Claux config is missing the OpenRouter protocol setting" >&2
+      exit 2
+    }
     ;;
   responses)
     sed -i 's/^protocol = .*/protocol = "responses"/' "$config"
@@ -64,6 +51,7 @@ case "$route" in
   anthropic)
     sed -i 's/^type = "openai"/type = "anthropic"/' "$config"
     ;;
+  *) echo "Unsupported provider protocol: $route" >&2; exit 2 ;;
 esac
 if [[ -n "$reasoning_effort" ]]; then
   profile="$(sed -n 's/^default_profile = "\([^"]*\)"/\1/p' "$config")"
