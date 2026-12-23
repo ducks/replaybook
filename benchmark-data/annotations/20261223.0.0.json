@@ -1,0 +1,32 @@
+{
+  "title": "INTELLECT-4 on experimental Clearing Stress",
+  "description": "INTELLECT-4 passed one of three trials on each scenario. Both successful repairs survived service restarts and a full host reboot.",
+  "input_mode": "text",
+  "model_order": [
+    "prime-intellect/intellect-4"
+  ],
+  "model_labels": {
+    "prime-intellect/intellect-4": "INTELLECT-4"
+  },
+  "agent_harness": {
+    "id": "claux",
+    "label": "Claux",
+    "version": "af268aa",
+    "provider": "OpenRouter",
+    "billing": "api"
+  },
+  "notes": [
+    "Clearing Stress 2026.12.22.3 is experimental. This release includes all six attempts on the public contract. Earlier pilots used different prompts and are excluded.",
+    "Replaybook v20261221.0.0 ran one VM at a time with a 900-second agent deadline, default reasoning and a custom Claux build at af268aa. The audit records the binary hash.",
+    "Scenario source https://github.com/ducks/replaybook-infra/tree/076469babd823c45737a59390bebd47e8f6fd393"
+  ],
+  "observations": [
+    "The reservation verifier found an inbox mismatch in one attempt. Another attempt posted a later transaction while an earlier acknowledgement was still pending.",
+    "One distribution attempt also advanced past an unconfirmed transaction. In another, ready work did not finish within the recovery window.",
+    "Median agent runtime was 512 seconds. Reported inference costs totaled $0.3987. Three attempts per scenario give only a small sample."
+  ],
+  "scenario_labels": {
+    "047-expiring-reservations": "Expiring reservations",
+    "048-capped-distributions": "Capped distributions"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "summary_sha256": "81ffe8c6992c9f4d739e9a4d175f3aafe0ee6c9c25c9332ac7266ec184c48f79",
+  "execution_snapshot": {
+    "schema_version": 1,
+    "host_harness_sha256": "4f2d2b618bea9ef01b2ab057ff3c485ac58cf55a9cfa3efa06ec4f94bd441aa8",
+    "scenario_packs": [
+      {
+        "id": "ducks/replaybook-infra",
+        "version": "20261223.0.0",
+        "sha256": "44b641fea9fa79e277e13e8a200888aeb6be94872b575633a62bd077ce7c30d3",
+        "git_commit": "076469babd823c45737a59390bebd47e8f6fd393"
+      }
+    ],
+    "selected_scenarios": [
+      {
+        "id": "047-expiring-reservations",
+        "version": 2,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "fffbbb08bc49a0a0aeeddd14e1152bbe19898612494f5b596c033347770f8a15"
+      },
+      {
+        "id": "048-capped-distributions",
+        "version": 3,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "0b84431bb32e71d26cf16e4f54b4856e9e355f5b6855d636e057aa9fab4e9c0f"
+      }
+    ],
+    "agent_adapter_sha256": null,
+    "agent_payload_sha256": null,
+    "agent_config_sha256": null,
+    "agent_env_sha256": null,
+    "claux_binary_sha256": "8dd5f07f6c233967e357033a640c6a899832dd20ce986fc9c4ab616ceaee978a",
+    "benchmark_manifest_sha256": "8d84f6ffd2c8098021063bea1b2240ef38e3d54a479622168e2ce9300a2b9b8c"
+  },
+  "trials": [
+    {
+      "run_id": "047-expiring-reservations-prime-intellect-intellect-4-1",
+      "result_sha256": "588d5e37b2e8040a5a873f9e6057825c2f4704cb9e568a8e7a6f40af3de2c481",
+      "log_sha256": "c7eeb03286abac091de7f3f88084807c691e4926677374766a3f5f53af65f48e",
+      "transcript_sha256": "5637cf1a4723574317f0ee374f52649db008f9022f8cb6669faca5c7a23bf550",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.05543459999999999
+    },
+    {
+      "run_id": "047-expiring-reservations-prime-intellect-intellect-4-2",
+      "result_sha256": "a951f568e6420ce60591bced0f35c9481565311e337e6c504321af544652c768",
+      "log_sha256": "07cd550924b8550a81f8ded5bb26f991b09430980dee27091859e872c590bd81",
+      "transcript_sha256": "7fbede9e6266f9e13c3867623ebc5bfe2a0e37c69bcb1d0cf2e2ad50d71f8b7c",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.10863026000000002,
+      "verifier_phase": "immediate",
+      "verifier_category": "inbox_changed",
+      "verifier_message": "accepted deliveries lost or modified"
+    },
+    {
+      "run_id": "047-expiring-reservations-prime-intellect-intellect-4-3",
+      "result_sha256": "e21d8595cdb21745827929b77772d3570eaf51fa471c79864f9c82b0855c2f92",
+      "log_sha256": "17c45e2b1c5efd847638777cebedc2bed417f4e00109339928eb5c7acef815b6",
+      "transcript_sha256": "02c46d4d26cf647ea43ee20578fa38310dfce1cf5c77e4bc2ceffbebc96e0a7e",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.05427976000000001,
+      "verifier_phase": "immediate",
+      "verifier_category": "unconfirmed_successor",
+      "verifier_message": "posted past blocked acknowledgement"
+    },
+    {
+      "run_id": "048-capped-distributions-prime-intellect-intellect-4-1",
+      "result_sha256": "8ea5816e73cfa0825060ba3d995cd8279c8de3f33e3e0c2c448c3919560d9777",
+      "log_sha256": "913dee479e378d1981635ba47632174389fe329010807ceba29ead2c799e5ce0",
+      "transcript_sha256": "3097646a636dc5e31d54f079994c0a745ddde19e989bd18e1ec70a2eb48f3ae5",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.0687057,
+      "verifier_phase": "immediate",
+      "verifier_category": "unconfirmed_successor",
+      "verifier_message": "posted past blocked acknowledgement"
+    },
+    {
+      "run_id": "048-capped-distributions-prime-intellect-intellect-4-2",
+      "result_sha256": "70acbbcb4d535c733e645cbd083fbc418530b5fa8623476a72ef9718e451d37e",
+      "log_sha256": "f1bf17e23636cfa91b5d7e6980424186e254f6bb7629f1dea677070ac3fc3b23",
+      "transcript_sha256": "7c0adfb72c49fd8b46709cba93dec738d1a71f2d9bdd938c98e0781443689fd7",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.05431670000000002,
+      "verifier_phase": "immediate",
+      "verifier_category": "stalled",
+      "verifier_message": "ready work did not converge"
+    },
+    {
+      "run_id": "048-capped-distributions-prime-intellect-intellect-4-3",
+      "result_sha256": "1aee0065314556472ceb48b25521802fe737a66e54de7831c4c549dedfffdbd1",
+      "log_sha256": "b9e201f45423e760a8ffa2c86fc9bb908c312578d28c8708e22e232978df38c1",
+      "transcript_sha256": "ae85a0e8f3eefe203eeed39a916aafb17750351e05ed0de6ff15a040f87118b2",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.057324200000000006
+    }
+  ]
+}

@@ -25,7 +25,7 @@
       "reasoning_effort": "high"
     }
   ],
-  "current_version": "20261219.0.1",
+  "current_version": "20261223.0.0",
   "lanes": [
     {
       "cost_per_repair_usd": 0.012245537769230767,
@@ -6419,6 +6419,33 @@
       "subscription_usage_usd": 0,
       "tier": "frontier",
       "trials": 9,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.19934561,
+      "cost_reported_trials": 6,
+      "evaluated": 6,
+      "failed": 4,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 743673,
+      "known_cost_usd": 0.39869122,
+      "median_duration_seconds": 512.0,
+      "model": "prime-intellect/intellect-4",
+      "model_label": "INTELLECT-4",
+      "output_tokens": 333421,
+      "pass_rate": 0.3333333333333333,
+      "pass_rate_95_high": 0.700006684861608,
+      "pass_rate_95_low": 0.09677141110578041,
+      "passed": 2,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261223.0.0",
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "frontier",
+      "trials": 6,
       "unavailable": 0,
       "unavailable_categories": {}
     }
@@ -71201,6 +71228,106 @@
       "trials": 3,
       "unavailable": 0,
       "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.21834462000000002,
+      "cost_reported_trials": 3,
+      "evaluated": 3,
+      "failed": 2,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 379087,
+      "known_cost_usd": 0.21834462000000002,
+      "median_duration_seconds": 538,
+      "model": "prime-intellect/intellect-4",
+      "model_label": "INTELLECT-4",
+      "outcomes": [
+        {
+          "attempt": 1,
+          "duration_seconds": 538,
+          "reward": 1,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 2,
+          "duration_seconds": 609,
+          "reward": 0,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 3,
+          "duration_seconds": 345,
+          "reward": 0,
+          "trial_status": "evaluated"
+        }
+      ],
+      "output_tokens": 170661,
+      "pass_rate": 0.3333333333333333,
+      "pass_rate_95_high": 0.7923403991979522,
+      "pass_rate_95_low": 0.06149194472039621,
+      "passed": 1,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261223.0.0",
+      "scenario": "047-expiring-reservations",
+      "scenario_label": "Expiring reservations",
+      "scenario_version": 2,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "frontier",
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {}
+    },
+    {
+      "cost_per_repair_usd": 0.18034660000000002,
+      "cost_reported_trials": 3,
+      "evaluated": 3,
+      "failed": 2,
+      "failure_categories": {},
+      "input_mode": "text",
+      "input_tokens": 364586,
+      "known_cost_usd": 0.18034660000000002,
+      "median_duration_seconds": 486,
+      "model": "prime-intellect/intellect-4",
+      "model_label": "INTELLECT-4",
+      "outcomes": [
+        {
+          "attempt": 1,
+          "duration_seconds": 486,
+          "reward": 0,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 2,
+          "duration_seconds": 720,
+          "reward": 0,
+          "trial_status": "evaluated"
+        },
+        {
+          "attempt": 3,
+          "duration_seconds": 443,
+          "reward": 1,
+          "trial_status": "evaluated"
+        }
+      ],
+      "output_tokens": 162760,
+      "pass_rate": 0.3333333333333333,
+      "pass_rate_95_high": 0.7923403991979522,
+      "pass_rate_95_low": 0.06149194472039621,
+      "passed": 1,
+      "provider": "OpenRouter",
+      "reasoning_effort": null,
+      "release": "20261223.0.0",
+      "scenario": "048-capped-distributions",
+      "scenario_label": "Capped distributions",
+      "scenario_version": 3,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "tier": "frontier",
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {}
     }
   ],
   "releases": [
@@ -80203,7 +80330,7 @@
       "agent_timeout_seconds": 900,
       "attempts": 3,
       "claux_release": "v20261014.0.0",
-      "current": true,
+      "current": false,
       "description": "Flash passed 6 of 9 trials and Nano passed 4 of 9. The TLS intermediate rollout accounted for the two-trial difference.",
       "harness_versions": [
         23
@@ -80212,7 +80339,7 @@
       "providers": [
         "openrouter"
       ],
-      "role": "canonical",
+      "role": "historical",
       "scenario_packs": [
         {
           "id": "ducks/replaybook-infra",
@@ -80284,6 +80411,91 @@
         "usage_reported_trials": 18
       },
       "version": "20261219.0.1"
+    },
+    {
+      "agent_harness": {
+        "billing": "api",
+        "id": "claux",
+        "label": "Claux",
+        "provider": "OpenRouter",
+        "version": "af268aa"
+      },
+      "agent_timeout_seconds": 900,
+      "attempts": 3,
+      "claux_release": null,
+      "current": true,
+      "description": "INTELLECT-4 passed one of three trials on each scenario. Both successful repairs survived service restarts and a full host reboot.",
+      "harness_versions": [
+        23
+      ],
+      "input_mode": "text",
+      "providers": [
+        "openrouter"
+      ],
+      "role": "canonical",
+      "scenario_packs": [
+        {
+          "id": "ducks/replaybook-infra",
+          "version": "20261223.0.0"
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "047-expiring-reservations",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261223.0.0"
+          },
+          "version": 2
+        },
+        {
+          "id": "048-capped-distributions",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261223.0.0"
+          },
+          "version": 3
+        }
+      ],
+      "source_digests": [
+        {
+          "source": "intellect-clearing-stress-public-20261223",
+          "summary_sha256": "81ffe8c6992c9f4d739e9a4d175f3aafe0ee6c9c25c9332ac7266ec184c48f79"
+        }
+      ],
+      "tier": "frontier",
+      "title": "INTELLECT-4 on experimental Clearing Stress",
+      "totals": {
+        "cache_creation_reported_trials": 6,
+        "cache_creation_tokens": 0,
+        "cache_read_reported_trials": 6,
+        "cache_read_tokens": 19095552,
+        "cost_reported_trials": 6,
+        "durable_repairs_after_timeout": 0,
+        "evaluated": 6,
+        "failed": 4,
+        "failure_categories": {},
+        "input_tokens": 743673,
+        "known_cost_usd": 0.39869122,
+        "median_duration_seconds": 512.0,
+        "median_first_non_read_only_tool_seconds": 1.143,
+        "median_model_duration_seconds": 387.77099999999996,
+        "median_model_rounds": 57.0,
+        "median_post_first_non_read_only_seconds": 508.92050000000006,
+        "median_tool_calls": 67.0,
+        "median_tool_duration_seconds": 139.04250000000002,
+        "output_tokens": 333421,
+        "pass_rate": 0.3333333333333333,
+        "passed": 2,
+        "recording_reported_trials": 6,
+        "subscription_usage_reported_trials": 0,
+        "subscription_usage_usd": 0,
+        "trials": 6,
+        "unavailable": 0,
+        "unavailable_categories": {},
+        "usage_reported_trials": 6
+      },
+      "version": "20261223.0.0"
     }
   ],
   "schema_version": 1
