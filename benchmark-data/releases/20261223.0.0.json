@@ -1,0 +1,605 @@
+{
+  "by_model": [
+    {
+      "cache_creation_reported_trials": 6,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 6,
+      "cache_read_tokens": 19095552,
+      "cost_reported_trials": 6,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 6,
+      "failed": 4,
+      "failure_categories": {},
+      "input_tokens": 743673,
+      "known_cost_usd": 0.39869122,
+      "median_duration_seconds": 512.0,
+      "median_first_non_read_only_tool_seconds": 1.143,
+      "median_model_duration_seconds": 387.77099999999996,
+      "median_model_rounds": 57.0,
+      "median_post_first_non_read_only_seconds": 508.92050000000006,
+      "median_tool_calls": 67.0,
+      "median_tool_duration_seconds": 139.04250000000002,
+      "model": "prime-intellect/intellect-4",
+      "output_tokens": 333421,
+      "pass_rate": 0.3333333333333333,
+      "passed": 2,
+      "provider": "openrouter",
+      "recording_reported_trials": 6,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 6,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 6
+    }
+  ],
+  "by_scenario_model": [
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 11217152,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 2,
+      "failure_categories": {},
+      "input_tokens": 379087,
+      "known_cost_usd": 0.21834462000000002,
+      "median_duration_seconds": 538,
+      "median_first_non_read_only_tool_seconds": 1.064,
+      "median_model_duration_seconds": 314.426,
+      "median_model_rounds": 62,
+      "median_post_first_non_read_only_seconds": 535.8770000000001,
+      "median_tool_calls": 80,
+      "median_tool_duration_seconds": 145.904,
+      "model": "prime-intellect/intellect-4",
+      "output_tokens": 170661,
+      "pass_rate": 0.3333333333333333,
+      "passed": 1,
+      "provider": "openrouter",
+      "recording_reported_trials": 3,
+      "scenario": "047-expiring-reservations",
+      "scenario_version": 2,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    },
+    {
+      "cache_creation_reported_trials": 3,
+      "cache_creation_tokens": 0,
+      "cache_read_reported_trials": 3,
+      "cache_read_tokens": 7878400,
+      "cost_reported_trials": 3,
+      "durable_repairs_after_timeout": 0,
+      "evaluated": 3,
+      "failed": 2,
+      "failure_categories": {},
+      "input_tokens": 364586,
+      "known_cost_usd": 0.18034660000000002,
+      "median_duration_seconds": 486,
+      "median_first_non_read_only_tool_seconds": 1.324,
+      "median_model_duration_seconds": 424.159,
+      "median_model_rounds": 49,
+      "median_post_first_non_read_only_seconds": 481.964,
+      "median_tool_calls": 53,
+      "median_tool_duration_seconds": 132.181,
+      "model": "prime-intellect/intellect-4",
+      "output_tokens": 162760,
+      "pass_rate": 0.3333333333333333,
+      "passed": 1,
+      "provider": "openrouter",
+      "recording_reported_trials": 3,
+      "scenario": "048-capped-distributions",
+      "scenario_version": 3,
+      "subscription_usage_reported_trials": 0,
+      "subscription_usage_usd": 0,
+      "trials": 3,
+      "unavailable": 0,
+      "unavailable_categories": {},
+      "usage_reported_trials": 3
+    }
+  ],
+  "compatibility": {
+    "agent": {
+      "adapter": "builtin:claux",
+      "name": "claux",
+      "payload": null
+    },
+    "agent_harness": {
+      "billing": "api",
+      "id": "claux",
+      "label": "Claux",
+      "provider": "OpenRouter",
+      "version": "af268aa"
+    },
+    "agent_timeout_seconds": 900,
+    "attempts": 3,
+    "benchmark_manifest": {
+      "id": "replaybook-infra-clearing-stress",
+      "schema_version": 1,
+      "sha256": "8d84f6ffd2c8098021063bea1b2240ef38e3d54a479622168e2ce9300a2b9b8c",
+      "status": "experimental",
+      "tier": "frontier",
+      "version": "2026.12.22.3"
+    },
+    "benchmark_tier": "frontier",
+    "claux_release": null,
+    "execution_snapshot": {
+      "agent_adapter_sha256": null,
+      "agent_config_sha256": null,
+      "agent_env_sha256": null,
+      "agent_payload_sha256": null,
+      "benchmark_manifest_sha256": "8d84f6ffd2c8098021063bea1b2240ef38e3d54a479622168e2ce9300a2b9b8c",
+      "claux_binary_sha256": "8dd5f07f6c233967e357033a640c6a899832dd20ce986fc9c4ab616ceaee978a",
+      "host_harness_sha256": "4f2d2b618bea9ef01b2ab057ff3c485ac58cf55a9cfa3efa06ec4f94bd441aa8",
+      "scenario_packs": [
+        {
+          "id": "ducks/replaybook-infra"
+        }
+      ],
+      "schema_version": 1,
+      "selected_scenarios": [
+        {
+          "id": "047-expiring-reservations",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "fffbbb08bc49a0a0aeeddd14e1152bbe19898612494f5b596c033347770f8a15",
+          "version": 2
+        },
+        {
+          "id": "048-capped-distributions",
+          "pack_id": "ducks/replaybook-infra",
+          "sha256": "0b84431bb32e71d26cf16e4f54b4856e9e355f5b6855d636e057aa9fab4e9c0f",
+          "version": 3
+        }
+      ]
+    },
+    "harness_version": 23,
+    "harness_versions": [
+      23
+    ],
+    "providers": [
+      "openrouter"
+    ],
+    "reasoning_efforts": [],
+    "scenario_packs": [
+      {
+        "id": "ducks/replaybook-infra",
+        "version": "20261223.0.0"
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "047-expiring-reservations",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261223.0.0"
+        },
+        "version": 2
+      },
+      {
+        "id": "048-capped-distributions",
+        "pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261223.0.0"
+        },
+        "version": 3
+      }
+    ],
+    "suite": "replaybook-host-matrix-v1"
+  },
+  "corrections": [],
+  "description": "INTELLECT-4 passed one of three trials on each scenario. Both successful repairs survived service restarts and a full host reboot.",
+  "input_mode": "text",
+  "model_labels": {
+    "prime-intellect/intellect-4": "INTELLECT-4"
+  },
+  "model_order": [
+    "prime-intellect/intellect-4"
+  ],
+  "notes": [
+    "Clearing Stress 2026.12.22.3 is experimental. This release includes all six attempts on the public contract. Earlier pilots used different prompts and are excluded.",
+    "Replaybook v20261221.0.0 ran one VM at a time with a 900-second agent deadline, default reasoning and a custom Claux build at af268aa. The audit records the binary hash.",
+    "Scenario source https://github.com/ducks/replaybook-infra/tree/076469babd823c45737a59390bebd47e8f6fd393"
+  ],
+  "observations": [
+    "The reservation verifier found an inbox mismatch in one attempt. Another attempt posted a later transaction while an earlier acknowledgement was still pending.",
+    "One distribution attempt also advanced past an unconfirmed transaction. In another, ready work did not finish within the recovery window.",
+    "Median agent runtime was 512 seconds. Reported inference costs totaled $0.3987. Three attempts per scenario give only a small sample."
+  ],
+  "reproduction_command": null,
+  "runs": [
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 538,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-23T09:08:12Z",
+      "model": "prime-intellect/intellect-4",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.222,
+        "model_duration_seconds": 305.242,
+        "model_rounds": 62,
+        "post_first_non_read_only_seconds": 535.8770000000001,
+        "tool_calls": 80,
+        "tool_duration_seconds": 231.18,
+        "total_duration_seconds": 537.099
+      },
+      "reward": 1,
+      "run_id": "047-expiring-reservations-prime-intellect-intellect-4-1",
+      "scenario": "047-expiring-reservations",
+      "scenario_version": 2,
+      "started_at": "2026-12-23T08:58:07Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 2534400,
+        "cost_source": "provider",
+        "cost_usd": 0.05543459999999999,
+        "input_tokens": 107490,
+        "output_tokens": 48354,
+        "rounds": 62,
+        "tool_calls": 80
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 609,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": "HTTP repair did not recover",
+      "failure_category": null,
+      "finished_at": "2026-12-23T09:18:46Z",
+      "model": "prime-intellect/intellect-4",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.036,
+        "model_duration_seconds": 458.825,
+        "model_rounds": 101,
+        "post_first_non_read_only_seconds": 605.298,
+        "tool_calls": 115,
+        "tool_duration_seconds": 145.904,
+        "total_duration_seconds": 606.334
+      },
+      "reward": 0,
+      "run_id": "047-expiring-reservations-prime-intellect-intellect-4-2",
+      "scenario": "047-expiring-reservations",
+      "scenario_version": 2,
+      "started_at": "2026-12-23T09:08:37Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 6374656,
+        "cost_source": "provider",
+        "cost_usd": 0.10863026000000002,
+        "input_tokens": 166653,
+        "output_tokens": 70546,
+        "rounds": 101,
+        "tool_calls": 115
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": false,
+        "immediate_http": false,
+        "service_restart": false
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 345,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": "HTTP repair did not recover",
+      "failure_category": null,
+      "finished_at": "2026-12-23T09:25:08Z",
+      "model": "prime-intellect/intellect-4",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.064,
+        "model_duration_seconds": 314.426,
+        "model_rounds": 52,
+        "post_first_non_read_only_seconds": 342.34,
+        "tool_calls": 61,
+        "tool_duration_seconds": 28.316,
+        "total_duration_seconds": 343.404
+      },
+      "reward": 0,
+      "run_id": "047-expiring-reservations-prime-intellect-intellect-4-3",
+      "scenario": "047-expiring-reservations",
+      "scenario_version": 2,
+      "started_at": "2026-12-23T09:19:20Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 2308096,
+        "cost_source": "provider",
+        "cost_usd": 0.05427976000000001,
+        "input_tokens": 104944,
+        "output_tokens": 51761,
+        "rounds": 52,
+        "tool_calls": 61
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": false,
+        "immediate_http": false,
+        "service_restart": false
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 486,
+      "agent_timeout_seconds": 900,
+      "attempt": 1,
+      "failure": "HTTP repair did not recover",
+      "failure_category": null,
+      "finished_at": "2026-12-23T09:33:53Z",
+      "model": "prime-intellect/intellect-4",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 2.444,
+        "model_duration_seconds": 351.383,
+        "model_rounds": 63,
+        "post_first_non_read_only_seconds": 481.964,
+        "tool_calls": 73,
+        "tool_duration_seconds": 132.181,
+        "total_duration_seconds": 484.408
+      },
+      "reward": 0,
+      "run_id": "048-capped-distributions-prime-intellect-intellect-4-1",
+      "scenario": "048-capped-distributions",
+      "scenario_version": 3,
+      "started_at": "2026-12-23T09:25:40Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 3370240,
+        "cost_source": "provider",
+        "cost_usd": 0.0687057,
+        "input_tokens": 126965,
+        "output_tokens": 55767,
+        "rounds": 63,
+        "tool_calls": 73
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": false,
+        "immediate_http": false,
+        "service_restart": false
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 720,
+      "agent_timeout_seconds": 900,
+      "attempt": 2,
+      "failure": "HTTP repair did not recover",
+      "failure_category": null,
+      "finished_at": "2026-12-23T09:46:37Z",
+      "model": "prime-intellect/intellect-4",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 0.85,
+        "model_duration_seconds": 431.319,
+        "model_rounds": 49,
+        "post_first_non_read_only_seconds": 717.028,
+        "tool_calls": 50,
+        "tool_duration_seconds": 286.022,
+        "total_duration_seconds": 717.878
+      },
+      "reward": 0,
+      "run_id": "048-capped-distributions-prime-intellect-intellect-4-2",
+      "scenario": "048-capped-distributions",
+      "scenario_version": 3,
+      "started_at": "2026-12-23T09:34:35Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 2152960,
+        "cost_source": "provider",
+        "cost_usd": 0.05431670000000002,
+        "input_tokens": 113415,
+        "output_tokens": 53614,
+        "rounds": 49,
+        "tool_calls": 50
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": false,
+        "immediate_http": false,
+        "service_restart": false
+      }
+    },
+    {
+      "agent": "claux",
+      "agent_duration_seconds": 443,
+      "agent_timeout_seconds": 900,
+      "attempt": 3,
+      "failure": null,
+      "failure_category": null,
+      "finished_at": "2026-12-23T09:55:32Z",
+      "model": "prime-intellect/intellect-4",
+      "provider": "openrouter",
+      "reasoning_effort": null,
+      "recording": {
+        "first_non_read_only_tool_seconds": 1.324,
+        "model_duration_seconds": 424.159,
+        "model_rounds": 48,
+        "post_first_non_read_only_seconds": 440.147,
+        "tool_calls": 53,
+        "tool_duration_seconds": 16.73,
+        "total_duration_seconds": 441.471
+      },
+      "reward": 1,
+      "run_id": "048-capped-distributions-prime-intellect-intellect-4-3",
+      "scenario": "048-capped-distributions",
+      "scenario_version": 3,
+      "started_at": "2026-12-23T09:47:06Z",
+      "trial_status": "evaluated",
+      "usage": {
+        "cache_creation_tokens": 0,
+        "cache_read_tokens": 2355200,
+        "cost_source": "provider",
+        "cost_usd": 0.057324200000000006,
+        "input_tokens": 124206,
+        "output_tokens": 53379,
+        "rounds": 48,
+        "tool_calls": 53
+      },
+      "verification": {
+        "after_agent_timeout": null,
+        "host_reboot": true,
+        "immediate_http": true,
+        "service_restart": true
+      }
+    }
+  ],
+  "scenario_labels": {
+    "047-expiring-reservations": "Expiring reservations",
+    "048-capped-distributions": "Capped distributions"
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "agent": {
+        "adapter": "builtin:claux",
+        "name": "claux",
+        "payload": null,
+        "provider": "openrouter"
+      },
+      "agent_timeout_seconds": 900,
+      "attempts": 3,
+      "benchmark_manifest": {
+        "id": "replaybook-infra-clearing-stress",
+        "schema_version": 1,
+        "sha256": "8d84f6ffd2c8098021063bea1b2240ef38e3d54a479622168e2ce9300a2b9b8c",
+        "status": "experimental",
+        "tier": "frontier",
+        "version": "2026.12.22.3"
+      },
+      "benchmark_tier": "frontier",
+      "claux_release": null,
+      "concurrency": 1,
+      "execution_snapshot": {
+        "agent_adapter_sha256": null,
+        "agent_config_sha256": null,
+        "agent_env_sha256": null,
+        "agent_payload_sha256": null,
+        "benchmark_manifest_sha256": "8d84f6ffd2c8098021063bea1b2240ef38e3d54a479622168e2ce9300a2b9b8c",
+        "claux_binary_sha256": "8dd5f07f6c233967e357033a640c6a899832dd20ce986fc9c4ab616ceaee978a",
+        "host_harness_sha256": "4f2d2b618bea9ef01b2ab057ff3c485ac58cf55a9cfa3efa06ec4f94bd441aa8",
+        "scenario_packs": [
+          {
+            "git_commit": "076469babd823c45737a59390bebd47e8f6fd393",
+            "id": "ducks/replaybook-infra",
+            "sha256": "44b641fea9fa79e277e13e8a200888aeb6be94872b575633a62bd077ce7c30d3",
+            "version": "20261223.0.0"
+          }
+        ],
+        "schema_version": 1,
+        "selected_scenarios": [
+          {
+            "id": "047-expiring-reservations",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "fffbbb08bc49a0a0aeeddd14e1152bbe19898612494f5b596c033347770f8a15",
+            "version": 2
+          },
+          {
+            "id": "048-capped-distributions",
+            "pack_id": "ducks/replaybook-infra",
+            "sha256": "0b84431bb32e71d26cf16e4f54b4856e9e355f5b6855d636e057aa9fab4e9c0f",
+            "version": 3
+          }
+        ]
+      },
+      "finished_at": "2026-12-23T09:55:42.703521Z",
+      "harness_version": 23,
+      "harness_versions": [
+        23
+      ],
+      "models": [
+        "prime-intellect/intellect-4"
+      ],
+      "reasoning_efforts": [],
+      "replaybook_commit": "945d6c8d4f1cb084c9e4a4de8a7aa9d8190854ca",
+      "scenario_packs": [
+        {
+          "id": "ducks/replaybook-infra",
+          "version": "20261223.0.0"
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "047-expiring-reservations",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261223.0.0"
+          },
+          "version": 2
+        },
+        {
+          "id": "048-capped-distributions",
+          "pack": {
+            "id": "ducks/replaybook-infra",
+            "version": "20261223.0.0"
+          },
+          "version": 3
+        }
+      ],
+      "source": "intellect-clearing-stress-public-20261223",
+      "started_at": "2026-12-23T08:57:39.984895Z",
+      "suite": "replaybook-host-matrix-v1",
+      "summary_sha256": "81ffe8c6992c9f4d739e9a4d175f3aafe0ee6c9c25c9332ac7266ec184c48f79"
+    }
+  ],
+  "tier": "frontier",
+  "title": "INTELLECT-4 on experimental Clearing Stress",
+  "totals": {
+    "cache_creation_reported_trials": 6,
+    "cache_creation_tokens": 0,
+    "cache_read_reported_trials": 6,
+    "cache_read_tokens": 19095552,
+    "cost_reported_trials": 6,
+    "durable_repairs_after_timeout": 0,
+    "evaluated": 6,
+    "failed": 4,
+    "failure_categories": {},
+    "input_tokens": 743673,
+    "known_cost_usd": 0.39869122,
+    "median_duration_seconds": 512.0,
+    "median_first_non_read_only_tool_seconds": 1.143,
+    "median_model_duration_seconds": 387.77099999999996,
+    "median_model_rounds": 57.0,
+    "median_post_first_non_read_only_seconds": 508.92050000000006,
+    "median_tool_calls": 67.0,
+    "median_tool_duration_seconds": 139.04250000000002,
+    "output_tokens": 333421,
+    "pass_rate": 0.3333333333333333,
+    "passed": 2,
+    "recording_reported_trials": 6,
+    "subscription_usage_reported_trials": 0,
+    "subscription_usage_usd": 0,
+    "trials": 6,
+    "unavailable": 0,
+    "unavailable_categories": {},
+    "usage_reported_trials": 6
+  },
+  "version": "20261223.0.0"
+}

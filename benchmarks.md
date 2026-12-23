@@ -9,20 +9,19 @@ with different scenario sets, verifier versions, agent harnesses, or attempt
 counts should not be compared as if they were one controlled experiment.
 
 <!-- replaybook:current-benchmark:start -->
-## Mistral 5 Flash and Nano on Network Hard
+## INTELLECT-4 on experimental Clearing Stress
 
-Flash passed 6 of 9 trials and Nano passed 4 of 9. The TLS intermediate rollout accounted for the two-trial difference.
+INTELLECT-4 passed one of three trials on each scenario. Both successful repairs survived service restarts and a full host reboot.
 
-Benchmark release: `20261219.0.1`
+Benchmark release: `20261223.0.0`
 Benchmark tier: `frontier`
 
-Scenario packs: `ducks/replaybook-infra@20261204.0.6`
+Scenario packs: `ducks/replaybook-infra@20261223.0.0`
 
 | Model | Durable repairs | Pass rate | Median | Known cost | Cost per repair |
 |---|---:|---:|---:|---:|---:|
-| Mistral 5 Flash · openrouter | 6/9 | 67% | 2:11 | $0.2027 | $0.0338 |
-| Mistral 5 Nano · openrouter | 4/9 | 44% | 0:59 | $0.0846 | $0.0211 |
-| **Total** | **10/18** | **56%** | **1:16** | **$0.2873** | **$0.0287** |
+| INTELLECT-4 · openrouter | 2/6 | 33% | 8:32 | $0.3987 | $0.1993 |
+| **Total** | **2/6** | **33%** | **8:32** | **$0.3987** | **$0.1993** |
 
 ### Execution recording
 
@@ -30,36 +29,33 @@ Medians across trials with execution recording. Round time sums recorded model/a
 
 | Model | Recorded | Rounds | Round time | Tools | Tool time | First non-read | After non-read |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Mistral 5 Flash · openrouter | 9/9 | 22 | 1:54 | 44 | 0:08 | 0:05 | 2:04 |
-| Mistral 5 Nano · openrouter | 9/9 | 20 | 0:50 | 40 | 0:05 | 0:03 | 0:55 |
+| INTELLECT-4 · openrouter | 6/6 | 57 | 6:28 | 67 | 2:19 | 0:01 | 8:29 |
 
-Both models passed two of three trials each on SRV rollover and split DNS. Flash passed two TLS intermediate rollouts. Nano failed all three.
+The reservation verifier found an inbox mismatch in one attempt. Another attempt posted a later transaction while an earlier acknowledgement was still pending.
 
-In all five Nano failures and one Flash failure, the gateway returned HTTP 200 during an invalid TLS peer check. This observation alone does not identify the cause.
+One distribution attempt also advanced past an unconfirmed transaction. In another, ready work did not finish within the recovery window.
 
-The other Flash failures involved a changed gateway trust source and a connection reset. All eight failed trials count toward the scores.
-
-Median agent runtime was 131 seconds for Flash and 59 seconds for Nano. Reported inference costs totaled $0.2027 for Flash and $0.0846 for Nano.
+Median agent runtime was 512 seconds. Reported inference costs totaled $0.3987. Three attempts per scenario give only a small sample.
 
 ### Scenario breakdown
 
-| Scenario | Version | Mistral 5 Flash · openrouter | Mistral 5 Nano · openrouter |
-|---|---:|---:|---:|
-| SRV endpoint rollover | v5 | 2/3, 2:11 | 2/3, 0:59 |
-| Split DNS negative cache | v5 | 2/3, 2:07 | 2/3, 0:56 |
-| TLS intermediate rollout | v5 | 2/3, 2:21 | 0/3, 1:08 |
+| Scenario | Version | INTELLECT-4 · openrouter |
+|---|---:|---:|
+| Expiring reservations | v2 | 1/3, 8:58 |
+| Capped distributions | v3 | 1/3, 8:06 |
 
 ### Failure categories
 
 
 ### Source matrices
 
-- `mistral5-network-hard-20261218`: mistralai/mistral-5-flash, mistralai/mistral-5-nano; Replaybook `294001ec`
+- `intellect-clearing-stress-public-20261223`: prime-intellect/intellect-4; Replaybook `945d6c8d`
 
 ### Run notes
 
-- Three attempts per model and scenario ran one VM at a time with a 900-second agent deadline, host harness 23 and default reasoning. The frozen controller includes a local header change for OpenCode. Both models used OpenRouter.
-- All trials were evaluated on the first run. Costs cover provider-reported inference. These small samples describe this experimental suite only.
+- Clearing Stress 2026.12.22.3 is experimental. This release includes all six attempts on the public contract. Earlier pilots used different prompts and are excluded.
+- Replaybook v20261221.0.0 ran one VM at a time with a 900-second agent deadline, default reasoning and a custom Claux build at af268aa. The audit records the binary hash.
+- Scenario source https://github.com/ducks/replaybook-infra/tree/076469babd823c45737a59390bebd47e8f6fd393
 
 <!-- replaybook:current-benchmark:end -->
 

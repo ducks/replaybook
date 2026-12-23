@@ -79,7 +79,7 @@
       ]
     }
   ],
-  "generated_from": "20261219.0.1",
+  "generated_from": "20261223.0.0",
   "profiles": [
     {
       "model": "deepseek/deepseek-v4-flash-0731",
@@ -8366,6 +8366,125 @@
           "id": "claux",
           "label": "Claux",
           "provider": "OpenRouter",
+          "version": "af268aa"
+        },
+        "agent_name": "claux",
+        "agent_timeout_seconds": 900,
+        "attempts": 3,
+        "claux_binary_sha256": "8dd5f07f6c233967e357033a640c6a899832dd20ce986fc9c4ab616ceaee978a",
+        "claux_release": null,
+        "harness_versions": [
+          23
+        ],
+        "host_harness_sha256": "4f2d2b618bea9ef01b2ab057ff3c485ac58cf55a9cfa3efa06ec4f94bd441aa8",
+        "scenario_pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261223.0.0"
+        },
+        "scenario_snapshot_sha256": "0b84431bb32e71d26cf16e4f54b4856e9e355f5b6855d636e057aa9fab4e9c0f",
+        "tier": "frontier"
+      },
+      "cells": [
+        {
+          "model": "deepseek/deepseek-v4-flash-0731",
+          "model_label": "DeepSeek V4 Flash 0731",
+          "provider": "OpenRouter",
+          "reasoning_effort": "high",
+          "status": "missing",
+          "tiers": [
+            "core",
+            "full",
+            "frontier",
+            "unclassified"
+          ]
+        },
+        {
+          "model": "google/gemini-3.7-flash",
+          "model_label": "Gemini 3.7 Flash",
+          "provider": "OpenRouter",
+          "reasoning_effort": "high",
+          "status": "missing",
+          "tiers": [
+            "core",
+            "full",
+            "frontier",
+            "unclassified"
+          ]
+        },
+        {
+          "model": "openai/gpt-5.6-luna",
+          "model_label": "GPT-5.6 Luna",
+          "provider": "OpenRouter",
+          "reasoning_effort": "high",
+          "status": "missing",
+          "tiers": [
+            "core",
+            "full",
+            "frontier",
+            "unclassified"
+          ]
+        },
+        {
+          "model": "openai/gpt-5.6-luna",
+          "model_label": "GPT-5.6 Luna",
+          "provider": "Vercel AI Gateway",
+          "reasoning_effort": "high",
+          "status": "missing",
+          "tiers": [
+            "unclassified"
+          ]
+        },
+        {
+          "model": "anthropic/claude-sonnet-5",
+          "model_label": "Claude Sonnet 5",
+          "provider": "OpenRouter",
+          "reasoning_effort": "high",
+          "status": "missing",
+          "tiers": [
+            "core",
+            "unclassified"
+          ]
+        },
+        {
+          "model": "qwen/qwen3.8-2.4t-a95b",
+          "model_label": "Qwen3.8 2.4T A95B",
+          "provider": "OpenRouter",
+          "reasoning_effort": "high",
+          "status": "missing",
+          "tiers": [
+            "core",
+            "full",
+            "frontier",
+            "unclassified"
+          ]
+        },
+        {
+          "model": "z-ai/glm-5.3",
+          "model_label": "GLM 5.3",
+          "provider": "OpenRouter",
+          "reasoning_effort": "high",
+          "status": "missing",
+          "tiers": [
+            "core",
+            "full"
+          ]
+        }
+      ],
+      "evidence_url": "benchmark-scenario.html?scenario=048-capped-distributions",
+      "release": "20261223.0.0",
+      "scenario": "048-capped-distributions",
+      "scenario_label": "Capped distributions",
+      "scenario_version": 3
+    },
+    {
+      "boundary": {
+        "agent_adapter": "builtin:claux",
+        "agent_adapter_sha256": null,
+        "agent_harness": {
+          "billing": "api",
+          "id": "claux",
+          "label": "Claux",
+          "provider": "OpenRouter",
           "version": "v20261014.0.0"
         },
         "agent_name": "claux",
@@ -8475,6 +8594,125 @@
       "scenario": "034-checkout-dependency-rollout",
       "scenario_label": "Checkout dependency rollout",
       "scenario_version": 1
+    },
+    {
+      "boundary": {
+        "agent_adapter": "builtin:claux",
+        "agent_adapter_sha256": null,
+        "agent_harness": {
+          "billing": "api",
+          "id": "claux",
+          "label": "Claux",
+          "provider": "OpenRouter",
+          "version": "af268aa"
+        },
+        "agent_name": "claux",
+        "agent_timeout_seconds": 900,
+        "attempts": 3,
+        "claux_binary_sha256": "8dd5f07f6c233967e357033a640c6a899832dd20ce986fc9c4ab616ceaee978a",
+        "claux_release": null,
+        "harness_versions": [
+          23
+        ],
+        "host_harness_sha256": "4f2d2b618bea9ef01b2ab057ff3c485ac58cf55a9cfa3efa06ec4f94bd441aa8",
+        "scenario_pack": {
+          "id": "ducks/replaybook-infra",
+          "version": "20261223.0.0"
+        },
+        "scenario_snapshot_sha256": "fffbbb08bc49a0a0aeeddd14e1152bbe19898612494f5b596c033347770f8a15",
+        "tier": "frontier"
+      },
+      "cells": [
+        {
+          "model": "deepseek/deepseek-v4-flash-0731",
+          "model_label": "DeepSeek V4 Flash 0731",
+          "provider": "OpenRouter",
+          "reasoning_effort": "high",
+          "status": "missing",
+          "tiers": [
+            "core",
+            "full",
+            "frontier",
+            "unclassified"
+          ]
+        },
+        {
+          "model": "google/gemini-3.7-flash",
+          "model_label": "Gemini 3.7 Flash",
+          "provider": "OpenRouter",
+          "reasoning_effort": "high",
+          "status": "missing",
+          "tiers": [
+            "core",
+            "full",
+            "frontier",
+            "unclassified"
+          ]
+        },
+        {
+          "model": "openai/gpt-5.6-luna",
+          "model_label": "GPT-5.6 Luna",
+          "provider": "OpenRouter",
+          "reasoning_effort": "high",
+          "status": "missing",
+          "tiers": [
+            "core",
+            "full",
+            "frontier",
+            "unclassified"
+          ]
+        },
+        {
+          "model": "openai/gpt-5.6-luna",
+          "model_label": "GPT-5.6 Luna",
+          "provider": "Vercel AI Gateway",
+          "reasoning_effort": "high",
+          "status": "missing",
+          "tiers": [
+            "unclassified"
+          ]
+        },
+        {
+          "model": "anthropic/claude-sonnet-5",
+          "model_label": "Claude Sonnet 5",
+          "provider": "OpenRouter",
+          "reasoning_effort": "high",
+          "status": "missing",
+          "tiers": [
+            "core",
+            "unclassified"
+          ]
+        },
+        {
+          "model": "qwen/qwen3.8-2.4t-a95b",
+          "model_label": "Qwen3.8 2.4T A95B",
+          "provider": "OpenRouter",
+          "reasoning_effort": "high",
+          "status": "missing",
+          "tiers": [
+            "core",
+            "full",
+            "frontier",
+            "unclassified"
+          ]
+        },
+        {
+          "model": "z-ai/glm-5.3",
+          "model_label": "GLM 5.3",
+          "provider": "OpenRouter",
+          "reasoning_effort": "high",
+          "status": "missing",
+          "tiers": [
+            "core",
+            "full"
+          ]
+        }
+      ],
+      "evidence_url": "benchmark-scenario.html?scenario=047-expiring-reservations",
+      "release": "20261223.0.0",
+      "scenario": "047-expiring-reservations",
+      "scenario_label": "Expiring reservations",
+      "scenario_version": 2
     },
     {
       "boundary": {
@@ -9313,9 +9551,9 @@
   "schema_version": 1,
   "totals": {
     "covered_cells": 4,
-    "missing_cells": 199,
+    "missing_cells": 213,
     "model_lanes": 7,
-    "possible_cells": 203,
-    "scenarios": 29
+    "possible_cells": 217,
+    "scenarios": 31
   }
 }
