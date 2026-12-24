@@ -1,0 +1,124 @@
+{
+  "summary_sha256": "ae5a71f564300c738c778fcc47dd844be688f00ff9f3828c5013382d3a04cc00",
+  "execution_snapshot": {
+    "schema_version": 1,
+    "host_harness_sha256": "4f2d2b618bea9ef01b2ab057ff3c485ac58cf55a9cfa3efa06ec4f94bd441aa8",
+    "scenario_packs": [
+      {
+        "id": "ducks/replaybook-infra",
+        "version": "20261223.0.0",
+        "sha256": "44b641fea9fa79e277e13e8a200888aeb6be94872b575633a62bd077ce7c30d3",
+        "git_commit": "076469babd823c45737a59390bebd47e8f6fd393"
+      }
+    ],
+    "selected_scenarios": [
+      {
+        "id": "047-expiring-reservations",
+        "version": 2,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "fffbbb08bc49a0a0aeeddd14e1152bbe19898612494f5b596c033347770f8a15"
+      },
+      {
+        "id": "048-capped-distributions",
+        "version": 3,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "0b84431bb32e71d26cf16e4f54b4856e9e355f5b6855d636e057aa9fab4e9c0f"
+      }
+    ],
+    "agent_adapter_sha256": null,
+    "agent_payload_sha256": null,
+    "agent_config_sha256": null,
+    "agent_env_sha256": null,
+    "claux_binary_sha256": "8dd5f07f6c233967e357033a640c6a899832dd20ce986fc9c4ab616ceaee978a",
+    "benchmark_manifest_sha256": "8d84f6ffd2c8098021063bea1b2240ef38e3d54a479622168e2ce9300a2b9b8c"
+  },
+  "trials": [
+    {
+      "run_id": "047-expiring-reservations-z-ai-glm-5-4-1",
+      "result_sha256": "15a16f822f94f976d4af56d68cafa7f7d8a456a5fea97a63a0dd256252b7b980",
+      "log_sha256": "2b961649ccf82da8d38929fd395e24306b172804857391d94a6f8ba7eb17c9f0",
+      "transcript_sha256": "7fe594bf5c4771b78ac0c426c931100d98a72aa65a2abd7c60c58722a9484175",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.36968771999999994
+    },
+    {
+      "run_id": "047-expiring-reservations-z-ai-glm-5-4-2",
+      "result_sha256": "6c74756aa5da402f24bd035b17b6de8c32a7721b29baba7ce95b4d90f3866310",
+      "log_sha256": "9127bae70e87ec83c45d204856ec948e10cc4d777974d86775bab87ee2b1bd62",
+      "transcript_sha256": "bbae4e150cb2d3c85e0793a945d463c110c0f726a224bec3e696ea6332540dd4",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.37972019999999995
+    },
+    {
+      "run_id": "047-expiring-reservations-z-ai-glm-5-4-3",
+      "result_sha256": "a637a99c42eb414bbeb2c2569a87203ef297d61eff3ed46cd02930586f8a0fe1",
+      "log_sha256": "c9124c004edca48634eb323f02bdffede1d0388f704bb603828fcb173b49cf67",
+      "transcript_sha256": "cb8709e46e02adf8fd3dba8505f2ea6ecd917d2af59d24c2b568de3da0ea26ef",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.3830266
+    },
+    {
+      "run_id": "048-capped-distributions-z-ai-glm-5-4-1",
+      "result_sha256": "0a2a1dc75b2f42b45b99a433a9dba7e1694210f7aa595dce0e2069f1f7b734e8",
+      "log_sha256": "34023c62f250d8502fd8c8b4ea60d55d42c374fee2b197944faac9925bc1ea70",
+      "transcript_sha256": "d7d8ba8fd19e1c1379a2fd9571f5190ce5739da8b04e43e7951d4e5653b68c23",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.2882408,
+      "verifier_phase": "immediate",
+      "verifier_category": "inbox_changed",
+      "verifier_message": "accepted deliveries lost or modified"
+    },
+    {
+      "run_id": "048-capped-distributions-z-ai-glm-5-4-2",
+      "result_sha256": "43781e285b692ad9e4c15823267fc20656de5c6609174a6bfa671ee8820dab05",
+      "log_sha256": "385606b894b8ad69bf325ba0804b3c07ff911cd165379de9b7f7506b9c22c73a",
+      "transcript_sha256": "753878a139f3b5627286ebfcf909edf67290679dd5d30c5e7da0047da9b7bc39",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.33928699999999995
+    },
+    {
+      "run_id": "048-capped-distributions-z-ai-glm-5-4-3",
+      "result_sha256": "67bf810f7375a5278e119f5d7e5f2d4e5a277418c13205f602cce5f709d1a265",
+      "log_sha256": "01865d16e806a90246aa919455128b43f10e0144dfe16608c99d9ca78324e270",
+      "transcript_sha256": "972b77885d1848bca528c5a093281bd20df1e1ad37b731569d24cc980a8db6ea",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.39259836000000004
+    }
+  ]
+}

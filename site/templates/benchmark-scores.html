@@ -73,7 +73,7 @@
       <p><strong>{{ provider }} · {{ card.harness.label }} {{ card.harness.version }}</strong></p>
       <p class="small muted">Release {{ card.release }} · {{ cohort.label }} {{ cohort.benchmark }}<br>
         {{ cohort.attempts }} attempts/scenario · {{ cohort.timeout }}s limit · <a href="?conditions={{ cohort.id }}">conditions {{ cohort.id[:8] }}</a></p>
-      <p>{{ card.reasoning|capitalize }} reasoning</p>
+      <p>{{ card.reasoning|capitalize }} reasoning{% if cohort.mixed_vm_limits and card.vm_limit %} · VM concurrency limit {{ card.vm_limit }}{% endif %}</p>
       <p><strong>{{ card.passed }}/{{ card.trials }} repairs</strong> · {{ card.covered }}/{{ card.required }} scenarios</p>
       <p class="small muted">{{ card.unavailable }} unavailable · {{ "%.1f"|format(card.availability) }}% evaluated</p>
       <p class="small">Cost: {% if card.cost is not none %}{% if not card.cost_complete %}≥{% endif %}${{ "%.4f"|format(card.cost) }}{% else %}Unknown{% endif %}

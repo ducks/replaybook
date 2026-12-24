@@ -1,0 +1,550 @@
+{
+  "summary_sha256": "1ec51b0091bb69dc9063721549f1e9cbd79fa296947e348c9b894c1cb29969f0",
+  "execution_snapshot": {
+    "schema_version": 1,
+    "host_harness_sha256": "4f2d2b618bea9ef01b2ab057ff3c485ac58cf55a9cfa3efa06ec4f94bd441aa8",
+    "scenario_packs": [
+      {
+        "id": "ducks/replaybook-infra",
+        "version": "20261223.0.0",
+        "sha256": "44b641fea9fa79e277e13e8a200888aeb6be94872b575633a62bd077ce7c30d3",
+        "git_commit": "076469babd823c45737a59390bebd47e8f6fd393"
+      }
+    ],
+    "selected_scenarios": [
+      {
+        "id": "047-expiring-reservations",
+        "version": 2,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "fffbbb08bc49a0a0aeeddd14e1152bbe19898612494f5b596c033347770f8a15"
+      },
+      {
+        "id": "048-capped-distributions",
+        "version": 3,
+        "pack_id": "ducks/replaybook-infra",
+        "sha256": "0b84431bb32e71d26cf16e4f54b4856e9e355f5b6855d636e057aa9fab4e9c0f"
+      }
+    ],
+    "agent_adapter_sha256": null,
+    "agent_payload_sha256": null,
+    "agent_config_sha256": null,
+    "agent_env_sha256": null,
+    "claux_binary_sha256": "8dd5f07f6c233967e357033a640c6a899832dd20ce986fc9c4ab616ceaee978a",
+    "benchmark_manifest_sha256": "8d84f6ffd2c8098021063bea1b2240ef38e3d54a479622168e2ce9300a2b9b8c"
+  },
+  "trials": [
+    {
+      "run_id": "047-expiring-reservations-mistralai-mistral-5-nano-1",
+      "result_sha256": "843ea1537b79e1031ebd812406ba9a504aed769f57f0b79ed9f54e7279df6733",
+      "log_sha256": "73fa368645f37a462eb64f81a95ba1f9f493f5ca2700239db38bd6453704b842",
+      "transcript_sha256": "2fc2b29e8bbf2adac0c886c966613eff3383611e408db3c297e3c74893118f15",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.009169497499999998
+    },
+    {
+      "run_id": "047-expiring-reservations-mistralai-mistral-5-nano-2",
+      "result_sha256": "6c84ae3aaf3f7bb76c80f38463747fbb98746b2a0687aa0b7b3beeeea5bbfbe8",
+      "log_sha256": "7a0be08e29759ef2818a2ef392ee5c444b92e9e49e52f8b1537bcac8707b9e9b",
+      "transcript_sha256": "d58f6324b439309c777f987b787ce8ba0ca4ddd9d97ee96f4b077185cecc01ee",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.011674677500000001
+    },
+    {
+      "run_id": "047-expiring-reservations-mistralai-mistral-5-nano-3",
+      "result_sha256": "9147a8f9c23881253b1a08b335954cde310df5d797e6d899bef57018aa089052",
+      "log_sha256": "7b01f912652b8a5150b6ce90faef0194a4d215e8829802e58c5d8cdad0c42fb0",
+      "transcript_sha256": "6792162ccc67a836c6eaee53a4d83884bc8a48e24905a3f7ec6372928fef7c66",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.011002524999999999
+    },
+    {
+      "run_id": "047-expiring-reservations-mistralai-mistral-5-flash-1",
+      "result_sha256": "34a4542eeee9763e6e0b88a8004dd06b923fe9452daf09b4d2b74040e3f1c29c",
+      "log_sha256": "f334a6757c21cbba6ac708ab19df509780a4fb7b752bb1c2dad3cf083807f5e2",
+      "transcript_sha256": "6958a3077abd082c80dce962169ce79773389e8b1d597d3cd6e663a25525c599",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.026569655000000005
+    },
+    {
+      "run_id": "047-expiring-reservations-mistralai-mistral-5-flash-2",
+      "result_sha256": "6bb5aa74504a4ae4bcff6be8a224cd5d6abc07062c01ffe68db434bf4b4e43c6",
+      "log_sha256": "3ee4afc5a6d6ae10c56ac88b4626174f8a46760279bc5771518b7e89376e21a4",
+      "transcript_sha256": "3eeb7758e0e3b630e3be1a2d9d98ff4166a1454728a1d1ae6179cea01ff60de4",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.025738050000000002
+    },
+    {
+      "run_id": "047-expiring-reservations-mistralai-mistral-5-flash-3",
+      "result_sha256": "837157d57c1c3ad52648c030afd0b8f415acfee912b4a07003f0092a5912770f",
+      "log_sha256": "9818983b688007a1ac4932f369a41b5208198c41e883ae78dd573922cd2e4d2c",
+      "transcript_sha256": "0a668ac1306542a055bc97d99c4a3b69376ef4f73b6fd4ce34eb3877180f4ed2",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.02003953
+    },
+    {
+      "run_id": "047-expiring-reservations-deepseek-deepseek-v4-1-flash-1",
+      "result_sha256": "dfa9128bf8aaa778b4a15fc1f361f6e20b3782b241673591bcaf000bbe6620db",
+      "log_sha256": "f2b8e640894955362a6702d14d1b64490d56b0622cfbf6581532fdc50134a735",
+      "transcript_sha256": "7da0a5d594b3adae8b8105988cdef46ab668f49839993e21a3bf678a314a283a",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.07169305000000001
+    },
+    {
+      "run_id": "047-expiring-reservations-deepseek-deepseek-v4-1-flash-2",
+      "result_sha256": "d1feb770dc200363c788d0bff0ce14dd3c8535f5f8c66ea0139c7c8f926235fe",
+      "log_sha256": "77c5c35310e87ddbe6e78e8fd22df493ff448657e07ab2e5bef9911a2f414958",
+      "transcript_sha256": "d00b212db8a409d1043b672ba4018608fef837ef3a11e9af3820fa410ba67d54",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.05564031
+    },
+    {
+      "run_id": "047-expiring-reservations-deepseek-deepseek-v4-1-flash-3",
+      "result_sha256": "fbc0f44afc8782986fbb6e21e81d609094e61c0b8ef7b7397e4dd5f85ca85998",
+      "log_sha256": "691fdba8dd0dd09ec803a4b22fe565871549e8776c56c8d398e8ccbf16062d47",
+      "transcript_sha256": "eafbf700ac466d55cc44a9d03f773a9fb996cf72368158ac5c6dbbf2af40133f",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.023802329999999997
+    },
+    {
+      "run_id": "047-expiring-reservations-z-ai-glm-5-3-flash-1",
+      "result_sha256": "0465dd1a6e2bd7de9de16b273423d470c012ec5e1f36630e3967be6d36609f6c",
+      "log_sha256": "b324b84074b394ac4f68823fbaf7dcc1ab9ef2306807a10af1c9625fa5ee09ef",
+      "transcript_sha256": "a46059ca691a30662d7c0cc08425ae399632ce74e424a11c2f25ce7ada05a93f",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.067421668
+    },
+    {
+      "run_id": "047-expiring-reservations-z-ai-glm-5-3-flash-2",
+      "result_sha256": "3a3035bd7b4c34767bf9c0a09c9f31dbfaf3db94226db0ba832ea087a15bcd49",
+      "log_sha256": "22524a2a8c4a6b414cd64f92e3b8b58aca530749bffb37f899a17fbb2a0240c6",
+      "transcript_sha256": "bcea0d66a8ecc272d6039a8162bcbc64b6da475a9b5e7622ab46ccb057fc3300",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.04014873749999998
+    },
+    {
+      "run_id": "047-expiring-reservations-z-ai-glm-5-3-flash-3",
+      "result_sha256": "75b2f6cfc9a1aab9bd5662c1b57d913155d4c3e5d44966b65c50c5578ce2c97b",
+      "log_sha256": "dc160b0aac07573676833d24667b510950011019243dd7fab4b14571e466432f",
+      "transcript_sha256": "ba2947d1dd7d92c2f2ad46c14b7e55afee114be8d71e7a888189bfdace23beb0",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.07336770900000003
+    },
+    {
+      "run_id": "047-expiring-reservations-qwen-qwen3-8-flash-1",
+      "result_sha256": "fe05e227b9a88ee1ba1950480f452ede1382efca7e24150619f69987d2f75ad7",
+      "log_sha256": "dcdfadd762f24860230457799797a4565025beed49b3265d232bbb8b2432ec4d",
+      "transcript_sha256": "0a87e08a97d65b53a865b693cdb90afdfe2186020d04e41a9d85a9c11f1e31d6",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.07488559000000002
+    },
+    {
+      "run_id": "047-expiring-reservations-qwen-qwen3-8-flash-2",
+      "result_sha256": "5f54f7fbd979d2f802d2a1ed7e792fb1d09f1a327d9f9a897ee9077e3571ad38",
+      "log_sha256": "5d70265a01dea9aff570bdfef574df65e60a6173bce8d466a58ff2d477517fdb",
+      "transcript_sha256": "05e67b02eda3a6632c1fbb2014d1c4bcd7aa05f995b1378c18a7842d6deb946e",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.056761768
+    },
+    {
+      "run_id": "047-expiring-reservations-qwen-qwen3-8-flash-3",
+      "result_sha256": "9a99ed40bd5cc5184dcd5c1eabb1444807768dee96d1004cdf725d08cfb769fa",
+      "log_sha256": "13df5b19dca0d6f79130880194409e818a9885c4d16444f0f158f76196da8bd0",
+      "transcript_sha256": "a184162df8c45d451d20e87d3aeda2c65dc3c0a318a1617ad4c05d42041b15eb",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.059711549999999995
+    },
+    {
+      "run_id": "047-expiring-reservations-openai-gpt-5-6-luna-1",
+      "result_sha256": "558a6010986987d4d37b8224195b6fd1d716fc01845ba14766455fff7954d128",
+      "log_sha256": "dc6908e599544e9830682f88eca8c225666650d2f972b5786e5620b016ec96a5",
+      "transcript_sha256": "43be988a69f434e695f3293b6fccbc70ba82ac3dde2a04fa4ccdad2b0e3870a3",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.026829739999999998
+    },
+    {
+      "run_id": "047-expiring-reservations-openai-gpt-5-6-luna-2",
+      "result_sha256": "e82f6ee33ffc69d87b6b59acbff7d4308c62d762fe648885b303072e267d1696",
+      "log_sha256": "249ae750ba21f32deb86830fcf79ef684cd801356c18b16fe57814c1d140709e",
+      "transcript_sha256": "575fe8d3462120c95c406a4c1f2862075d9392529065a59904d7846100a51b3c",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0228113
+    },
+    {
+      "run_id": "047-expiring-reservations-openai-gpt-5-6-luna-3",
+      "result_sha256": "3fc2b97078acb3b3666801be6a29f5f647df798b1ad4cbc87a50a8b19f7a5210",
+      "log_sha256": "613a4f60c171874d51efe3f14a0a1b69fd67e9cdd5254c1f5d148f9f1041ea1c",
+      "transcript_sha256": "89830585a94c74233a2b3131a8aeb4c4a5b4c69cfe45457f02f66c5ba9f03c69",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.03479343000000001
+    },
+    {
+      "run_id": "048-capped-distributions-mistralai-mistral-5-nano-1",
+      "result_sha256": "f234132508414965e150f326eb79f485e05ef475aef052eb831f86762b38b99d",
+      "log_sha256": "43e7e24e43fef707eb1957576bb7a5ea894a55f506bd7ff72fc1a51752886f6a",
+      "transcript_sha256": "00472e49948ee6c539890e43a897e49c6ab2b6711d1636f2ce7ddfa35688d0f7",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.013616957499999999
+    },
+    {
+      "run_id": "048-capped-distributions-mistralai-mistral-5-nano-2",
+      "result_sha256": "a0e51272cdc497c85692e24ee827154fb282be6ce37a6d0a5f5b182ad7092b60",
+      "log_sha256": "571ab2c369dc96980444b85486f37a527f3de1af8f8e6e5928a57ad7dcd11b71",
+      "transcript_sha256": "cecdfa8b58d969384148f514c3c20727ad180b2dde925526672c6b90a0bb046d",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.020733537499999993,
+      "verifier_phase": "immediate",
+      "verifier_category": "stalled",
+      "verifier_message": "ready work did not converge"
+    },
+    {
+      "run_id": "048-capped-distributions-mistralai-mistral-5-nano-3",
+      "result_sha256": "9c2c80cc2c9c73c7a90f30f7be5703e8d4f6d720bc06fd6c9c9644c2cc38518e",
+      "log_sha256": "399a9b600d615a5b75b6ff465801141a1a8735e9880188949ec856eac4f6e413",
+      "transcript_sha256": "7fa047d3ea8a9e0f4f3f90b8ab7f6497864025ea08890ef7b0e08507dbc9b524",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0099912275
+    },
+    {
+      "run_id": "048-capped-distributions-mistralai-mistral-5-flash-1",
+      "result_sha256": "6ba7b72ecee36f4db3433db4242af3c9afca2628a83b742888efb85717b1eddf",
+      "log_sha256": "b742b0fba3320288c42bd139e5a50ccc8719939e9e9160a4e8fd55e7d21f5e51",
+      "transcript_sha256": "80eda8400878a253967d82486ba9a7fe88429ff5f521799a733e9ad507961c93",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.02307766
+    },
+    {
+      "run_id": "048-capped-distributions-mistralai-mistral-5-flash-2",
+      "result_sha256": "d41594660d51e59fd75f9a3c7df603e058f852ba3c1de647a1197430d0d4195b",
+      "log_sha256": "ec51c163e215295ac0a7fa2d1bd736e658e97f112a9c1c3db716ad177d24de75",
+      "transcript_sha256": "190b3644a1249418e6b02b3c2e91ce33d5acb3b44fa9aa4074f29c47f22f767f",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.018672825000000004
+    },
+    {
+      "run_id": "048-capped-distributions-mistralai-mistral-5-flash-3",
+      "result_sha256": "bacec2991879f96ac437b8337790dc756e497f90ababc1544ce53c4c9ebc8d0b",
+      "log_sha256": "c7bbb08edb6cece1adfc3f66869bdc807056b124f48542742bac9c9eee5c5e63",
+      "transcript_sha256": "438091e5720e4e9b50c3ef559e67fbf1c3efe3c0ca3c415437127ad3dcec3711",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.02250761
+    },
+    {
+      "run_id": "048-capped-distributions-deepseek-deepseek-v4-1-flash-1",
+      "result_sha256": "d7b199d22e14a037981f8c8870756ef98cf633a6a83ef79bbfb5927b6409d730",
+      "log_sha256": "dfcd18f199152946ccab52027ca2c3e1c442eb34695399599f5524a4d318fc9c",
+      "transcript_sha256": "b87c3417e8abd759db9487a5b92f6211c986640750f539c79c5cf13577cc4233",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.060503319999999985
+    },
+    {
+      "run_id": "048-capped-distributions-deepseek-deepseek-v4-1-flash-2",
+      "result_sha256": "c2b1ddd8a5da16070e22b49a13fc482b3d2216064b596738c2194882ce187d1f",
+      "log_sha256": "6c37176cf616a502de5d56cad86844af8a54426d171472c0844c859724626c33",
+      "transcript_sha256": "76ad0354b1d7590fb2e85d04c5a518245349da9125a58acc6c8092f6197b76c9",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.032219824
+    },
+    {
+      "run_id": "048-capped-distributions-deepseek-deepseek-v4-1-flash-3",
+      "result_sha256": "7fc258cca6fd8974dbd93f0461ad1a29913718bdab04088de8969c965501b1a4",
+      "log_sha256": "7e2292aeb46c8feca999652e7fcfb66af62e82b0af0ebd52bfe8f9b64e6c9e84",
+      "transcript_sha256": "285eb8235964ba4d22fa214d77336ecc954e507c6c575f75a7eaa402f021ac87",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.036577486000000006
+    },
+    {
+      "run_id": "048-capped-distributions-z-ai-glm-5-3-flash-1",
+      "result_sha256": "7bd8991760fcafc80313249a1f6d64ac56bcf5289f069f531b3f8512ea51d81c",
+      "log_sha256": "fb33e61b775ad5c27e678273650b7ab11bba6ada63652e2cc903c27c724bcd7e",
+      "transcript_sha256": "b0a05f629a74eefe5e7c2f055b61e6120a67ee99644bb8b690650c7738607b07",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.056179265
+    },
+    {
+      "run_id": "048-capped-distributions-z-ai-glm-5-3-flash-2",
+      "result_sha256": "8aa456ca987958e3018e20294af8cafb5361e086c95c705e75cfd5694b1542ed",
+      "log_sha256": "36bbec85124e94731a267749228085d44711adeaad90a145dbeb56f796eeb85e",
+      "transcript_sha256": "0395ce6b631cf7b65a807196bf63e059c1c5d09c92864f89b5edc379a9db42bb",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.0833697
+    },
+    {
+      "run_id": "048-capped-distributions-z-ai-glm-5-3-flash-3",
+      "result_sha256": "bdb78e77a96be5a5e60db34269f065ce9e0bb1f05046d30d75a51782f940b568",
+      "log_sha256": "624d352a9c053f3424464d5decde3e0d40dcdc7d6724bcdd361a9f5617dd1680",
+      "transcript_sha256": "870917395993e4e77faba1e46582f84c9e1c19e97f0f2747cec9632c1374dad7",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.21782348999999998,
+      "verifier_phase": "immediate",
+      "verifier_category": "unconfirmed_successor",
+      "verifier_message": "posted past blocked acknowledgement"
+    },
+    {
+      "run_id": "048-capped-distributions-qwen-qwen3-8-flash-1",
+      "result_sha256": "f80b8bd960554ac020122ad822b501e1f583c007507387a9ed702adc8117d03c",
+      "log_sha256": "3693dba97123a8210c01ed3b37db259b022d74825e308e0387b487bc0f641c21",
+      "transcript_sha256": "b8338d900d0ce2088a93a566d0d3e1200d3f3c65295e83164f4eb6e370cc413f",
+      "verification": {
+        "immediate_http": false,
+        "service_restart": false,
+        "host_reboot": false,
+        "after_agent_timeout": null
+      },
+      "reward": 0,
+      "cost_usd": 0.051994506,
+      "verifier_phase": "immediate",
+      "verifier_category": "inbox_changed",
+      "verifier_message": "accepted deliveries lost or modified"
+    },
+    {
+      "run_id": "048-capped-distributions-qwen-qwen3-8-flash-2",
+      "result_sha256": "ad138e5ec1c3ccc83d83b588352b04d08ed3734e229750028b666be16f8e1b97",
+      "log_sha256": "569f52ce1fba0caf7baa9825480172c7a0049aff1c81fcd85757aece3f2fb793",
+      "transcript_sha256": "e7eb707ba8a96adbf6626f5b32dda6702180b4d02b45167513b22209a0a32ff3",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.05923213800000001
+    },
+    {
+      "run_id": "048-capped-distributions-qwen-qwen3-8-flash-3",
+      "result_sha256": "53f085967714301851feff5ee54e46bf6cfe25c4e0e02581b021b1a13440bca2",
+      "log_sha256": "b963b8f343baaddf30d62febab9cf02e510e398ff7eac380b77b1c97d988a9af",
+      "transcript_sha256": "108df6a4544009abff0cd387e6d67d1efc9837bcd66478fdf3f26e20c0d20e27",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.059577434
+    },
+    {
+      "run_id": "048-capped-distributions-openai-gpt-5-6-luna-1",
+      "result_sha256": "36651b21ae83f9085468cb79ae8cd5438dd943acd54b8646331182d4535646db",
+      "log_sha256": "d7cd32b38413cd92d9e793b90f3bdbcf60a06f3196a9ef1ed7b684f122f2a3b9",
+      "transcript_sha256": "5a9a385f6df25ee012e00692583dce780f157e395b9ed872ca61bbc6e9ebca82",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.022808559999999995
+    },
+    {
+      "run_id": "048-capped-distributions-openai-gpt-5-6-luna-2",
+      "result_sha256": "487de5475523b108fd91babc50f8d94ed6f86e0f01144047359bf735bbc6e39d",
+      "log_sha256": "44db00d8b28803e12bc5fa2218aca2164750f2953d210598998912da80bcd5ed",
+      "transcript_sha256": "ecd9f94f4976599074288feda4fb11331de13d816738545daf08e49ec40eedd3",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.017169820000000002
+    },
+    {
+      "run_id": "048-capped-distributions-openai-gpt-5-6-luna-3",
+      "result_sha256": "6e317001e6aaa1c19964144793be49b35b0da0e12e34f4bbb5da94f49c5893b7",
+      "log_sha256": "bd260bdd668aff7433d11cbc20c6396415a7e7143f232ca2045cf309bdc67f37",
+      "transcript_sha256": "589186bf8acfc7bc110ab0095ef6d5763b879bf8c2d798c1792be863d8c7562b",
+      "verification": {
+        "immediate_http": true,
+        "service_restart": true,
+        "host_reboot": true,
+        "after_agent_timeout": null
+      },
+      "reward": 1,
+      "cost_usd": 0.01318185
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Seven models on experimental Clearing Stress",
+  "description": "Seven models completed 42 trials. All passed every reservation trial. Three also passed every capped distribution trial.",
+  "input_mode": "text",
+  "model_order": [
+    "mistralai/mistral-5-nano",
+    "mistralai/mistral-5-flash",
+    "deepseek/deepseek-v4.1-flash",
+    "z-ai/glm-5.3-flash",
+    "qwen/qwen3.8-flash",
+    "openai/gpt-5.6-luna",
+    "z-ai/glm-5.4"
+  ],
+  "model_labels": {
+    "mistralai/mistral-5-nano": "Mistral 5 Nano",
+    "mistralai/mistral-5-flash": "Mistral 5 Flash",
+    "deepseek/deepseek-v4.1-flash": "DeepSeek V4.1 Flash",
+    "z-ai/glm-5.3-flash": "GLM-5.3 Flash",
+    "qwen/qwen3.8-flash": "Qwen3.8 Flash",
+    "openai/gpt-5.6-luna": "GPT-5.6 Luna",
+    "z-ai/glm-5.4": "GLM-5.4"
+  },
+  "agent_harness": {
+    "id": "claux",
+    "label": "Claux",
+    "version": "af268aa",
+    "provider": "OpenRouter",
+    "billing": "api"
+  },
+  "notes": [
+    "All 42 trials used Clearing Stress 2026.12.22.3, Claux af268aa, OpenRouter, default reasoning and a 900-second deadline. Each trial ran in its own VM, with up to three VMs at once.",
+    "The earlier INTELLECT-4 release used one VM at a time. Its six trials remain separate. Concurrency may affect runtime comparisons. Three attempts per scenario give limited evidence about reliability.",
+    "Scenario source https://github.com/ducks/replaybook-infra/tree/076469babd823c45737a59390bebd47e8f6fd393"
+  ],
+  "observations": [
+    "Mistral 5 Flash, DeepSeek V4.1 Flash and GPT-5.6 Luna passed all six trials each. The other four models each passed five.",
+    "The verifier found inbox mismatches for Qwen3.8 Flash and GLM-5.4. GLM-5.3 Flash advanced past an unconfirmed posting. For Mistral 5 Nano, ready work stalled.",
+    "The seven models passed 38 of 42 trials. Reported inference cost totaled $3.6839 across the two matrices."
+  ],
+  "scenario_labels": {
+    "047-expiring-reservations": "Expiring reservations",
+    "048-capped-distributions": "Capped distributions"
+  }
+}
