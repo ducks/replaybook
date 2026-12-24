@@ -179,6 +179,8 @@ def group_conditions(cohorts):
     for group in combined.values():
         for cards in group["groups"].values():
             cards.sort(key=lambda card: (-card["score"], card.get("label", ""), card["release"]))
+        limits = {card.get("vm_limit") for cards in group["groups"].values() for card in cards}
+        group["mixed_vm_limits"] = len(limits - {None}) > 1
         group["scenario_profiles"] = scenario_profiles([
             card for cards in group["groups"].values() for card in cards
         ])
@@ -286,6 +288,9 @@ def build_scores(root, index):
             card["duration"] = aggregate.get("median_duration_seconds")
             card["passed"] = sum(cell["passed"] for cell in card["cells"])
             card["cost_per_repair"] = card["cost"] / card["passed"] if card["cost"] is not None and card["passed"] else None
+            limits = {src.get("concurrency") for src in release.get("sources", [])
+                      if card["model"] in (src.get("models") or [])}
+            card["vm_limit"] = next(iter(limits)) if len(limits) == 1 else None
             card["release"] = version
             card["harness"] = report["harness"]
             card["evidence_url"] = "benchmark-evidence.html?" + urlencode({

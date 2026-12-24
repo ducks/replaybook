@@ -335,6 +335,13 @@ class ScoreTests(unittest.TestCase):
         other["version"] = "other"
         self.assertNotEqual(condition_id(self.release), condition_id(other))
 
+    def test_different_vm_limits_are_visible_within_a_condition(self):
+        cohorts = [dict(id="same", release=str(i), hidden=0,
+                        groups={"openrouter": [{"release": str(i), "score": 50, "vm_limit": n}]})
+                   for i, n in enumerate((1, 3))]
+        self.assertFalse(group_conditions(cohorts[:1])[0]["mixed_vm_limits"])
+        self.assertTrue(group_conditions(cohorts)[0]["mixed_vm_limits"])
+
     def test_grouping_preserves_cards_instead_of_pooling_attempts(self):
         cohorts = [dict(id="same", release=release, hidden=0,
                         groups={provider: [{"release": release, "score": score}]})

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <base href="../../">  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GLM 5.4 &middot; replaybook</title>
-  <meta name="description" content="GLM 5.4 infrastructure repair results, timings and costs on Replaybook.">
+  <title>GLM-5.4 &middot; replaybook</title>
+  <meta name="description" content="GLM-5.4 infrastructure repair results, timings and costs on Replaybook.">
   <link rel="stylesheet" href="style.css">
   <script data-goatcounter="https://stats.replaybook.dev/count" async src="https://stats.replaybook.dev/count.js"></script>
 </head>
@@ -29,13 +29,25 @@
 
 
 <p class="eyebrow">Model results</p>
-<h1>GLM 5.4</h1>
+<h1>GLM-5.4</h1>
 <p><code>z-ai/glm-5.4</code></p>
 <p class="callout comparison-note">Each row is an independent scenario cohort. Releases, providers and reasoning settings remain separate; these results are not pooled into a single model score.</p>
 <h2>Repairs, timing and cost</h2>
 <div class="table-scroll"><table>
 <thead><tr><th>Scenario</th><th>Release</th><th>Provider / reasoning</th><th>Repairs</th><th>Median time</th><th>Known cost</th><th>Evidence</th></tr></thead>
-<tbody><tr><th>033-tls-trust-rotation v2<small>core</small></th>
+<tbody><tr><th>Capped distributions v3<small>frontier</small></th>
+<td>20261223.0.1</td><td>OpenRouter / Default</td>
+<td>2/3<small>0 unavailable</small></td>
+<td>236s</td>
+<td>$1.0201<small>3/3 trials report cost</small></td>
+<td><a href="benchmark-evidence.html?release=20261223.0.1&amp;model=z-ai/glm-5.4&amp;provider=OpenRouter&amp;reasoning=Unspecified">Inspect attempts →</a></td></tr>
+<tr><th>Expiring reservations v2<small>frontier</small></th>
+<td>20261223.0.1</td><td>OpenRouter / Default</td>
+<td>3/3<small>0 unavailable</small></td>
+<td>219s</td>
+<td>$1.1324<small>3/3 trials report cost</small></td>
+<td><a href="benchmark-evidence.html?release=20261223.0.1&amp;model=z-ai/glm-5.4&amp;provider=OpenRouter&amp;reasoning=Unspecified">Inspect attempts →</a></td></tr>
+<tr><th>033-tls-trust-rotation v2<small>core</small></th>
 <td>20261203.0.0</td><td>OpenRouter / high</td>
 <td>3/3<small>0 unavailable</small></td>
 <td>55s</td>

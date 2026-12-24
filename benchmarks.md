@@ -9,19 +9,25 @@ with different scenario sets, verifier versions, agent harnesses, or attempt
 counts should not be compared as if they were one controlled experiment.
 
 <!-- replaybook:current-benchmark:start -->
-## INTELLECT-4 on experimental Clearing Stress
+## Seven models on experimental Clearing Stress
 
-INTELLECT-4 passed one of three trials on each scenario. Both successful repairs survived service restarts and a full host reboot.
+Seven models completed 42 trials. All passed every reservation trial. Three also passed every capped distribution trial.
 
-Benchmark release: `20261223.0.0`
+Benchmark release: `20261223.0.1`
 Benchmark tier: `frontier`
 
 Scenario packs: `ducks/replaybook-infra@20261223.0.0`
 
 | Model | Durable repairs | Pass rate | Median | Known cost | Cost per repair |
 |---|---:|---:|---:|---:|---:|
-| INTELLECT-4 · openrouter | 2/6 | 33% | 8:32 | $0.3987 | $0.1993 |
-| **Total** | **2/6** | **33%** | **8:32** | **$0.3987** | **$0.1993** |
+| Mistral 5 Nano · openrouter | 5/6 | 83% | 2:00 | $0.0762 | $0.0152 |
+| Mistral 5 Flash · openrouter | 6/6 | 100% | 4:22 | $0.1366 | $0.0228 |
+| DeepSeek V4.1 Flash · openrouter | 6/6 | 100% | 3:46 | $0.2804 | $0.0467 |
+| GLM-5.3 Flash · openrouter | 5/6 | 83% | 6:57 | $0.5383 | $0.1077 |
+| Qwen3.8 Flash · openrouter | 5/6 | 83% | 9:07 | $0.3622 | $0.0724 |
+| GPT-5.6 Luna · openrouter | 6/6 | 100% | 2:00 | $0.1376 | $0.0229 |
+| GLM-5.4 · openrouter | 5/6 | 83% | 3:43 | $2.1526 | $0.4305 |
+| **Total** | **38/42** | **90%** | **3:56** | **$3.6839** | **$0.0969** |
 
 ### Execution recording
 
@@ -29,32 +35,39 @@ Medians across trials with execution recording. Round time sums recorded model/a
 
 | Model | Recorded | Rounds | Round time | Tools | Tool time | First non-read | After non-read |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| INTELLECT-4 · openrouter | 6/6 | 57 | 6:28 | 67 | 2:19 | 0:01 | 8:29 |
+| Mistral 5 Nano · openrouter | 6/6 | 20.5 | 1:49 | 33.5 | 0:09 | 0:03 | 1:56 |
+| Mistral 5 Flash · openrouter | 6/6 | 24 | 4:00 | 30 | 0:13 | 0:05 | 4:11 |
+| DeepSeek V4.1 Flash · openrouter | 6/6 | 32 | 3:04 | 39.5 | 0:41 | 0:01 | 3:44 |
+| GLM-5.3 Flash · openrouter | 6/6 | 36.5 | 6:08 | 43 | 1:04 | 0:02 | 6:53 |
+| Qwen3.8 Flash · openrouter | 6/6 | 32.5 | 8:03 | 37 | 0:34 | 0:02 | 9:03 |
+| GPT-5.6 Luna · openrouter | 6/6 | 21 | 1:40 | 30.5 | 0:12 | 0:05 | 1:54 |
+| GLM-5.4 · openrouter | 6/6 | 17 | 3:18 | 21 | 0:27 | 0:02 | 3:40 |
 
-The reservation verifier found an inbox mismatch in one attempt. Another attempt posted a later transaction while an earlier acknowledgement was still pending.
+Mistral 5 Flash, DeepSeek V4.1 Flash and GPT-5.6 Luna passed all six trials each. The other four models each passed five.
 
-One distribution attempt also advanced past an unconfirmed transaction. In another, ready work did not finish within the recovery window.
+The verifier found inbox mismatches for Qwen3.8 Flash and GLM-5.4. GLM-5.3 Flash advanced past an unconfirmed posting. For Mistral 5 Nano, ready work stalled.
 
-Median agent runtime was 512 seconds. Reported inference costs totaled $0.3987. Three attempts per scenario give only a small sample.
+The seven models passed 38 of 42 trials. Reported inference cost totaled $3.6839 across the two matrices.
 
 ### Scenario breakdown
 
-| Scenario | Version | INTELLECT-4 · openrouter |
-|---|---:|---:|
-| Expiring reservations | v2 | 1/3, 8:58 |
-| Capped distributions | v3 | 1/3, 8:06 |
+| Scenario | Version | Mistral 5 Nano · openrouter | Mistral 5 Flash · openrouter | DeepSeek V4.1 Flash · openrouter | GLM-5.3 Flash · openrouter | Qwen3.8 Flash · openrouter | GPT-5.6 Luna · openrouter | GLM-5.4 · openrouter |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Expiring reservations | v2 | 3/3, 1:56 | 3/3, 5:21 | 3/3, 3:56 | 3/3, 8:10 | 3/3, 8:33 | 3/3, 2:33 | 3/3, 3:39 |
+| Capped distributions | v3 | 2/3, 2:29 | 3/3, 3:33 | 3/3, 3:36 | 2/3, 5:44 | 2/3, 10:56 | 3/3, 1:28 | 2/3, 3:56 |
 
 ### Failure categories
 
 
 ### Source matrices
 
-- `intellect-clearing-stress-public-20261223`: prime-intellect/intellect-4; Replaybook `945d6c8d`
+- `clearing-stress-six-20261223`: mistralai/mistral-5-nano, mistralai/mistral-5-flash, deepseek/deepseek-v4.1-flash, z-ai/glm-5.3-flash, qwen/qwen3.8-flash, openai/gpt-5.6-luna; Replaybook `5c35cbfd`
+- `clearing-stress-glm54-20261223`: z-ai/glm-5.4; Replaybook `5c35cbfd`
 
 ### Run notes
 
-- Clearing Stress 2026.12.22.3 is experimental. This release includes all six attempts on the public contract. Earlier pilots used different prompts and are excluded.
-- Replaybook v20261221.0.0 ran one VM at a time with a 900-second agent deadline, default reasoning and a custom Claux build at af268aa. The audit records the binary hash.
+- All 42 trials used Clearing Stress 2026.12.22.3, Claux af268aa, OpenRouter, default reasoning and a 900-second deadline. Each trial ran in its own VM, with up to three VMs at once.
+- The earlier INTELLECT-4 release used one VM at a time. Its six trials remain separate. Concurrency may affect runtime comparisons. Three attempts per scenario give limited evidence about reliability.
 - Scenario source https://github.com/ducks/replaybook-infra/tree/076469babd823c45737a59390bebd47e8f6fd393
 
 <!-- replaybook:current-benchmark:end -->
